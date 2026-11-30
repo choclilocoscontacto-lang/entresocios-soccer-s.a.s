@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=block" rel="stylesheet">
+<style>
+:root{--rosa:#ff4fb4;--lila:#b65cff;--grad:linear-gradient(90deg,#ff4fb4,#b65cff)}
+*{box-sizing:border-box;margin:0}
+body{width:1920px;height:1080px;background:#000;overflow:hidden;font-family:Montserrat,"Segoe UI",sans-serif}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden}
+.clip{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.blur{filter:blur(22px) brightness(.55)}
+.vin{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(20,0,30,.62)),linear-gradient(0deg,rgba(40,0,50,.45),transparent 40%)}
+.txt{position:absolute;color:#fff;font-weight:800;font-size:76px;line-height:1.12;letter-spacing:-1px;text-shadow:0 3px 6px rgba(0,0,0,.75),0 8px 28px rgba(0,0,0,.6)}
+.w{display:inline-block;margin-right:.26em;white-space:nowrap}
+.k{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 14px rgba(255,79,180,.55)) drop-shadow(0 3px 4px rgba(0,0,0,.7))}
+.pill{display:flex;align-items:center;gap:16px;margin-top:20px;width:max-content}
+.ico{width:66px;height:66px;border-radius:50%;background:#1b0a2b;border:4px solid var(--rosa);display:grid;place-items:center;color:#fff;font-weight:900;font-size:32px;box-shadow:0 0 18px rgba(255,79,180,.6)}
+.lab{background:var(--grad);color:#fff;font-weight:800;font-size:42px;padding:9px 30px 12px;border-radius:40px;box-shadow:0 0 24px rgba(255,79,180,.5),0 8px 18px rgba(0,0,0,.45);text-shadow:0 2px 3px rgba(80,0,70,.5)}
+.card{position:absolute;border:5px solid var(--rosa);border-radius:26px;overflow:hidden;box-shadow:0 0 18px var(--rosa),0 0 60px rgba(255,79,180,.45),0 30px 60px rgba(0,0,0,.6);background:#0d1030}
+.col{position:absolute;top:250px;width:520px;height:600px}
+.col .lab{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);white-space:nowrap;font-size:36px}
+.num{position:absolute;left:26px;top:8px;font-size:130px;font-weight:900;color:#fff;text-shadow:0 0 26px var(--rosa),0 4px 8px #000}
+.paso{position:absolute;right:70px;top:60px;display:flex;align-items:center;gap:16px}
+.bar{position:absolute;left:460px;top:120px;width:1000px;height:22px;border-radius:20px;background:rgba(0,0,0,.55);border:2px solid rgba(255,255,255,.25);overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:var(--grad);transform-origin:left}
+.row{position:absolute;left:250px;width:1420px;height:138px;border-radius:30px;background:rgba(18,6,32,.82);border:3px solid rgba(255,79,180,.5);display:flex;align-items:center;padding:0 46px;color:#fff;font-weight:800;font-size:44px;justify-content:space-between}
+.row b{font-weight:900;font-size:62px}
+.row.win{border-color:#2ee59d;box-shadow:0 0 40px rgba(46,229,157,.35)}.row.win b{color:#2ee59d}
+.row small{font-size:31px;font-weight:700;color:#d9c6ea;display:block;margin-top:4px}
+.mark{position:absolute;right:36px;bottom:24px;color:#fff;opacity:.5;font-weight:800;font-size:26px}
+</style></head><body>
+<div id="stage" data-composition-id="boceto" data-start="0" data-duration="24" data-width="1920" data-height="1080">
+
+<div id="s1" class="clip" data-start="0" data-duration="2.8" data-track-index="0"><img class="bg" src="media/efigie.jpg" style="transform-origin:50% 85%"><div class="vin"></div>
+<div class="txt c" style="left:0;right:0;bottom:120px;text-align:center"><span class="w">toca</span><span class="w">este</span><span class="w">árbol</span><span class="w">y</span><span class="w k">te desmayas</span></div></div>
+
+<div id="s2" class="clip" data-start="2.8" data-duration="2.6" data-track-index="0"><img class="bg" src="media/pies.jpg" style="filter:brightness(1.75) contrast(1.05);transform-origin:20% 90%"><div class="vin"></div>
+<div class="txt c" style="left:820px;top:130px;width:960px"><span class="w">¿de</span><span class="w">quién</span><span class="w">son</span><span class="w">estos</span><span class="w k">pies peludos?</span></div></div>
+
+<div id="s3" class="clip" data-start="5.4" data-duration="3.2" data-track-index="0"><img class="bg blur" src="media/dispkirk.jpg"><div class="vin"></div>
+<div class="txt c" style="left:0;right:0;top:90px;text-align:center;font-size:88px"><span class="w">3</span><span class="w">finales,</span><span class="w">solo</span><span class="w k">uno paga</span></div>
+<div class="card col" style="left:130px"><img class="bg" src="media/fuego.jpg" style="object-position:62% 40%;filter:brightness(1.7);transform:scale(1.5);transform-origin:60% 40%"><div class="num">1</div><div class="lab">disparar al monstruo</div></div>
+<div class="card col" style="left:700px"><img class="bg" src="media/dispkirk.jpg" style="object-position:62% 50%;filter:brightness(1.25);transform:scale(1.25);transform-origin:60% 60%"><div class="num">2</div><div class="lab">disparar a Kirk</div></div>
+<div class="card col" style="left:1270px"><img class="bg" src="media/nodisp.jpg" style="object-position:56% 50%;filter:brightness(1.25);transform:scale(1.25);transform-origin:55% 35%"><div class="num">3</div><div class="lab">no disparar</div></div></div>
+
+<div id="s4" class="clip" data-start="8.6" data-duration="3.4" data-track-index="0"><img class="bg blur" src="media/efigie.jpg"><div class="vin"></div>
+<div class="card" id="mapa" style="left:330px;top:140px;width:1260px;height:660px"><svg viewBox="0 0 1260 660" width="1260" height="660" id="msvg"><rect width="1260" height="660" fill="#36b4e8"/><path d="M0 0H760Q700 150 800 240T720 430Q600 500 640 660H0Z" fill="#141a45"/><path d="M820 420q90-60 170 10t190-20q40 70-60 110t-170 20q-120 10-130-120Z" fill="#141a45"/><path d="M0 170Q250 190 380 330T700 400" stroke="#8fa0d8" stroke-width="9" fill="none"/><path d="M700 400Q800 440 980 455" stroke="#8fa0d8" stroke-width="9" fill="none"/><path d="M180 0Q220 220 330 290" stroke="#5d6bb0" stroke-width="6" fill="none"/><path id="ruta" d="M980 455Q800 440 700 400T380 330" stroke="#ff4fb4" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="720" stroke-dashoffset="720"/><circle cx="980" cy="455" r="17" fill="#fff" stroke="#ff4fb4" stroke-width="8"/><circle id="fin" cx="380" cy="330" r="21" fill="#ff4fb4" stroke="#fff" stroke-width="8"/></svg>
+<div class="lab p" style="position:absolute;left:860px;top:350px;font-size:30px">Key Lento</div><div class="lab p2" style="position:absolute;left:190px;top:240px;font-size:30px">Kirk · Pelican Valley</div></div>
+<div class="pill c2" style="position:absolute;left:560px;top:850px"><div class="ico">1</div><div class="lab">lee el volante en el Rusty Anchor</div></div></div>
+
+<div id="s5" class="clip" data-start="12" data-duration="3" data-track-index="0"><img class="bg" src="media/kirk.jpg" style="filter:brightness(1.9) contrast(1.05) saturate(1.15);transform-origin:35% 45%"><div class="vin"></div>
+<div style="position:absolute;right:130px;top:190px"><div class="txt c" style="position:static"><span class="w">para</span><span class="w k">empezar</span></div>
+<div class="pill"><div class="ico">1</div><div class="lab">lee el volante</div></div><div class="pill"><div class="ico">2</div><div class="lab">llama a Kirk</div></div><div class="pill"><div class="ico">3</div><div class="lab">ve solo de noche</div></div></div></div>
+
+<div id="s6" class="clip" data-start="15" data-duration="2.6" data-track-index="0"><img class="bg" src="media/rana.jpg" style="filter:brightness(1.3);transform-origin:48% 38%"><div class="vin"></div>
+<div class="paso" style="left:90px;right:auto"><div class="ico">4</div><div class="lab">el viaje</div></div>
+<div class="txt c" style="left:90px;top:170px;width:700px"><span class="w">ahora</span><span class="w">eres</span><span class="w k">una rana</span></div>
+<div class="txt c3" style="right:110px;bottom:150px;text-align:right;font-size:64px"><span class="w">come</span><span class="w k">3 enjambres</span></div></div>
+
+<div id="s7" class="clip" data-start="17.6" data-duration="3" data-track-index="0"><img class="bg" src="media/nodisp.jpg" style="filter:brightness(1.2);transform-origin:56% 34%"><div class="vin"></div>
+<div class="bar"><i></i></div><div class="txt c" style="left:0;right:0;top:165px;text-align:center"><span class="w">¿a</span><span class="w">quién</span><span class="w k">le disparas?</span></div>
+<div style="position:absolute;left:0;right:0;bottom:90px;display:flex;justify-content:center;gap:46px"><div class="pill"><div class="ico">A</div><div class="lab">Mr. Mangrove</div></div><div class="pill"><div class="ico">B</div><div class="lab">Kirk</div></div><div class="pill"><div class="ico">C</div><div class="lab">a nadie</div></div></div></div>
+
+<div id="s8" class="clip" data-start="20.6" data-duration="3.4" data-track-index="0"><img class="bg blur" src="media/fuego.jpg" style="filter:blur(14px) brightness(1.2)"><div class="vin"></div>
+<div class="txt c" style="left:0;right:0;top:110px;text-align:center;font-size:88px"><span class="w">lo</span><span class="w">que</span><span class="w">gana</span><span class="w k">cada final</span></div>
+<div class="row win" style="top:310px"><div>disparar a Mr. Mangrove<small>interroga a Kirk antes de disparar</small></div><b id="din">$0</b></div>
+<div class="row" style="top:480px"><div>disparar a Kirk<small>la criatura se lo lleva al pantano</small></div><b>solo el rifle</b></div>
+<div class="row" style="top:650px"><div>no disparar<small>la criatura mata a Kirk</small></div><b>solo el rifle</b></div></div>
+
+<div id="mk" class="clip" data-start="0" data-duration="24" data-track-index="3"><div class="mark">BOCETO DE ESTILO</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script>
+const tl=gsap.timeline({paused:true});
+const E=[["s1",0,2.8,1.06,1.2],["s2",2.8,2.6,1.35,1.5],["s3",5.4,3.2,1.1,1.2],["s4",8.6,3.4,1.2,1.1],["s5",12,3,1.22,1.34],["s6",15,2.6,1.3,1.5],["s7",17.6,3,1.28,1.42],["s8",20.6,3.4,1.1,1.2]];
+E.forEach(([id,t,d,a,b],i)=>{const g=`#${id} > .bg`;
+ tl.fromTo(g,{scale:a},{scale:b,duration:d,ease:"none"},t);
+ if(i)tl.fromTo('#'+id,{opacity:.2,scale:1.08},{opacity:1,scale:1,duration:.22,ease:"power3.out"},t);
+ tl.fromTo(`#${id} .c .w`,{y:36,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.24,stagger:.11,ease:"back.out(2)"},t+.2);
+ if(document.querySelector(`#${id} .pill:not(.c2)`))tl.fromTo(`#${id} .pill`,{x:-60,opacity:0},{x:0,opacity:1,duration:.28,stagger:.3,ease:"back.out(1.8)"},t+.7);
+});
+tl.fromTo("#s3 .col",{y:160,opacity:0,rotation:4},{y:0,opacity:1,rotation:0,duration:.4,stagger:.28,ease:"back.out(1.5)"},6.1);
+tl.fromTo("#mapa",{scale:.75,opacity:0,y:60},{scale:1,opacity:1,y:0,duration:.4,ease:"back.out(1.5)"},8.7);
+tl.fromTo("#msvg",{scale:1},{scale:1.08,duration:3,ease:"none"},8.9);
+tl.fromTo("#s4 .p",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},9.2);
+tl.fromTo("#s4 .c2",{y:50,opacity:0},{y:0,opacity:1,duration:.3,ease:"back.out(2)"},9.5);
+tl.to("#ruta",{strokeDashoffset:0,duration:.9,ease:"power2.inOut"},10);
+tl.fromTo("#s4 .p2",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},10.8);
+tl.fromTo("#s6 .paso",{x:-80,opacity:0},{x:0,opacity:1,duration:.3,ease:"back.out(2)"},15.1);
+tl.fromTo("#s6 .c3 .w",{x:60,opacity:0},{x:0,opacity:1,duration:.26,stagger:.14,ease:"back.out(2)"},16.2);
+tl.fromTo("#s7 .bar i",{scaleX:1},{scaleX:.12,duration:2.8,ease:"none"},17.7);
+tl.fromTo("#s8 .row",{x:-120,opacity:0},{x:0,opacity:1,duration:.32,stagger:.3,ease:"back.out(1.4)"},21.1);
+const o={v:0};tl.to(o,{v:10000,duration:.9,ease:"power2.out",onUpdate:()=>{document.getElementById("din").textContent="$"+(Math.round(o.v/100)*100).toLocaleString("es-CO")}},21.3);
+tl.to({}, {duration:.01},23.99);
+window.__timelines=window.__timelines||{};window.__timelines.boceto=tl;
+</script></body></html>

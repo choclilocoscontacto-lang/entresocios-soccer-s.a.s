@@ -1,0 +1,3895 @@
+{
+ "duracion": 803.74,
+ "ducking": 3,
+ "escenas": [
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 3.0,
+   "inicio": 0.0,
+   "dur": 1.2,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 8.0,
+   "inicio": 1.2,
+   "dur": 1.2,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 20.0,
+   "inicio": 2.4,
+   "dur": 1.2,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 3.0,
+   "inicio": 3.6,
+   "dur": 1.2,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 11.0,
+   "inicio": 4.8,
+   "dur": 1.2,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 23.0,
+   "inicio": 6.0,
+   "dur": 1.2,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 5.5,
+   "inicio": 7.2,
+   "dur": 1.2,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 14.0,
+   "inicio": 8.4,
+   "dur": 1.2,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 26.0,
+   "inicio": 9.6,
+   "dur": 1.2,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 5.5,
+   "inicio": 10.8,
+   "dur": 1.2,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 32.0,
+   "inicio": 12.0,
+   "dur": 1.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 3.0,
+   "inicio": 13.4,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 35.0,
+   "inicio": 14.8,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 5.5,
+   "inicio": 16.2,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 38.0,
+   "inicio": 17.6,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 8.0,
+   "inicio": 19.0,
+   "dur": 0.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 8.0,
+   "inicio": 19.6,
+   "dur": 1.6,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 44.0,
+   "inicio": 21.2,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 8.0,
+   "inicio": 22.8,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 47.0,
+   "inicio": 24.4,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 10.5,
+   "inicio": 26.0,
+   "dur": 2.1
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 12.0,
+   "inicio": 28.1,
+   "dur": 1.6,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 12.0,
+   "inicio": 29.7,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 9.4,
+   "inicio": 31.3,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 15.0,
+   "inicio": 32.9,
+   "dur": 1.05
+  },
+  {
+   "tipo": "clip",
+   "src": "cta.mp4",
+   "desde": 0,
+   "zoom": false,
+   "inicio": 33.95,
+   "dur": 9.25
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 13.0,
+   "inicio": 43.2,
+   "dur": 1.36,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 13.0,
+   "inicio": 44.56,
+   "dur": 1.36
+  },
+  {
+   "tipo": "frase",
+   "texto": "PRIMERO, LA ALTURA",
+   "rojo": [],
+   "amarillo": [
+    "ALTURA"
+   ],
+   "transicion": "flash",
+   "inicio": 45.92,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 15.5,
+   "inicio": 47.32,
+   "dur": 2.08
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 20.0,
+   "inicio": 49.4,
+   "dur": 2.06,
+   "encuadre": 1.15,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "foto",
+   "img": "f_vini_fla.jpg",
+   "nombre": "Vinícius Júnior",
+   "detalle": "Flamengo · llegó a Madrid en 2018",
+   "inicio": 51.46,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 24.0,
+   "inicio": 53.46,
+   "dur": 2.4,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 28.0,
+   "inicio": 55.86,
+   "dur": 2.4,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 32.0,
+   "inicio": 58.26,
+   "dur": 2.4,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 36.0,
+   "inicio": 60.66,
+   "dur": 1.94,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 18.0,
+   "inicio": 62.6,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 52.0,
+   "inicio": 65.0,
+   "dur": 2.4,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 18.0,
+   "inicio": 67.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 56.0,
+   "inicio": 69.8,
+   "dur": 0.74,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "foto",
+   "img": "f_ancelotti.jpg",
+   "nombre": "Carlo Ancelotti",
+   "detalle": "el técnico de su explosión",
+   "inicio": 70.54,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 31.0,
+   "inicio": 72.54,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 23.0,
+   "inicio": 74.94,
+   "dur": 2.46
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 4.5,
+   "inicio": 77.4,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 21.4,
+   "inicio": 79.4,
+   "dur": 1.05
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 4.2,
+   "inicio": 80.45,
+   "dur": 1.05
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 24.0,
+   "inicio": 81.5,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 26.5,
+   "inicio": 83.5,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 20.0,
+   "inicio": 84.7,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 53.0,
+   "inicio": 87.1,
+   "dur": 1.47
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 36.0,
+   "inicio": 88.57,
+   "dur": 1.47
+  },
+  {
+   "tipo": "frase",
+   "texto": "AQUÍ EMPIEZA EL PROBLEMA",
+   "rojo": [
+    "PROBLEMA"
+   ],
+   "amarillo": [],
+   "transicion": "flash",
+   "inicio": 90.04,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 23.0,
+   "inicio": 91.44,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 56.0,
+   "inicio": 93.84,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 28.0,
+   "inicio": 96.24,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 26.0,
+   "inicio": 98.64,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 59.0,
+   "inicio": 101.04,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 47.0,
+   "inicio": 103.44,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 29.0,
+   "inicio": 105.84,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 62.0,
+   "inicio": 108.24,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 30.5,
+   "inicio": 110.64,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 32.0,
+   "inicio": 113.04,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 65.0,
+   "inicio": 115.44,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 49.5,
+   "inicio": 117.84,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 35.0,
+   "inicio": 120.24,
+   "dur": 1.46
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 52.0,
+   "inicio": 121.7,
+   "dur": 2.12,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "ALGO CLARÍSIMO",
+   "rojo": [],
+   "amarillo": [
+    "CLARÍSIMO"
+   ],
+   "inicio": 123.82,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 35.5,
+   "inicio": 125.42,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 54.5,
+   "inicio": 127.92,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 71.0,
+   "inicio": 130.42,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 38.0,
+   "inicio": 132.92,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 4.0,
+   "inicio": 135.42,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 4.0,
+   "inicio": 137.92,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 4.0,
+   "inicio": 140.42,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 4.0,
+   "inicio": 142.92,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 64.0,
+   "inicio": 145.42,
+   "dur": 2.5,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 74.0,
+   "inicio": 147.92,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 41.0,
+   "inicio": 150.42,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 6.5,
+   "inicio": 152.92,
+   "dur": 0.98
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 60.0,
+   "inicio": 153.9,
+   "dur": 1.1,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "PRIMER GOLPE",
+   "rojo": [
+    "GOLPE"
+   ],
+   "amarillo": [],
+   "transicion": "sacudida",
+   "inicio": 155.0,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 12.4,
+   "inicio": 156.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 24.4,
+   "inicio": 158.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 6.7,
+   "inicio": 160.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 76.0,
+   "inicio": 162.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 15.4,
+   "inicio": 164.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 27.4,
+   "inicio": 166.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 9.2,
+   "inicio": 168.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 92.0,
+   "inicio": 170.3,
+   "dur": 0.92
+  },
+  {
+   "tipo": "frase",
+   "texto": "EL PREMIO NO ES PARA ÉL",
+   "rojo": [
+    "NO"
+   ],
+   "amarillo": [],
+   "transicion": "sacudida",
+   "inicio": 171.22,
+   "dur": 1.5
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 96.0,
+   "inicio": 172.72,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 80.0,
+   "inicio": 174.72,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 18.4,
+   "inicio": 177.12,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 83.0,
+   "inicio": 179.12,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 30.4,
+   "inicio": 181.52,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 86.0,
+   "inicio": 183.52,
+   "dur": 2.04
+  },
+  {
+   "tipo": "frase",
+   "texto": "SI NO GANA EL NUESTRO, NO VAMOS",
+   "rojo": [
+    "NO"
+   ],
+   "amarillo": [],
+   "inicio": 185.56,
+   "dur": 1.5
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 108.0,
+   "inicio": 187.06,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 89.0,
+   "inicio": 189.06,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 11.7,
+   "inicio": 191.46,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 92.0,
+   "inicio": 193.46,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 21.4,
+   "inicio": 195.86,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 95.0,
+   "inicio": 197.86,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 120.0,
+   "inicio": 200.26,
+   "dur": 1.22
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 98.0,
+   "inicio": 201.48,
+   "dur": 1.22
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 104.0,
+   "inicio": 202.7,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 107.0,
+   "inicio": 205.1,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 110.0,
+   "inicio": 207.5,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 113.0,
+   "inicio": 209.9,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 116.0,
+   "inicio": 212.3,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 119.0,
+   "inicio": 214.7,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 122.0,
+   "inicio": 217.1,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 125.0,
+   "inicio": 218.4,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 9.0,
+   "inicio": 219.7,
+   "dur": 0.3,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "SEGUNDO GOLPE",
+   "rojo": [
+    "GOLPE"
+   ],
+   "amarillo": [],
+   "transicion": "sacudida",
+   "inicio": 220.0,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 44.0,
+   "inicio": 221.3,
+   "dur": 1.1
+  },
+  {
+   "tipo": "foto",
+   "img": "f_mbappe.jpg",
+   "nombre": "Kylian Mbappé",
+   "detalle": "fichado en el verano de 2024",
+   "inicio": 222.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 11.5,
+   "inicio": 224.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 131.0,
+   "inicio": 226.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 14.0,
+   "inicio": 229.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 47.0,
+   "inicio": 231.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 16.5,
+   "inicio": 234.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 134.0,
+   "inicio": 236.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 19.0,
+   "inicio": 238.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 50.0,
+   "inicio": 241.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 21.5,
+   "inicio": 243.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 137.0,
+   "inicio": 246.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 24.0,
+   "inicio": 248.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 53.0,
+   "inicio": 250.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 26.5,
+   "inicio": 253.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 140.0,
+   "inicio": 255.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 29.0,
+   "inicio": 258.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 56.0,
+   "inicio": 260.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 31.5,
+   "inicio": 262.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 143.0,
+   "inicio": 265.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 34.0,
+   "inicio": 267.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 59.0,
+   "inicio": 270.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 36.5,
+   "inicio": 272.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 146.0,
+   "inicio": 274.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 39.0,
+   "inicio": 277.2,
+   "dur": 1.0
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 9.0,
+   "inicio": 278.2,
+   "dur": 0.46,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "TERCER GOLPE",
+   "rojo": [
+    "GOLPE"
+   ],
+   "amarillo": [],
+   "transicion": "sacudida",
+   "inicio": 278.66,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 9.0,
+   "inicio": 279.96,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 9.0,
+   "inicio": 282.16,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 12.0,
+   "inicio": 284.36,
+   "dur": 1.5
+  },
+  {
+   "tipo": "foto",
+   "img": "f_flick.jpg",
+   "nombre": "Hansi Flick",
+   "detalle": "el Barça 2024-25",
+   "inicio": 285.86,
+   "dur": 1.8
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 11.5,
+   "inicio": 287.66,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 11.5,
+   "inicio": 289.86,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 11.5,
+   "inicio": 292.06,
+   "dur": 1.34
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 21.0,
+   "inicio": 293.4,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 33.4,
+   "inicio": 295.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 14.2,
+   "inicio": 297.4,
+   "dur": 1.05
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 24.4,
+   "inicio": 298.45,
+   "dur": 1.05
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 12.0,
+   "inicio": 299.5,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 36.4,
+   "inicio": 301.5,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 12.0,
+   "inicio": 302.7,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 16.7,
+   "inicio": 304.7,
+   "dur": 1.8
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 18.0,
+   "inicio": 306.5,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 27.4,
+   "inicio": 308.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 39.4,
+   "inicio": 310.5,
+   "dur": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 152.0,
+   "inicio": 311.6,
+   "dur": 2.2,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 21.0,
+   "inicio": 313.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 24.0,
+   "inicio": 315.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 155.0,
+   "inicio": 317.8,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 36.0,
+   "inicio": 320.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 158.0,
+   "inicio": 322.0,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 24.0,
+   "inicio": 324.2,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 27.0,
+   "inicio": 326.2,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 161.0,
+   "inicio": 328.2,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 39.0,
+   "inicio": 330.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 164.0,
+   "inicio": 332.4,
+   "dur": 1.14
+  },
+  {
+   "tipo": "frase",
+   "texto": "AHÍ ESTÁ LA CLAVE",
+   "rojo": [],
+   "amarillo": [
+    "CLAVE"
+   ],
+   "transicion": "flash",
+   "inicio": 333.54,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 16.5,
+   "inicio": 334.94,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 14.0,
+   "inicio": 337.34,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 167.0,
+   "inicio": 339.74,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 19.0,
+   "inicio": 342.14,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 16.5,
+   "inicio": 344.54,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 170.0,
+   "inicio": 346.94,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 21.5,
+   "inicio": 349.34,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 19.0,
+   "inicio": 351.74,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 173.0,
+   "inicio": 354.14,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 24.0,
+   "inicio": 356.54,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 21.5,
+   "inicio": 358.94,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 176.0,
+   "inicio": 361.34,
+   "dur": 0.86
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 65.0,
+   "inicio": 362.2,
+   "dur": 1.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "EL CAPÍTULO DEL DINERO",
+   "rojo": [],
+   "amarillo": [],
+   "verde": [
+    "DINERO"
+   ],
+   "transicion": "zoom",
+   "inicio": 364.0,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 68.0,
+   "inicio": 365.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 71.0,
+   "inicio": 367.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 74.0,
+   "inicio": 370.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 77.0,
+   "inicio": 372.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 80.0,
+   "inicio": 375.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 83.0,
+   "inicio": 377.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 86.0,
+   "inicio": 379.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 89.0,
+   "inicio": 382.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 92.0,
+   "inicio": 384.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 95.0,
+   "inicio": 387.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 98.0,
+   "inicio": 389.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 101.0,
+   "inicio": 391.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 104.0,
+   "inicio": 394.2,
+   "dur": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 107.0,
+   "inicio": 395.45,
+   "dur": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 25.0,
+   "inicio": 396.7,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 179.0,
+   "inicio": 398.7,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 28.0,
+   "inicio": 401.1,
+   "dur": 0.78
+  },
+  {
+   "tipo": "foto",
+   "img": "f_xabi.jpg",
+   "nombre": "Xabi Alonso",
+   "detalle": "nuevo entrenador · 2025",
+   "inicio": 401.88,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 182.0,
+   "inicio": 403.88,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 19.2,
+   "inicio": 406.28,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 185.0,
+   "inicio": 408.28,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 34.0,
+   "inicio": 410.68,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 188.0,
+   "inicio": 412.68,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 30.4,
+   "inicio": 415.08,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 191.0,
+   "inicio": 417.08,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 42.4,
+   "inicio": 419.48,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 194.0,
+   "inicio": 421.48,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 43.0,
+   "inicio": 423.88,
+   "dur": 1.6
+  },
+  {
+   "tipo": "frase",
+   "texto": "EL ESTALLIDO",
+   "rojo": [
+    "ESTALLIDO"
+   ],
+   "amarillo": [],
+   "transicion": "sacudida",
+   "inicio": 425.48,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 10.5,
+   "inicio": 426.78,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 200.0,
+   "inicio": 429.18,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 13.0,
+   "inicio": 431.58,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 203.0,
+   "inicio": 433.98,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 15.5,
+   "inicio": 436.38,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 206.0,
+   "inicio": 438.78,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 18.0,
+   "inicio": 441.18,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 209.0,
+   "inicio": 443.58,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 20.5,
+   "inicio": 445.98,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 212.0,
+   "inicio": 448.38,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 23.0,
+   "inicio": 450.78,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 215.0,
+   "inicio": 453.18,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 25.5,
+   "inicio": 455.58,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 218.0,
+   "inicio": 457.98,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 28.0,
+   "inicio": 460.38,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 221.0,
+   "inicio": 462.78,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 30.5,
+   "inicio": 465.18,
+   "dur": 2.12
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 230.0,
+   "inicio": 467.3,
+   "dur": 1.32,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 233.0,
+   "inicio": 468.62,
+   "dur": 1.32
+  },
+  {
+   "tipo": "frase",
+   "texto": "YA ES UN HECHO",
+   "rojo": [
+    "HECHO"
+   ],
+   "amarillo": [],
+   "transicion": "flash",
+   "inicio": 469.94,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 236.0,
+   "inicio": 471.34,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 239.0,
+   "inicio": 473.74,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 242.0,
+   "inicio": 476.14,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 245.0,
+   "inicio": 478.54,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 248.0,
+   "inicio": 480.94,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 251.0,
+   "inicio": 483.34,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 254.0,
+   "inicio": 485.74,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 257.0,
+   "inicio": 488.14,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 260.0,
+   "inicio": 490.54,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 263.0,
+   "inicio": 492.94,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 266.0,
+   "inicio": 495.34,
+   "dur": 1.28
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 269.0,
+   "inicio": 496.62,
+   "dur": 1.28
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 21.0,
+   "inicio": 497.9,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 21.7,
+   "inicio": 499.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 33.4,
+   "inicio": 501.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 45.4,
+   "inicio": 503.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 24.2,
+   "inicio": 505.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 36.0,
+   "inicio": 507.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 36.4,
+   "inicio": 509.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 42.0,
+   "inicio": 511.9,
+   "dur": 0.9
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 49.0,
+   "inicio": 512.8,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 278.0,
+   "inicio": 514.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 48.4,
+   "inicio": 517.2,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 281.0,
+   "inicio": 519.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 26.7,
+   "inicio": 521.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 284.0,
+   "inicio": 523.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 58.0,
+   "inicio": 526.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 287.0,
+   "inicio": 528.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 39.4,
+   "inicio": 530.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 290.0,
+   "inicio": 532.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 51.4,
+   "inicio": 534.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 293.0,
+   "inicio": 536.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 67.0,
+   "inicio": 539.2,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 296.0,
+   "inicio": 541.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 29.2,
+   "inicio": 543.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 73.0,
+   "inicio": 545.6,
+   "dur": 0.7
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 116.0,
+   "inicio": 546.3,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 29.0,
+   "inicio": 548.7,
+   "dur": 1.31
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 26.5,
+   "inicio": 550.01,
+   "dur": 1.31
+  },
+  {
+   "tipo": "frase",
+   "texto": "VINO DE SU PROPIA CASA",
+   "rojo": [
+    "CASA"
+   ],
+   "amarillo": [],
+   "transicion": "sacudida",
+   "inicio": 551.32,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 14.0,
+   "inicio": 552.62,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 44.0,
+   "inicio": 555.02,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 72.0,
+   "inicio": 557.42,
+   "dur": 2.4,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 119.0,
+   "inicio": 559.82,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 31.5,
+   "inicio": 562.22,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 29.0,
+   "inicio": 564.62,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 16.5,
+   "inicio": 567.02,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 46.5,
+   "inicio": 569.42,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 76.0,
+   "inicio": 571.82,
+   "dur": 2.38,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 48.0,
+   "inicio": 574.2,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 36.5,
+   "inicio": 576.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 19.0,
+   "inicio": 578.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 42.0,
+   "inicio": 581.0,
+   "dur": 1.22
+  },
+  {
+   "tipo": "frase",
+   "texto": "JUSTICIA POÉTICA",
+   "rojo": [],
+   "amarillo": [
+    "POÉTICA"
+   ],
+   "transicion": "zoom",
+   "inicio": 582.22,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 51.0,
+   "inicio": 583.62,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 39.0,
+   "inicio": 585.62,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 21.5,
+   "inicio": 588.02,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 45.0,
+   "inicio": 590.42,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 42.4,
+   "inicio": 592.42,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 41.5,
+   "inicio": 594.42,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 24.0,
+   "inicio": 596.82,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 54.4,
+   "inicio": 599.22,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 57.0,
+   "inicio": 601.22,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 44.0,
+   "inicio": 603.22,
+   "dur": 1.48
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 5.0,
+   "inicio": 604.7,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 34.0,
+   "inicio": 606.7,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 31.7,
+   "inicio": 609.1,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 36.5,
+   "inicio": 611.1,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 45.4,
+   "inicio": 613.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 39.0,
+   "inicio": 615.5,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 12.5,
+   "inicio": 617.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 41.5,
+   "inicio": 619.9,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 57.4,
+   "inicio": 622.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 44.0,
+   "inicio": 624.3,
+   "dur": 1.35
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 34.2,
+   "inicio": 625.65,
+   "dur": 1.35
+  },
+  {
+   "tipo": "foto",
+   "img": "f_ancelotti_br.jpg",
+   "nombre": "Carlo Ancelotti",
+   "detalle": "seleccionador de Brasil",
+   "inicio": 627.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 46.5,
+   "inicio": 629.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 20.0,
+   "inicio": 631.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 49.0,
+   "inicio": 633.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 48.4,
+   "inicio": 635.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 51.5,
+   "inicio": 637.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 60.4,
+   "inicio": 640.2,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 54.0,
+   "inicio": 642.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 27.5,
+   "inicio": 644.6,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 49.0,
+   "inicio": 646.2,
+   "dur": 1.46,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿QUÉ TIENEN EN COMÚN?",
+   "rojo": [],
+   "amarillo": [
+    "COMÚN"
+   ],
+   "transicion": "flash",
+   "inicio": 647.66,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 51.5,
+   "inicio": 649.06,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 54.0,
+   "inicio": 651.46,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 56.5,
+   "inicio": 653.86,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 59.0,
+   "inicio": 656.26,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 61.5,
+   "inicio": 658.66,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 64.0,
+   "inicio": 661.06,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 66.5,
+   "inicio": 663.46,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 69.0,
+   "inicio": 665.86,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 71.5,
+   "inicio": 668.26,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 74.0,
+   "inicio": 670.66,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 76.5,
+   "inicio": 673.06,
+   "dur": 1.32
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 79.0,
+   "inicio": 674.38,
+   "dur": 1.32
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 0.5,
+   "inicio": 675.7,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 36.7,
+   "inicio": 677.7,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 51.4,
+   "inicio": 679.7,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 63.4,
+   "inicio": 681.7,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 39.2,
+   "inicio": 683.7,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 11.0,
+   "inicio": 685.7,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 125.0,
+   "inicio": 687.7,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 46.5,
+   "inicio": 689.9,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 128.0,
+   "inicio": 691.3,
+   "dur": 1.42,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "LEYENDA VS JUGADOR DE ÉPOCA",
+   "rojo": [],
+   "amarillo": [
+    "LEYENDA"
+   ],
+   "inicio": 692.72,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 131.0,
+   "inicio": 694.32,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 134.0,
+   "inicio": 696.72,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 137.0,
+   "inicio": 699.12,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 140.0,
+   "inicio": 701.52,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 143.0,
+   "inicio": 703.92,
+   "dur": 0.68
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 152.0,
+   "inicio": 704.6,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 155.0,
+   "inicio": 707.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 158.0,
+   "inicio": 709.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 161.0,
+   "inicio": 711.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 164.0,
+   "inicio": 714.2,
+   "dur": 2.18
+  },
+  {
+   "tipo": "frase",
+   "texto": "SE ACABÓ",
+   "rojo": [
+    "ACABÓ"
+   ],
+   "amarillo": [],
+   "transicion": "sacudida",
+   "inicio": 716.38,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 167.0,
+   "inicio": 717.58,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 170.0,
+   "inicio": 719.98,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 173.0,
+   "inicio": 722.38,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 176.0,
+   "inicio": 724.78,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 179.0,
+   "inicio": 727.18,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 182.0,
+   "inicio": 729.58,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 185.0,
+   "inicio": 731.98,
+   "dur": 2.32
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 49.0,
+   "inicio": 734.3,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 31.5,
+   "inicio": 736.7,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 61.5,
+   "inicio": 739.1,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 51.5,
+   "inicio": 741.5,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 34.0,
+   "inicio": 743.9,
+   "dur": 1.8
+  },
+  {
+   "tipo": "frase",
+   "texto": "EL FUTURO TENÍA OTRA CAMISETA",
+   "rojo": [],
+   "amarillo": [
+    "CAMISETA"
+   ],
+   "transicion": "zoom",
+   "inicio": 745.7,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 64.0,
+   "inicio": 747.3,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 54.0,
+   "inicio": 749.7,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 36.5,
+   "inicio": 752.1,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 66.5,
+   "inicio": 754.5,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 56.5,
+   "inicio": 756.9,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 39.0,
+   "inicio": 759.3,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 69.0,
+   "inicio": 761.7,
+   "dur": 1.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 61.5,
+   "inicio": 763.2,
+   "dur": 2.26,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "UNA LECCIÓN",
+   "rojo": [],
+   "amarillo": [
+    "LECCIÓN"
+   ],
+   "inicio": 765.46,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 64.0,
+   "inicio": 766.86,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 66.5,
+   "inicio": 769.36,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 69.0,
+   "inicio": 771.86,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 71.5,
+   "inicio": 774.36,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 74.0,
+   "inicio": 776.86,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 76.5,
+   "inicio": 779.36,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 79.0,
+   "inicio": 781.86,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 81.5,
+   "inicio": 784.36,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 84.0,
+   "inicio": 786.86,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 86.5,
+   "inicio": 789.36,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 89.0,
+   "inicio": 791.86,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 91.5,
+   "inicio": 794.36,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 94.0,
+   "inicio": 796.86,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 96.5,
+   "inicio": 799.36,
+   "dur": 2.5
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 99.0,
+   "inicio": 801.86,
+   "dur": 1.88
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "texto": "LA CAÍDA DE VINÍCIUS",
+   "inicio": 0.3,
+   "dur": 1.6
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el Balón de Oro",
+   "inicio": 10.92,
+   "dur": 1.6,
+   "pos": "abajo-der",
+   "amarillo": [
+    "Oro"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "pitos en su propio estadio",
+   "inicio": 13.48,
+   "dur": 1.6,
+   "pos": "abajo-izq",
+   "color": "rojo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el rey de la provocación",
+   "inicio": 20.98,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "amarillo": [
+    "rey"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "nadie en Madrid quiere admitirlo",
+   "inicio": 27.54,
+   "dur": 1.6,
+   "pos": "abajo-izq",
+   "color": "rojo"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "2018 · 18 AÑOS",
+   "inicio": 50.54,
+   "dur": 0.9,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "45 MILLONES €",
+   "inicio": 53.62,
+   "dur": 1.6,
+   "pos": "arriba-izq",
+   "tema": "verde"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "le pegaba al banderín",
+   "inicio": 61.36,
+   "dur": 1.6,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "FINAL CHAMPIONS 2022",
+   "inicio": 78.58,
+   "dur": 1.6,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "WEMBLEY 2024",
+   "inicio": 83.62,
+   "dur": 1.6,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el mejor jugador del mundo",
+   "inicio": 88.46,
+   "dur": 1.56,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "mejor"
+   ]
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "taparse la boca"
+    ],
+    [
+     "2",
+     "señalar el escudo"
+    ],
+    [
+     "3",
+     "«a segunda»"
+    ],
+    [
+     "4",
+     "90' contra el árbitro"
+    ]
+   ],
+   "inicio": 101.22,
+   "dur": 10.0,
+   "pos": "izq",
+   "tiempos": [
+    100.9,
+    101.9,
+    105.6,
+    108.4
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "«carácter de ganador»",
+   "inicio": 112.62,
+   "dur": 1.8,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "no al racismo",
+   "inicio": 129.7,
+   "dur": 2.0,
+   "pos": "centro",
+   "color": "rojo",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el futbolista, no la persona",
+   "inicio": 150.98,
+   "dur": 2.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Rodri · Manchester City",
+   "inicio": 173.04,
+   "dur": 1.8,
+   "pos": "abajo-izq",
+   "azul": [
+    "Rodri"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "campeón de la Eurocopa",
+   "inicio": 176.06,
+   "dur": 1.6,
+   "pos": "abajo-der",
+   "amarillo": [
+    "Eurocopa"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "viaje a París, cancelado",
+   "inicio": 180.82,
+   "dur": 1.8,
+   "pos": "abajo-izq",
+   "color": "rojo"
+  },
+  {
+   "tipo": "post",
+   "usuario": "Vini Jr.",
+   "handle": "@vinijr",
+   "texto": "Lo haré 10 veces si es necesario. Ellos no están preparados.",
+   "inicio": 187.76,
+   "dur": 4.2,
+   "pos": "der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "fiesta montada, sin invitados",
+   "inicio": 202.0,
+   "dur": 1.8,
+   "pos": "abajo-izq",
+   "color": "rojo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "trabajo o rabia",
+   "inicio": 212.44,
+   "dur": 2.0,
+   "pos": "abajo-der",
+   "rojo": [
+    "rabia"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "VERANO 2024",
+   "inicio": 225.66,
+   "dur": 1.5,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "la misma banda izquierda",
+   "inicio": 233.86,
+   "dur": 1.8,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "BOTA DE ORO 2024-25",
+   "inicio": 252.82,
+   "dur": 1.67,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "contador",
+   "valor": 40,
+   "inicio": 254.54,
+   "dur": 2.0,
+   "pos": "arriba-der",
+   "prefijo": "+",
+   "etiqueta": "goles de Mbappé"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el Bernabéu ya tenía nuevo ídolo",
+   "inicio": 260.84,
+   "dur": 2.0,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "ídolo"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Lamine · Pedri · Raphinha · Lewandowski",
+   "inicio": 287.72,
+   "dur": 2.8,
+   "pos": "abajo",
+   "azul": [
+    "Lamine",
+    "Pedri",
+    "Raphinha",
+    "Lewandowski"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "REAL MADRID 0-4 BARÇA",
+   "inicio": 293.44,
+   "dur": 2.2,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "BARÇA 5-2 · SUPERCOPA",
+   "inicio": 299.56,
+   "dur": 2.2,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "BARÇA 3-2 · COPA DEL REY",
+   "inicio": 303.18,
+   "dur": 2.4,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "BARÇA 4-3 · MONTJUÏC",
+   "inicio": 307.1,
+   "dur": 2.4,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "4 CLÁSICOS · 4 VICTORIAS",
+   "inicio": 311.58,
+   "dur": 2.2,
+   "pos": "centro",
+   "mayus": true,
+   "tema": "azul"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "17 AÑOS",
+   "inicio": 327.46,
+   "dur": 1.6,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "en la pelea por el Balón de Oro",
+   "inicio": 346.66,
+   "dur": 2.0,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "Oro"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "del podio a actor secundario",
+   "inicio": 359.34,
+   "dur": 2.2,
+   "pos": "abajo-der",
+   "color": "rojo"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "1.000 MILLONES €",
+   "inicio": 377.8,
+   "dur": 1.8,
+   "pos": "centro",
+   "tema": "verde",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "CONTRATO HASTA 2027",
+   "inicio": 380.42,
+   "dur": 1.8,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "nadie está por encima del escudo",
+   "inicio": 393.12,
+   "dur": 2.2,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "VERANO 2025",
+   "inicio": 397.54,
+   "dur": 1.5,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "presionar · defender · correr",
+   "inicio": 408.42,
+   "dur": 2.4,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "OCTUBRE 2025 · CLÁSICO",
+   "inicio": 427.78,
+   "dur": 2.0,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "titular",
+   "medio": "Lo que captaron las cámaras",
+   "texto": "«Me voy del equipo, mejor me voy»",
+   "resaltar": "me voy",
+   "inicio": 442.6,
+   "dur": 3.4,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "80.000 PERSONAS",
+   "inicio": 447.54,
+   "dur": 1.6,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "pidió disculpas",
+   "inicio": 457.76,
+   "dur": 1.8,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el entrenador, en segundo plano",
+   "inicio": 463.5,
+   "dur": 2.0,
+   "pos": "abajo-izq",
+   "color": "rojo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "partido tras partido sin marcar",
+   "inicio": 473.52,
+   "dur": 2.2,
+   "pos": "abajo-der",
+   "color": "rojo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "preguntas incómodas",
+   "inicio": 484.5,
+   "dur": 1.8,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "ENERO 2026",
+   "inicio": 497.94,
+   "dur": 1.6,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "BARÇA 3-2 · SUPERCOPA",
+   "inicio": 504.18,
+   "dur": 2.0,
+   "pos": "arriba-der",
+   "mayus": true,
+   "tema": "azul"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Xabi Alonso, destituido",
+   "inicio": 516.06,
+   "dur": 2.0,
+   "pos": "abajo-izq",
+   "color": "rojo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el vestuario · los egos",
+   "inicio": 525.6,
+   "dur": 2.0,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "pitos en el Bernabéu",
+   "inicio": 555.78,
+   "dur": 2.0,
+   "pos": "abajo-izq",
+   "color": "rojo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "su propia gente, en contra",
+   "inicio": 573.18,
+   "dur": 2.0,
+   "pos": "abajo-der",
+   "color": "rojo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "selección de Brasil",
+   "inicio": 608.38,
+   "dur": 1.8,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "Brasil"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "partidos grises",
+   "inicio": 619.4,
+   "dur": 1.6,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Raphinha",
+   "inicio": 634.72,
+   "dur": 1.6,
+   "pos": "abajo-izq",
+   "azul": [
+    "Raphinha"
+   ]
+  },
+  {
+   "tipo": "linea_tiempo",
+   "hitos": [
+    {
+     "anio": "1",
+     "texto": "Balón de Oro"
+    },
+    {
+     "anio": "2",
+     "texto": "Mbappé"
+    },
+    {
+     "anio": "3",
+     "texto": "clásicos"
+    },
+    {
+     "anio": "4",
+     "texto": "renovación"
+    },
+    {
+     "anio": "5",
+     "texto": "Xabi Alonso"
+    },
+    {
+     "anio": "6",
+     "texto": "sin goles"
+    },
+    {
+     "anio": "7",
+     "texto": "pitos",
+     "destacar": true
+    }
+   ],
+   "inicio": 649.08,
+   "dur": 9.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "subió el volumen",
+   "inicio": 668.42,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "color": "rojo"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "MUNDIAL 2022",
+   "inicio": 679.74,
+   "dur": 1.6,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "15 AÑOS",
+   "inicio": 690.22,
+   "dur": 1.5,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "enorme talento",
+   "inicio": 706.5,
+   "dur": 1.6,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "talento"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el mito del sucesor de Cristiano",
+   "inicio": 724.54,
+   "dur": 2.2,
+   "pos": "abajo-der",
+   "rojo": [
+    "mito"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Rocafonda · La Masia",
+   "inicio": 749.64,
+   "dur": 2.2,
+   "pos": "abajo-izq",
+   "azul": [
+    "Masia"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "la actitud decide",
+   "inicio": 769.02,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "amarillo": [
+    "actitud"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "déjamelo en los comentarios",
+   "inicio": 792.0,
+   "dur": 2.0,
+   "pos": "abajo-izq"
+  }
+ ],
+ "musica": [
+  {
+   "inicio": 0,
+   "dur": 34.5,
+   "desde": 250,
+   "volumen": 0.26,
+   "volumen_fin": 0.2,
+   "fade_in": 0.2,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 34,
+   "dur": 11.5,
+   "desde": 110,
+   "volumen": 0.08,
+   "volumen_fin": 0.08,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 45,
+   "dur": 45.5,
+   "desde": 150,
+   "volumen": 0.1,
+   "volumen_fin": 0.13,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 90,
+   "dur": 32.2,
+   "desde": 175,
+   "volumen": 0.12,
+   "volumen_fin": 0.14,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 121.7,
+   "dur": 32.7,
+   "desde": 40,
+   "volumen": 0.06,
+   "volumen_fin": 0.07,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 153.9,
+   "dur": 66.3,
+   "desde": 255,
+   "volumen": 0.18,
+   "volumen_fin": 0.22,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 219.7,
+   "dur": 59.0,
+   "desde": 120,
+   "volumen": 0.1,
+   "volumen_fin": 0.13,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 278.2,
+   "dur": 56.7,
+   "desde": 310,
+   "volumen": 0.18,
+   "volumen_fin": 0.24,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 334.4,
+   "dur": 62.8,
+   "desde": 60,
+   "volumen": 0.09,
+   "volumen_fin": 0.11,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 396.7,
+   "dur": 71.1,
+   "desde": 318,
+   "volumen": 0.16,
+   "volumen_fin": 0.22,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 467.3,
+   "dur": 79.5,
+   "desde": 175,
+   "volumen": 0.12,
+   "volumen_fin": 0.14,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 546.3,
+   "dur": 58.9,
+   "desde": 300,
+   "volumen": 0.16,
+   "volumen_fin": 0.22,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 604.7,
+   "dur": 71.5,
+   "desde": 0,
+   "volumen": 0.1,
+   "volumen_fin": 0.12,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 675.7,
+   "dur": 59.1,
+   "desde": 40,
+   "volumen": 0.07,
+   "volumen_fin": 0.09,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 734.3,
+   "dur": 29.4,
+   "desde": 310,
+   "volumen": 0.14,
+   "volumen_fin": 0.2,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 763.2,
+   "dur": 40.54,
+   "desde": 150,
+   "volumen": 0.1,
+   "volumen_fin": 0.1,
+   "fade_in": 1.0,
+   "fade_out": 1.5
+  }
+ ],
+ "sonidos": [
+  {
+   "tipo": "whoosh",
+   "inicio": 0,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 3.6,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 8.4,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 19.35,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 42.95,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "dinero",
+   "inicio": 53.62,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 62.35,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 77.15,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 89.79,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 121.45,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 153.65,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 155.0,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "riser",
+   "inicio": 168.34,
+   "volumen": 0.3
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 171.22,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "pop",
+   "inicio": 187.76,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 202.45,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 219.45,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 220.0,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "tic",
+   "inicio": 254.54,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 277.95,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 278.66,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 293.15,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 306.25,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 333.29,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 361.95,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "dinero",
+   "inicio": 377.8,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 396.45,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 425.48,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "riser",
+   "inicio": 425.78,
+   "volumen": 0.3
+  },
+  {
+   "tipo": "camara",
+   "inicio": 442.6,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 467.05,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 497.65,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 512.55,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 546.05,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "riser",
+   "inicio": 549.32,
+   "volumen": 0.3
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 551.32,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 573.95,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 604.45,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 645.95,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "tic",
+   "inicio": 649.38,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 649.63,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 649.88,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 650.13,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 650.38,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 650.63,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 650.88,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 675.45,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 691.05,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 704.35,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 716.38,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 734.05,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 762.95,
+   "volumen": 0.4
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "inicio": 240.08,
+  "fin": 282.08,
+  "resaltar": [
+   "HELICÓPTERO",
+   "SEPARADOS"
+  ]
+ },
+ {
+  "inicio": 285.12,
+  "fin": 338.52,
+  "resaltar": [
+   "REDUCIDOR",
+   "DOBLE"
+  ]
+ },
+ {
+  "inicio": 477.66,
+  "fin": 521.14,
+  "resaltar": [
+   "NPCs",
+   "MISIÓN"
+  ]
+ },
+ {
+  "inicio": 672.92,
+  "fin": 715.86,
+  "resaltar": [
+   "ROPA",
+   "GORRA"
+  ]
+ },
+ {
+  "inicio": 949.42,
+  "fin": 991.38,
+  "resaltar": [
+   "SNAPMATIC",
+   "UBICACIÓN"
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "inicio": 82.82,
+  "fin": 128.82,
+  "resaltar": [
+   "NO",
+   "TRAMPA"
+  ]
+ },
+ {
+  "inicio": 309.3,
+  "fin": 353.48,
+  "resaltar": [
+   "TODOS",
+   "GRATIS"
+  ]
+ },
+ {
+  "inicio": 353.48,
+  "fin": 389.26,
+  "resaltar": [
+   "SÍ",
+   "DESPUÉS"
+  ]
+ },
+ {
+  "inicio": 186.0,
+  "fin": 228.36,
+  "resaltar": [
+   "CLÁSICOS",
+   "DAÑO"
+  ]
+ },
+ {
+  "inicio": 426.64,
+  "fin": 461.34,
+  "resaltar": [
+   "ULTIMATE",
+   "ESTÁNDAR"
+  ]
+ }
+]

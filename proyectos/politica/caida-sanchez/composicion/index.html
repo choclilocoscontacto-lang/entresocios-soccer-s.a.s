@@ -1,0 +1,1400 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Anton&family=Lato:ital,wght@1,700&family=Space+Mono:wght@700&family=Playfair+Display:ital,wght@1,600&display=block" rel="stylesheet">
+<style>
+  /* ===== Estilo de la referencia (ver estilo.md) ===== */
+  :root {
+    --blanco: #ffffff;
+    --rojo: #ff3b4e;
+    --glow-blanco: 0 0 6px rgba(255,255,255,.9), 0 0 18px rgba(255,255,255,.55), 0 0 40px rgba(255,255,255,.25);
+    --glow-rojo: 0 0 4px rgba(255,80,95,.95), 0 0 16px rgba(255,59,78,.7), 0 0 36px rgba(255,59,78,.35);
+    --contorno: 0 0 2px rgba(0,0,0,.9), 0 2px 4px rgba(0,0,0,.8), 0 4px 14px rgba(0,0,0,.6);
+    --sombra: 0 4px 14px rgba(0,0,0,.55);
+  }
+  html, body { margin: 0; background: #000; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #000;
+           font-family: "Montserrat", "Segoe UI", Arial, sans-serif; }
+  .clip { position: absolute; inset: 0; }
+  .escena { z-index: 1; }
+  video.escena { width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%;
+                 filter: contrast(1.12) saturate(.88) brightness(.92); }
+
+  /* Viñeta + gradación oscura permanente */
+  #vineta { position: absolute; inset: 0; z-index: 5; pointer-events: none;
+            background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); }
+
+  /* 1. Tarjeta de frase: fondo negro con cuadrícula */
+  .cuadricula { display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(ellipse at center, rgba(0,0,0,0) 40%, rgba(0,0,0,.85) 100%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.30) 0 2px, transparent 2px 96px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.30) 0 2px, transparent 2px 96px),
+      #050505; }
+  .frase { color: var(--blanco); font-weight: 800; font-size: 104px; letter-spacing: -1px;
+           text-shadow: var(--glow-blanco); text-transform: uppercase; text-align: center; max-width: 1600px; }
+  /* Contraste de caja: minúsculas por defecto (acción menor), MAYÚSCULAS para lo que se resalta */
+  .mayus { text-transform: uppercase !important; letter-spacing: 1px; }
+  /* Golpe de gancho (capa "titulo") */
+  .titulo { color: var(--blanco); font-weight: 900; font-size: 170px; line-height: 1; letter-spacing: -2px;
+            text-align: center; max-width: 1700px; text-transform: none;
+            text-shadow: var(--contorno), var(--glow-blanco); }
+  .titulo.mayus { letter-spacing: 2px; }
+  #flash { position: absolute; inset: 0; z-index: 8; background: #fff; opacity: 0; pointer-events: none; }
+
+  /* Palabra clave en amarillo y cursiva (estilo referencia Mourinho) */
+  .amarillo { color: #ffd60a !important; text-shadow: 0 0 2px rgba(0,0,0,.9), 0 3px 8px rgba(0,0,0,.7), 0 0 22px rgba(255,214,10,.45) !important; }
+  .cursiva { font-style: italic; }
+
+  /* Foto de internet a pantalla completa */
+  .foto { background: #000; overflow: hidden; }
+  .foto-fondo { position: absolute; inset: -40px; background-size: cover; background-position: center;
+                filter: blur(30px) brightness(.45) saturate(.8); }
+  .foto-img { position: absolute; left: 50%; top: 50%; max-width: 92%; max-height: 92%; transform-origin: 50% 50%;
+              translate: -50% -50%; box-shadow: 0 20px 60px rgba(0,0,0,.6); filter: contrast(1.05); }
+  .foto.bn .foto-img, .foto.bn .foto-fondo { filter: grayscale(1) contrast(1.1); }
+  .rotulo { position: absolute; left: 90px; bottom: 110px; z-index: 3; }
+  .rot-nom { background: #fff; color: #111; font-weight: 900; font-style: italic; font-size: 54px; padding: 8px 26px;
+             text-transform: uppercase; }
+  .rot-det { display: inline-block; background: #ffd60a; color: #111; font-weight: 800; font-size: 32px; padding: 4px 18px; }
+
+  /* Camiseta con dorsal */
+  .camiseta-esc { display: flex; flex-direction: column; align-items: center; justify-content: center;
+                  background: radial-gradient(circle at 50% 45%, #163a63 0, #050b14 70%); }
+  .camiseta { width: 620px; height: 650px; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); }
+  .cam-num { font-family: "Montserrat"; font-weight: 900; font-size: 170px; fill: #0b2a4a; }
+  .cam-nom { font-family: "Montserrat"; font-weight: 900; font-size: 34px; fill: #0b2a4a; letter-spacing: 4px; }
+  .cam-pie { margin-top: 10px; color: #fff; font-weight: 800; font-size: 56px; text-shadow: var(--glow-blanco); }
+
+  /* Paneles de datos (barras, línea de tiempo) */
+  .panel { background: rgba(8,10,16,.82); border-left: 8px solid #ffd60a; border-radius: 10px; padding: 34px 44px;
+           box-shadow: 0 20px 50px rgba(0,0,0,.55); color: #fff; }
+  .barras { width: 760px; }
+  .b-tit { font-weight: 900; font-style: italic; font-size: 40px; margin-bottom: 22px; text-transform: uppercase; }
+  .b-fila { display: grid; grid-template-columns: 210px 1fr 110px; align-items: center; gap: 18px; margin: 14px 0; }
+  .b-eti { font-weight: 800; font-size: 32px; }
+  .b-pista { height: 34px; background: rgba(255,255,255,.12); border-radius: 6px; overflow: hidden; }
+  .b-barra { height: 100%; background: linear-gradient(90deg, #75aadb, #b9dbff); border-radius: 6px; }
+  .b-barra.b-dest { background: linear-gradient(90deg, #ffb703, #ffd60a); box-shadow: 0 0 18px rgba(255,214,10,.6); }
+  .b-val { font-weight: 900; font-size: 44px; text-align: right; }
+  .lt { position: relative; width: 1500px; height: 230px; }
+  .lt-linea { position: absolute; left: 40px; right: 40px; top: 118px; height: 6px; background: #ffd60a; border-radius: 3px; }
+  .lt-hito { position: absolute; top: 20px; width: 300px; margin-left: -150px; text-align: center; }
+  .lt-anio { font-weight: 900; font-size: 50px; }
+  .lt-punto { width: 34px; height: 34px; margin: 14px auto; border-radius: 50%; background: #fff; border: 6px solid #ffd60a; }
+  .lt-punto.lt-dest { background: #ff3b4e; box-shadow: 0 0 20px rgba(255,59,78,.8); }
+  .lt-txt { font-weight: 700; font-size: 28px; opacity: .9; }
+
+  /* Contador */
+  .contador { text-align: center; }
+  .ct-num { color: #fff; font-weight: 900; font-size: 190px; line-height: 1; text-shadow: var(--contorno), var(--glow-blanco); }
+  .ct-eti { color: #fff; font-weight: 800; font-size: 54px; margin-top: 8px; text-shadow: var(--contorno); }
+
+  /* Publicación de redes */
+  .post { width: 640px; background: #fff; border-radius: 22px; overflow: hidden; color: #111;
+          box-shadow: 0 24px 60px rgba(0,0,0,.6); font-family: "Segoe UI", Arial, sans-serif; }
+  .po-img { width: 100%; height: 400px; object-fit: cover; display: block; }
+  .po-cab { display: flex; align-items: center; gap: 16px; padding: 20px 24px 6px; }
+  .po-av { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: #ccc; }
+  .po-usr { font-weight: 800; font-size: 30px; }
+  .po-handle { font-size: 24px; color: #777; }
+  .po-txt { font-size: 40px; font-weight: 700; padding: 6px 24px 26px; }
+
+  /* Titular de prensa con marcador */
+  .titular { width: 1100px; background: #f7f5ef; color: #111; padding: 40px 54px 50px; border-radius: 6px;
+             box-shadow: 0 30px 70px rgba(0,0,0,.7); font-family: Georgia, "Times New Roman", serif; }
+  .ti-medio { font-family: "Montserrat"; font-weight: 900; font-size: 30px; color: #c1121f; letter-spacing: 3px;
+              text-transform: uppercase; margin-bottom: 16px; }
+  .ti-txt { font-size: 62px; line-height: 1.2; font-weight: 700; }
+  .ti-res { position: relative; display: inline; }
+  .ti-marca { position: absolute; left: -6px; right: -6px; top: 18%; bottom: 4%; background: #ff2d2d; opacity: .85; z-index: 0; }
+  .ti-r { position: relative; z-index: 1; color: #fff; }
+  .rojo { color: var(--rojo) !important; text-shadow: var(--glow-rojo) !important; }
+  /* Sobre video, el rojo lleva contorno oscuro para leerse en fondos con movimiento */
+  .capa .rojo { text-shadow: var(--contorno), var(--glow-rojo) !important; }
+
+  /* 2-3. Subtítulo dinámico y cifra grande sobre el clip */
+  .capa { z-index: 6; }
+  .centro { display: flex; align-items: center; justify-content: center; }
+  /* Posiciones de textos y cifras sobre el video (se elige según el espacio libre del clip) */
+  .capa[class*="pos-"] { display: flex; box-sizing: border-box; padding: 120px 150px; }
+  .pos-centro     { align-items: center;     justify-content: center; }
+  .pos-arriba     { align-items: flex-start; justify-content: center; }
+  .pos-abajo      { align-items: flex-end;   justify-content: center; padding-bottom: 150px !important; }
+  .pos-izq        { align-items: center;     justify-content: flex-start; }
+  .pos-der        { align-items: center;     justify-content: flex-end; }
+  .pos-arriba-izq { align-items: flex-start; justify-content: flex-start; }
+  .pos-arriba-der { align-items: flex-start; justify-content: flex-end; }
+  .pos-abajo-izq  { align-items: flex-end;   justify-content: flex-start; padding-bottom: 150px !important; }
+  .pos-abajo-der  { align-items: flex-end;   justify-content: flex-end;   padding-bottom: 150px !important; }
+  [class*="pos-"][class*="izq"] > div { text-align: left; }
+  [class*="pos-"][class*="der"] > div { text-align: right; }
+  .subtitulo { color: var(--blanco); font-weight: 800; font-size: 76px; text-transform: none;
+               text-shadow: var(--contorno), var(--glow-blanco); text-align: center; max-width: 1500px; }
+  .cifra { color: var(--blanco); font-weight: 900; font-size: 150px; letter-spacing: -2px;
+           text-shadow: var(--glow-blanco), var(--sombra); }
+
+  /* 4. Escena de papel arrugado */
+  .papel { background: #e9e8e4; filter: none; }
+  /* ===== lamina: gancho estilo Fútbol Flash ===== */
+  .lamina { overflow: hidden; filter: none; }
+  .lm-crema { background: radial-gradient(ellipse at 50% 45%, #f6f3ee 0%, #ebe6de 60%, #d9d2c6 100%); }
+  .lm-noche { background: radial-gradient(ellipse at 50% 50%, #26344a 0%, #121b2b 55%, #070b13 100%); }
+  .lm-pal { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+            font-family: "Anton", sans-serif; font-size: 330px; letter-spacing: 6px; line-height: 1; white-space: nowrap;
+            text-transform: uppercase; }
+  .lm-oscuro { color: #262626; } .lm-rojo { color: #b3261e; } .lm-claro { color: #e9e4da; } .lm-dorado { color: #a07a2c; }
+  .lm-noche .lm-oscuro { color: #e9e4da; }
+  .lm-fig { position: absolute; bottom: 0; }
+  .lm-fig img { height: 100%; display: block; filter: drop-shadow(0 18px 24px rgba(0,0,0,.28)); }
+  .lm-izq { left: 6%; } .lm-der { right: 6%; } .lm-centro { left: 0; right: 0; display: flex; justify-content: center; }
+  .lm-fan { position: absolute; top: 0; left: 0; opacity: .35; filter: blur(3px) sepia(.6) !important; }
+  .lm-noche .lm-fan { filter: brightness(0) invert(1) sepia(1) hue-rotate(180deg) saturate(5) brightness(.7) blur(2px) !important; }
+  .lm-noche .lm-img { filter: brightness(0) invert(1) drop-shadow(0 0 30px rgba(140,180,255,.6)); }
+  .lm-pol { position: absolute; top: 18%; background: #fff; padding: 18px 18px 64px; box-shadow: 0 26px 50px rgba(0,0,0,.35);
+            transform: rotate(var(--g)); }
+  .lm-pol img { display: block; width: 560px; height: 380px; object-fit: cover; object-position: 50% 30%; }
+  .lm-pol-pie { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; font-family: "Montserrat"; font-weight: 800;
+                font-size: 22px; letter-spacing: 6px; color: #333; text-transform: uppercase; }
+  .lm-pol-der { right: 9%; } .lm-pol-izq { left: 9%; }
+  .lm-num { position: absolute; top: 50%; transform: translateY(-50%); text-align: center; }
+  .lm-n-der { right: 10%; } .lm-n-izq { left: 10%; } .lm-n-centro { left: 50%; transform: translate(-50%, -50%); }
+  .lm-numv { font-family: "Anton", sans-serif; font-size: 300px; line-height: 1; }
+  .lm-pie { font-family: "Montserrat"; font-weight: 800; font-size: 24px; letter-spacing: 10px; color: #333; text-transform: uppercase; margin-top: 14px; }
+  .lm-noche .lm-pie { color: #c9d2e0; }
+  .lm-pie-solo { position: absolute; bottom: 11%; left: 0; right: 0; text-align: center; }
+  .lm-tag { position: absolute; top: 0; right: 12%; width: 250px; text-align: center; transform-origin: 50% 0; }
+  .lm-cuerda { width: 4px; height: 120px; margin: 0 auto; background: #6b5a3a; }
+  .lm-tag-oro .lm-tagv, .lm-tag-gris .lm-tagv { font-family: "Anton", sans-serif; font-size: 130px; line-height: 1; padding: 50px 0 0;
+            clip-path: polygon(50% 0, 100% 18%, 100% 100%, 0 100%, 0 18%); }
+  .lm-tag-oro .lm-tagv { background: #c9a227; color: #1a1a1a; } .lm-tag-gris .lm-tagv { background: #a9a9a9; color: #1a1a1a; }
+  .lm-tags { font-family: "Anton", sans-serif; font-size: 44px; color: #1a1a1a; margin-top: -10px; padding-bottom: 20px; }
+  .lm-tag-oro .lm-tags { background: #c9a227; } .lm-tag-gris .lm-tags { background: #a9a9a9; }
+  .lm-cur { position: absolute; font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 64px; color: #a07a2c; }
+  .lm-noche .lm-cur { color: #e8d9a8; }
+  .lm-c-abajo-der { right: 12%; bottom: 16%; } .lm-c-abajo-izq { left: 12%; bottom: 16%; }
+  .lm-c-arriba-der { right: 12%; top: 14%; } .lm-c-arriba-izq { left: 12%; top: 14%; } .lm-c-centro { left: 0; right: 0; bottom: 20%; text-align: center; }
+  .lm-cita { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 140px;
+             font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 130px; color: #d9b45a;
+             background: radial-gradient(ellipse, rgba(40,30,10,.55), rgba(0,0,0,.85)); }
+  .papel::before { content: ""; position: absolute; inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='0.004 0.006' numOctaves='5' seed='7'/><feDiffuseLighting lighting-color='%23f4f3ef' surfaceScale='5'><feDistantLight azimuth='45' elevation='55'/></feDiffuseLighting></filter><rect width='100%' height='100%' filter='url(%23p)'/></svg>");
+    opacity: .95; }
+  .papel::after { content: ""; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,.22) 100%); }
+  .figuras { position: absolute; inset: 0; z-index: 2; display: flex; align-items: flex-end;
+             justify-content: center; gap: 160px; }
+  .figura { display: flex; flex-direction: column; align-items: center; }
+  .cuerpo { position: relative; }
+  .figura img { height: 720px; display: block; filter: drop-shadow(0 18px 22px rgba(0,0,0,.35)); }
+  .etiqueta { font-weight: 800; font-size: 64px; color: #111; margin-bottom: 14px; }
+  .sobre { position: absolute; left: 50%; top: 30%; transform: translateX(-50%); color: #fff;
+           font-weight: 900; font-size: 92px; text-shadow: var(--sombra), var(--glow-blanco); }
+  .nombre { font-weight: 800; font-size: 34px; color: #333; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 2px; }
+  .papel-titulo { position: absolute; top: 60px; width: 100%; text-align: center; z-index: 2;
+                  font-weight: 900; font-size: 72px; color: #111; }
+  .regla { position: absolute; right: -90px; top: 0; bottom: 0; width: 34px;
+    background: repeating-linear-gradient(180deg, #222 0 3px, transparent 3px 24px) right / 34px 100% no-repeat,
+                repeating-linear-gradient(180deg, #222 0 3px, transparent 3px 8px) right / 18px 100% no-repeat;
+    border-right: 3px solid #222; }
+  .regla-txt { position: absolute; right: -250px; top: 45%; font-weight: 900; font-size: 56px; color: #111; }
+
+  /* 5. Foco (spotlight) sobre un jugador */
+  .foco { z-index: 4; background: radial-gradient(circle at var(--x) var(--y),
+           rgba(255,236,140,.38) 0, rgba(255,236,140,.22) calc(var(--r) * .7),
+           rgba(0,0,0,.35) calc(var(--r) * 1.15), rgba(0,0,0,.45) 100%); }
+
+  /* 6. Marcador táctico */
+  .marcador { position: absolute; transform: translate(-50%, -100%); display: flex; flex-direction: column;
+              align-items: center; }
+  .m-txt { color: #fff; font-weight: 800; font-size: 44px; text-shadow: var(--sombra); white-space: nowrap; }
+  .m-tri { width: 0; height: 0; border-left: 16px solid transparent; border-right: 16px solid transparent;
+           border-top: 24px solid #3be0c0; margin: 6px 0 150px; }
+  .m-elipse { width: 170px; height: 46px; border-radius: 50%; background: rgba(59,224,192,.55);
+              box-shadow: 0 0 18px rgba(59,224,192,.8); }
+
+  /* 7. Imagen centrada (ficha de estadísticas / foto) */
+  .ficha { display: flex; align-items: center; justify-content: center; background: #0d0d0d; }
+  .ficha img { max-width: 70%; max-height: 80%; border-radius: 18px; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+
+  /* Color por contexto ("tema" en capas; "verde"/"azul" por palabra): dinero=verde, Barça/frío=azul, Madrid/prestigio=dorado, polémica=rojo */
+  .verde { color: #2ee59d !important; text-shadow: var(--contorno), 0 0 22px rgba(46,229,157,.5) !important; }
+  .azul  { color: #4da3ff !important; text-shadow: var(--contorno), 0 0 22px rgba(77,163,255,.5) !important; }
+  .tema-verde { --acento: #2ee59d; } .tema-azul { --acento: #4da3ff; } .tema-dorado { --acento: #e8c15a; }
+  .tema-rojo { --acento: #ff3b4e; } .tema-morado { --acento: #a78bfa; }
+  [class*="tema-"] .cifra, [class*="tema-"] .ct-num, [class*="tema-"] .subtitulo {
+      color: var(--acento); text-shadow: var(--contorno), 0 0 24px color-mix(in srgb, var(--acento) 55%, transparent); }
+  [class*="tema-"] .panel { border-left-color: var(--acento); }
+  [class*="tema-"] .b-barra.b-dest, [class*="tema-"] .lt-punto.lt-dest { background: var(--acento);
+      box-shadow: 0 0 18px color-mix(in srgb, var(--acento) 60%, transparent); }
+
+  /* ===== Estilo "micro" (canal de economía): tarjetas claras con curvas de nivel, sobrio ===== */
+  .topo { background: #ecebe8 url("topo.png") center / cover; }
+  .estilo-micro .cuadricula { background: #ecebe8 url("topo.png") center / cover; }
+  .estilo-micro .frase { color: #151515; text-shadow: none; font-family: "Space Mono", monospace; font-size: 84px;
+                         letter-spacing: 3px; line-height: 1.25; }
+  .estilo-micro .frase .rojo { color: #d62828 !important; text-shadow: none !important; }
+  .estilo-micro .frase .amarillo { color: #151515 !important; background: #f5b700; padding: 0 12px; text-shadow: none !important; }
+  .estilo-micro .cifra { font-family: "Space Mono", monospace; font-size: 120px; letter-spacing: 2px;
+                         text-shadow: 0 0 3px rgba(0,0,0,.9), 0 6px 24px rgba(0,0,0,.75); }
+  .estilo-micro .subtitulo { font-size: 54px; font-weight: 800; background: rgba(12,12,14,.78); padding: 14px 30px;
+                             border-left: 10px solid #f5b700; text-shadow: none; }
+  .estilo-micro .capa .rojo { text-shadow: none !important; }
+  .estilo-micro #vineta { background: radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(0,0,0,.35) 100%); }
+  /* ===== Estilo "bigcompany" (canal de empresas): documental oscuro de cine, grano, fugas de luz ===== */
+  .estilo-bigcompany video.escena { filter: sepia(.28) contrast(1.15) saturate(.8) brightness(.9); }
+  .estilo-bigcompany .cuadricula { background:
+      radial-gradient(ellipse at 85% 110%, rgba(255,110,30,.30) 0%, rgba(0,0,0,0) 45%),
+      radial-gradient(ellipse at center, rgba(40,36,32,1) 0%, rgba(6,6,6,1) 75%); }
+  .estilo-bigcompany .frase { font-family: "Anton", sans-serif; font-weight: 400; font-size: 150px; letter-spacing: 2px;
+      line-height: 1.05; color: #e9e6df; text-shadow: 0 4px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.8); }
+  .estilo-bigcompany .frase .rojo { color: #e53935 !important; text-shadow: 0 4px 0 rgba(0,0,0,.6) !important; }
+  .estilo-bigcompany .frase .amarillo { color: #f2b33d !important; text-shadow: 0 4px 0 rgba(0,0,0,.6) !important; }
+  .estilo-bigcompany .titulo { font-family: "Anton", sans-serif; font-weight: 400; font-size: 190px; color: #e9e6df; }
+  .estilo-bigcompany .cifra { font-family: "Anton", sans-serif; font-weight: 400; font-size: 150px; letter-spacing: 3px;
+      color: #f2b33d; text-shadow: 0 4px 0 rgba(0,0,0,.7), 0 0 30px rgba(0,0,0,.8); }
+  .estilo-bigcompany .subtitulo { font-family: "Anton", sans-serif; font-weight: 400; font-size: 92px; letter-spacing: 1px;
+      text-transform: uppercase; color: #fff; text-shadow: 0 3px 0 rgba(0,0,0,.75), 0 0 26px rgba(0,0,0,.85); }
+  .estilo-bigcompany .subtitulo .rojo, .estilo-bigcompany .capa .rojo { color: #e53935 !important; text-shadow: 0 3px 0 rgba(0,0,0,.75) !important; }
+  .estilo-bigcompany .cursiva { font-family: "Lato", sans-serif; font-style: italic; font-weight: 700; text-transform: none; }
+  .estilo-bigcompany .foto { background: radial-gradient(ellipse at 15% 100%, rgba(255,100,20,.35) 0%, rgba(0,0,0,0) 50%), #0b0a09; }
+  .estilo-bigcompany .foto-fondo { opacity: .35; }
+  .estilo-bigcompany .foto-img { max-width: 70%; max-height: 74%; border: 14px solid #efe9dc; border-radius: 6px;
+      filter: sepia(.35) contrast(1.08); box-shadow: 0 30px 80px rgba(0,0,0,.85); }
+  .estilo-bigcompany .foto.bn .foto-img { filter: grayscale(1) contrast(1.15); }
+  .estilo-bigcompany .rot-nom { background: #e53935; color: #fff; font-style: normal; font-family: "Anton", sans-serif; font-weight: 400; }
+  .estilo-bigcompany #vineta { background: radial-gradient(ellipse at center, rgba(0,0,0,0) 45%, rgba(0,0,0,.7) 100%); }
+  .estilo-bigcompany #grano { position: absolute; inset: -50%; z-index: 6; pointer-events: none; opacity: .10; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+  #grano { display: none; } .estilo-bigcompany #grano { display: block; }
+  /* Tarjeta de datos: icono en círculo + cifra monoespaciada, entran una a una */
+  .dato { display: flex; align-items: center; justify-content: center; }
+  .d-caja { display: flex; flex-direction: column; gap: 44px; }
+  .d-tit { font-family: "Space Mono", monospace; font-size: 40px; color: #555; letter-spacing: 4px; text-transform: uppercase; }
+  .d-fila { display: flex; align-items: center; gap: 56px; }
+  .d-ico { width: 170px; height: 170px; border-radius: 50%; background: #fff; display: flex; align-items: center;
+           justify-content: center; box-shadow: 0 14px 34px rgba(0,0,0,.18); overflow: hidden;
+           font-weight: 900; font-size: 44px; color: #222; text-align: center; line-height: 1.05; }
+  .d-ico img { max-width: 72%; max-height: 72%; }
+  .d-txt { font-family: "Space Mono", monospace; font-size: 76px; color: #151515; letter-spacing: 3px; }
+  .d-txt.d-dest { background: #f5b700; padding: 0 14px; }
+  /* Documento en papel inclinado con frase resaltada */
+  .doc-esc { display: flex; align-items: center; justify-content: center; }
+  .doc { width: 1080px; background: #fbfbf9; padding: 60px 74px 70px; box-shadow: 0 30px 70px rgba(0,0,0,.28);
+         font-family: Georgia, "Times New Roman", serif; color: #222; }
+  .doc-medio { font-family: "Montserrat"; font-weight: 900; font-size: 30px; letter-spacing: 4px; color: #111;
+               text-transform: uppercase; text-align: center; margin-bottom: 18px; }
+  .doc-tit { font-size: 50px; font-weight: 700; line-height: 1.2; text-align: center; margin-bottom: 30px; }
+  .doc-lin { height: 14px; background: #d5d5d2; border-radius: 3px; margin: 16px 0; }
+  .doc-cita { font-size: 40px; line-height: 1.45; margin: 26px 0; }
+  .doc-res { position: relative; }
+  .doc-marca { position: absolute; left: -4px; right: -4px; top: 8%; bottom: 0; background: #ffe14d; z-index: 0; }
+  .doc-r { position: relative; z-index: 1; }
+  /* Mapa satelital con zoom lento, pines y etiqueta */
+  .mapa { overflow: hidden; background: #0b1220; }
+  .mapa-cap { position: absolute; inset: 0; }
+  .mapa-cap > img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.9) contrast(1.05); }
+  .pin { position: absolute; transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; }
+  .pin-txt { color: #fff; font-weight: 800; font-size: 34px; text-transform: uppercase; letter-spacing: 2px; white-space: nowrap;
+             background: rgba(10,10,12,.72); padding: 6px 16px; margin-bottom: 12px; }
+  .pin-ico { width: 46px; height: 46px; background: #e63946; border-radius: 50% 50% 50% 0; transform: rotate(-45deg);
+             box-shadow: 0 6px 14px rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; }
+  .pin-ico::after { content: ""; width: 16px; height: 16px; background: #fff; border-radius: 50%; }
+  .mapa-eti { position: absolute; left: 70px; top: 60px; z-index: 2; background: rgba(10,10,12,.72); color: #fff;
+              font-family: "Space Mono", monospace; font-size: 34px; letter-spacing: 4px; padding: 10px 22px; text-transform: uppercase; }
+
+  /* Estilo GTA (referencia Nik Solo, virales de GTA 6): colores vivos, blanco + rosa neón, fondos gris oscuro sin cuadrícula */
+  .credito { display: none; }
+  .estilo-gta .credito { display: block; inset: auto 34px 26px auto; z-index: 7; font-size: 19px; font-style: italic;
+      color: rgba(255,255,255,.62); text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+  .estilo-gta video.escena { filter: saturate(1.06) contrast(1.03); }
+  .estilo-gta #vineta { background: radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(0,0,0,.35) 100%); }
+  .estilo-gta .cuadricula, .estilo-gta .topo { background: radial-gradient(ellipse at 50% 45%, #34343a 0%, #1c1c20 55%, #0d0d0f 100%); }
+  .estilo-gta .frase { font-weight: 900; font-size: 96px; letter-spacing: 0; text-shadow: 0 6px 24px rgba(0,0,0,.55); }
+  .estilo-gta .amarillo, .estilo-gta .rojo, .estilo-gta .capa .rojo { color: #ff3ea5 !important;
+      text-shadow: 0 4px 18px rgba(0,0,0,.45) !important; }
+  .estilo-gta .titulo { color: #ff3ea5; font-size: 230px; font-weight: 900; letter-spacing: 0; transform: rotate(-4deg);
+      text-shadow: 0 8px 30px rgba(0,0,0,.45); }
+  .estilo-gta .subtitulo { font-weight: 900; font-size: 64px; text-transform: uppercase; letter-spacing: 1px;
+      text-shadow: 0 3px 14px rgba(0,0,0,.7), 0 0 2px rgba(0,0,0,.8); }
+  .estilo-gta .cifra { font-size: 120px; letter-spacing: 0; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
+  .estilo-gta .d-caja { gap: 34px; }
+  .estilo-gta .d-tit { font-family: "Montserrat"; font-weight: 900; font-size: 40px; color: #ff3ea5; letter-spacing: 3px; }
+  .estilo-gta .d-ico { width: 120px; height: 120px; border-radius: 22px; background: #26262b; color: #ff3ea5;
+      box-shadow: 0 16px 40px rgba(0,0,0,.55); font-size: 52px; }
+  .estilo-gta .d-txt { font-family: "Montserrat"; font-weight: 800; font-size: 58px; color: #fff; letter-spacing: 0; text-transform: uppercase; }
+  .estilo-gta .d-txt.d-dest { background: none; color: #ff3ea5; padding: 0; }
+  .estilo-gta .ct-eti { color: #ff3ea5 !important; }
+
+  /* Estilo Glooby (GTA 6, referencia @GloobyGTA): fondo morado con manchas violetas, tarjetas con borde rosa brillante, pildoras */
+  .glooby .cuadricula, .glooby .topo, .glooby .tarjetas, .glooby .papel {
+      background: radial-gradient(ellipse 55% 45% at 22% 30%, rgba(150,70,190,.55) 0%, rgba(150,70,190,0) 70%),
+                  radial-gradient(ellipse 50% 50% at 80% 70%, rgba(120,50,160,.45) 0%, rgba(120,50,160,0) 70%),
+                  linear-gradient(160deg, #241330 0%, #140a1c 60%, #0c0611 100%); }
+  .glooby .frase { font-size: 104px; color: #fff; text-shadow: 0 0 34px rgba(255,122,200,.35), 0 6px 24px rgba(0,0,0,.6); }
+  .glooby .amarillo, .glooby .rojo, .glooby .capa .rojo { color: #ff9fd8 !important;
+      text-shadow: 0 0 22px rgba(255,122,200,.75), 0 4px 18px rgba(0,0,0,.5) !important; }
+  .glooby .titulo { color: #ffb0e0; font-size: 190px; transform: none; letter-spacing: 2px;
+      text-shadow: 0 0 40px rgba(255,110,200,.85), 0 0 12px rgba(255,160,220,.9), 0 8px 30px rgba(0,0,0,.5); }
+  .glooby .subtitulo { font-size: 58px; }
+  .glooby .cifra { color: #fff; text-shadow: 0 0 30px rgba(255,122,200,.7), 0 4px 20px rgba(0,0,0,.6); }
+  .glooby .panel { background: rgba(28,14,36,.88) !important; border: 2px solid #ff86cf; border-radius: 22px;
+      box-shadow: 0 0 28px rgba(255,122,200,.45), 0 20px 50px rgba(0,0,0,.5); }
+  .glooby .b-barra { background: linear-gradient(90deg, #c46bff, #ff86cf) !important; }
+  .glooby .b-dest { background: linear-gradient(90deg, #ff86cf, #ffc2e6) !important; box-shadow: 0 0 18px rgba(255,134,207,.8); }
+  .glooby .lt-linea { background: #ff86cf !important; }
+  .glooby .lt-punto { background: #2a1534 !important; border: 4px solid #ff86cf !important; }
+  .glooby .lt-dest { background: #ff86cf !important; box-shadow: 0 0 18px #ff86cf; }
+  .glooby .d-ico { background: #241330; border: 3px solid #ff86cf; box-shadow: 0 0 22px rgba(255,122,200,.5); color: #ff9fd8; }
+  .glooby .d-tit, .glooby .d-txt.d-dest, .glooby .ct-eti { color: #ff9fd8 !important; }
+  .glooby .pin-ico { width: 34px; height: 34px; border-radius: 50%; transform: none; background: #ff86cf; border: 5px solid #fff;
+      box-shadow: 0 0 20px rgba(255,134,207,.9); }
+  .glooby .pin-ico::after { display: none; }
+  .glooby .pin-txt, .pill { background: #22102c; border: 2px solid #ff86cf; border-radius: 999px; color: #fff; font-family: "Montserrat";
+      font-weight: 800; font-size: 28px; letter-spacing: 1.5px; text-transform: uppercase; padding: 8px 22px; white-space: nowrap;
+      box-shadow: 0 0 16px rgba(255,122,200,.45); }
+  .glooby .mapa-eti { background: none; font-family: "Montserrat"; font-weight: 900; font-size: 110px; letter-spacing: 2px; color: #ffb0e0;
+      left: 0; right: 0; top: 50px; text-align: center; text-shadow: 0 0 40px rgba(255,110,200,.85), 0 6px 26px rgba(0,0,0,.6); }
+  .glooby .credito { color: rgba(255,200,235,.7); }
+  .tarjetas { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; }
+  .tj-tit { font-family: "Montserrat"; font-weight: 900; font-size: 36px; letter-spacing: 8px; color: #ff9fd8; text-transform: uppercase;
+      text-shadow: 0 0 18px rgba(255,122,200,.6); }
+  .tj-zona { font-family: "Montserrat"; font-weight: 900; font-size: 120px; color: #ffb0e0; text-transform: uppercase; line-height: 1;
+      text-shadow: 0 0 40px rgba(255,110,200,.85), 0 6px 26px rgba(0,0,0,.6); }
+  .tj-fila { display: flex; gap: 40px; align-items: flex-end; justify-content: center; }
+  .tj-item { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+  .tj-card { border: 3px solid #ff8fd2; border-radius: 22px; overflow: hidden; background: #1a0d22;
+      box-shadow: 0 0 30px rgba(255,122,200,.55), 0 24px 60px rgba(0,0,0,.6); }
+  .tj-card img { display: block; height: 100%; width: 100%; object-fit: cover; }
+  .etq { position: absolute; inset: 0; }
+  .etq svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .etq .pill { position: absolute; transform: translate(-50%, -50%); }
+  .inserto { width: 640px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+  .inserto .tj-card { width: 640px; height: 360px; }
+  .rot-juego { position: absolute; left: 70px; bottom: 80px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .rot-juego .pill { font-size: 22px; padding: 5px 16px; background: #ff86cf; color: #22102c; }
+  .rj-caja { background: rgba(28,14,36,.9); border: 2px solid #ff86cf; border-radius: 16px; padding: 14px 26px;
+      box-shadow: 0 0 22px rgba(255,122,200,.45); }
+  .rj-tit { font-family: "Montserrat"; font-weight: 900; font-size: 40px; color: #fff; }
+  .rj-sub { font-family: "Montserrat"; font-weight: 700; font-size: 24px; color: #ff9fd8; letter-spacing: 2px; text-transform: uppercase; }
+  .cap-bar { position: absolute; left: 48px; top: 40px; display: flex; align-items: center; gap: 16px; }
+  .cap-pista { width: 260px; height: 8px; border-radius: 8px; background: rgba(255,255,255,.18); overflow: hidden; }
+  .cap-lleno { width: 100%; height: 100%; background: #ff86cf; box-shadow: 0 0 12px #ff86cf; transform-origin: 0 50%; }
+  .cap-bar .pill { font-size: 20px; padding: 4px 14px; }
+
+  /* ===== Estilo neon (skill gta-videos): rosa neón -> lila ===== */
+  .estilo-neon { --rosa: #ff4fb4; --grad: linear-gradient(90deg,#ff4fb4,#b65cff); }
+  .estilo-neon video.escena { filter: contrast(1.05) saturate(1.1) brightness(1.04); }
+  .estilo-neon #vineta { background: radial-gradient(ellipse at 50% 45%, transparent 50%, rgba(20,0,30,.55)), linear-gradient(0deg, rgba(40,0,50,.38), transparent 38%); }
+  .estilo-neon #grano { display: none; }
+  .estilo-neon .gtxt, .estilo-neon .gtit { color: #fff; font-weight: 800; font-size: 78px; line-height: 1.14; letter-spacing: -1px; max-width: 1250px;
+                 text-shadow: 0 3px 6px rgba(0,0,0,.8), 0 8px 28px rgba(0,0,0,.65); }
+  .estilo-neon .gtxt.gl { margin-bottom: 8px; }
+  .estilo-neon .pos-izq .gtxt, .estilo-neon .pos-der .gtxt, .estilo-neon [class*="-izq"] .gtxt, .estilo-neon [class*="-der"] .gtxt { max-width: 860px; }
+  .estilo-neon .pos-arriba .gtxt, .estilo-neon .pos-abajo .gtxt, .estilo-neon .pos-centro .gtxt { text-align: center; }
+  .estilo-neon .w { display: inline-block; margin-right: .06em; }
+  .estilo-neon .w.k { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none;
+         filter: drop-shadow(0 0 12px rgba(255,79,180,.55)) drop-shadow(0 3px 4px rgba(0,0,0,.8)); padding: 0 .04em .06em; }
+  .estilo-neon .pil { display: flex; align-items: center; gap: 16px; margin-top: 20px; width: max-content; }
+  .estilo-neon [class*="-der"] .pil, .estilo-neon .pos-der .pil { margin-left: auto; }
+  .estilo-neon .ico { width: 66px; height: 66px; border-radius: 50%; background: #1b0a2b; border: 4px solid var(--rosa); display: grid; place-items: center;
+         color: #fff; font-weight: 900; font-size: 32px; box-shadow: 0 0 18px rgba(255,79,180,.6); }
+  .estilo-neon .lab { background: var(--grad); color: #fff; font-weight: 800; font-size: 42px; padding: 9px 30px 12px; border-radius: 40px; white-space: nowrap;
+         box-shadow: 0 0 24px rgba(255,79,180,.5), 0 8px 18px rgba(0,0,0,.45); text-shadow: 0 2px 3px rgba(80,0,70,.5); }
+  .estilo-neon .gta-esc { overflow: hidden; background: #12061f; }
+  .estilo-neon .gbg { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(22px) brightness(.5); }
+  .estilo-neon .gvin { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 40%, rgba(20,0,30,.7)); }
+  .estilo-neon .gcard { border: 5px solid var(--rosa); border-radius: 26px; overflow: hidden; background: #0d1030;
+           box-shadow: 0 0 18px var(--rosa), 0 0 60px rgba(255,79,180,.45), 0 30px 60px rgba(0,0,0,.6); }
+  .estilo-neon .gcard img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .estilo-neon .gmapa { position: absolute; left: 330px; top: 120px; width: 1260px; height: 690px; }
+  .estilo-neon .gpin { position: absolute; width: 44px; height: 44px; margin: -22px; border-radius: 50%; background: var(--rosa); border: 8px solid #fff; box-shadow: 0 0 30px var(--rosa); }
+  .estilo-neon .glug, .estilo-neon .gpie { position: absolute; left: 0; right: 0; display: flex; justify-content: center; }
+  .estilo-neon .glug { top: 70px; }
+  .estilo-neon .gpie { bottom: 70px; }
+  .estilo-neon .gmini { position: absolute; right: 70px; top: 70px; width: 600px; height: 340px; }
+  .estilo-neon .gminil { position: absolute; right: 70px; top: 415px; width: 600px; display: flex; justify-content: center; }
+  .estilo-neon .gminil .lab { font-size: 34px; }
+  .estilo-neon .gminil .ico { width: 54px; height: 54px; font-size: 26px; }
+  .estilo-neon .gtit { position: absolute; left: 0; right: 0; top: 80px; text-align: center; font-size: 88px; max-width: none; }
+  .estilo-neon .gcols { position: absolute; left: 130px; right: 130px; top: 245px; height: 640px; display: flex; gap: 50px; }
+  .estilo-neon .gcol { position: relative; flex: 1; }
+  .estilo-neon .gcol .pil { position: absolute; left: 0; right: 0; bottom: 30px; width: auto; justify-content: center; margin: 0 !important; }
+  .estilo-neon .gcol .lab { font-size: 36px; }
+  .estilo-neon .gnum { position: absolute; left: 26px; top: 4px; font-size: 130px; font-weight: 900; color: #fff; text-shadow: 0 0 26px var(--rosa), 0 4px 8px #000; }
+  .estilo-neon .gbar { position: absolute; left: 460px; top: 60px; width: 1000px; height: 22px; border-radius: 20px; background: rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.25); overflow: hidden; }
+  .estilo-neon .gbar i { display: block; height: 100%; width: 100%; background: var(--grad); transform-origin: left; }
+  .estilo-neon .gbar + .gtit { top: 105px; }
+  .estilo-neon .gops { position: absolute; left: 0; right: 0; bottom: 90px; display: flex; justify-content: center; gap: 46px; }
+  .estilo-neon .grows { position: absolute; left: 250px; width: 1420px; top: 300px; display: flex; flex-direction: column; gap: 32px; }
+  .estilo-neon .grow { height: 140px; border-radius: 30px; background: rgba(18,6,32,.85); border: 3px solid rgba(255,79,180,.5); display: flex; align-items: center;
+          justify-content: space-between; padding: 0 46px; color: #fff; font-weight: 800; font-size: 44px; }
+  .estilo-neon .grow b { font-weight: 900; font-size: 58px; }
+  .estilo-neon .grow small { font-size: 31px; font-weight: 700; color: #d9c6ea; display: block; margin-top: 4px; }
+  .estilo-neon .gwin { border-color: #2ee59d; box-shadow: 0 0 40px rgba(46,229,157,.35); }
+  .estilo-neon .gwin b { color: #2ee59d; }
+</style>
+</head>
+<body>
+<div id="stage" class="estilo-futbol" data-composition-id="montaje" data-start="0" data-duration="829.200"
+     data-width="1920" data-height="1080">
+  <video id="e1" class="clip escena" data-start="0.000" data-duration="1.300" data-track-index="0" data-media-start="15.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e2" class="clip escena" data-start="1.300" data-duration="1.300" data-track-index="0" data-media-start="1.000" src="media/05.mp4" muted playsinline></video>
+  <video id="e3" class="clip escena" data-start="2.600" data-duration="1.300" data-track-index="0" data-media-start="12.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e4" class="clip escena" data-start="3.900" data-duration="1.300" data-track-index="0" data-media-start="36.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e5" class="clip escena" data-start="5.200" data-duration="1.300" data-track-index="0" data-media-start="2.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e6" class="clip escena" data-start="6.500" data-duration="1.300" data-track-index="0" data-media-start="1.000" src="media/01.mp4" muted playsinline></video>
+  <video id="e7" class="clip escena" data-start="7.800" data-duration="1.300" data-track-index="0" data-media-start="21.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e8" class="clip escena" data-start="9.100" data-duration="1.300" data-track-index="0" data-media-start="3.500" src="media/05.mp4" muted playsinline></video>
+  <video id="e9" class="clip escena" data-start="10.400" data-duration="1.600" data-track-index="0" data-media-start="30.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e10" class="clip escena" data-start="12.000" data-duration="2.000" data-track-index="0" data-media-start="6.000" src="media/05.mp4" muted playsinline></video>
+  <video id="e11" class="clip escena" data-start="14.000" data-duration="2.000" data-track-index="0" data-media-start="18.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e12" class="clip escena" data-start="16.000" data-duration="1.060" data-track-index="0" data-media-start="27.000" src="media/22.mp4" muted playsinline></video>
+  <div id="e13" class="clip escena foto" data-start="17.060" data-duration="2.600" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/sanchez_serio.jpg&quot;)"></div><img class="foto-img" src="recortes/sanchez_serio.jpg"><div class="rotulo"><div class="rot-nom">Pedro Sánchez</div><div class="rot-det">pierde las elecciones · 29-N</div></div></div>
+  <video id="e14" class="clip escena" data-start="19.660" data-duration="2.000" data-track-index="0" data-media-start="6.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e15" class="clip escena" data-start="21.660" data-duration="2.400" data-track-index="0" data-media-start="3.500" src="media/01.mp4" muted playsinline></video>
+  <video id="e16" class="clip escena" data-start="24.060" data-duration="1.140" data-track-index="0" data-media-start="8.500" src="media/05.mp4" muted playsinline></video>
+  <video id="e17" class="clip escena" data-start="25.200" data-duration="1.140" data-track-index="0" data-media-start="41.000" src="media/16.mp4" muted playsinline></video>
+  <div id="e18" class="clip escena cuadricula" data-start="26.340" data-duration="2.200" data-track-index="0"><div class="frase">la <span class="rojo">caída</span> empezó mucho antes</div></div>
+  <video id="e19" class="clip escena" data-start="28.540" data-duration="2.000" data-track-index="0" data-media-start="33.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e20" class="clip escena" data-start="30.540" data-duration="2.000" data-track-index="0" data-media-start="12.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e21" class="clip escena" data-start="32.540" data-duration="2.000" data-track-index="0" data-media-start="27.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e22" class="clip escena" data-start="34.540" data-duration="2.000" data-track-index="0" data-media-start="11.000" src="media/05.mp4" muted playsinline></video>
+  <video id="e23" class="clip escena" data-start="36.540" data-duration="2.000" data-track-index="0" data-media-start="24.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e24" class="clip escena" data-start="38.540" data-duration="2.000" data-track-index="0" data-media-start="39.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e25" class="clip escena" data-start="40.540" data-duration="2.000" data-track-index="0" data-media-start="10.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e26" class="clip escena" data-start="42.540" data-duration="1.560" data-track-index="0" data-media-start="6.000" src="media/01.mp4" muted playsinline></video>
+  <div id="e27" class="clip escena cuadricula" data-start="44.100" data-duration="1.600" data-track-index="0"><div class="frase">primero, los <span class="amarillo">números</span></div></div>
+  <video id="e28" class="clip escena" data-start="45.700" data-duration="1.300" data-track-index="0" data-media-start="13.500" src="media/05.mp4" muted playsinline></video>
+  <video id="e29" class="clip escena" data-start="47.000" data-duration="2.000" data-track-index="0" data-media-start="16.000" src="media/05.mp4" muted playsinline></video>
+  <video id="e30" class="clip escena" data-start="49.000" data-duration="1.600" data-track-index="0" data-media-start="8.500" src="media/01.mp4" muted playsinline></video>
+  <div id="e31" class="clip escena foto" data-start="50.600" data-duration="2.800" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/feijoo.jpg&quot;)"></div><img class="foto-img" src="recortes/feijoo.jpg"><div class="rotulo"><div class="rot-nom">Alberto Núñez Feijóo</div><div class="rot-det">Partido Popular · gana el 29-N</div></div></div>
+  <video id="e32" class="clip escena" data-start="53.400" data-duration="2.000" data-track-index="0" data-media-start="14.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e33" class="clip escena" data-start="55.400" data-duration="2.000" data-track-index="0" data-media-start="5.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e34" class="clip escena" data-start="57.400" data-duration="2.000" data-track-index="0" data-media-start="51.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e35" class="clip escena" data-start="59.400" data-duration="2.000" data-track-index="0" data-media-start="18.500" src="media/05.mp4" muted playsinline></video>
+  <video id="e36" class="clip escena" data-start="61.400" data-duration="2.000" data-track-index="0" data-media-start="41.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e37" class="clip escena" data-start="63.400" data-duration="2.000" data-track-index="0" data-media-start="20.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e38" class="clip escena" data-start="65.400" data-duration="2.000" data-track-index="0" data-media-start="9.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e39" class="clip escena" data-start="67.400" data-duration="2.000" data-track-index="0" data-media-start="57.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e40" class="clip escena" data-start="69.400" data-duration="2.000" data-track-index="0" data-media-start="21.000" src="media/05.mp4" muted playsinline></video>
+  <video id="e41" class="clip escena" data-start="71.400" data-duration="2.600" data-track-index="0" data-media-start="11.000" src="media/01.mp4" muted playsinline></video>
+  <video id="e42" class="clip escena" data-start="74.000" data-duration="2.000" data-track-index="0" data-media-start="18.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e43" class="clip escena" data-start="76.000" data-duration="2.000" data-track-index="0" data-media-start="13.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e44" class="clip escena" data-start="78.000" data-duration="2.000" data-track-index="0" data-media-start="63.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e45" class="clip escena" data-start="80.000" data-duration="2.000" data-track-index="0" data-media-start="23.500" src="media/05.mp4" muted playsinline></video>
+  <video id="e46" class="clip escena" data-start="82.000" data-duration="2.000" data-track-index="0" data-media-start="48.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e47" class="clip escena" data-start="84.000" data-duration="2.000" data-track-index="0" data-media-start="24.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e48" class="clip escena" data-start="86.000" data-duration="2.000" data-track-index="0" data-media-start="17.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e49" class="clip escena" data-start="88.000" data-duration="2.000" data-track-index="0" data-media-start="69.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e50" class="clip escena" data-start="90.000" data-duration="2.000" data-track-index="0" data-media-start="26.000" src="media/05.mp4" muted playsinline></video>
+  <video id="e51" class="clip escena" data-start="92.000" data-duration="2.600" data-track-index="0" data-media-start="13.500" src="media/01.mp4" muted playsinline></video>
+  <video id="e52" class="clip escena" data-start="94.600" data-duration="2.000" data-track-index="0" data-media-start="22.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e53" class="clip escena" data-start="96.600" data-duration="2.000" data-track-index="0" data-media-start="21.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e54" class="clip escena" data-start="98.600" data-duration="2.000" data-track-index="0" data-media-start="75.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e55" class="clip escena" data-start="100.600" data-duration="1.400" data-track-index="0" data-media-start="28.500" src="media/05.mp4" muted playsinline></video>
+  <video id="e56" class="clip escena" data-start="102.000" data-duration="1.160" data-track-index="0" data-media-start="10.000" src="media/03.mp4" muted playsinline></video>
+  <div id="e57" class="clip escena cuadricula" data-start="103.160" data-duration="1.800" data-track-index="0"><div class="frase">la <span class="amarillo">pregunta</span></div></div>
+  <video id="e58" class="clip escena" data-start="104.960" data-duration="1.500" data-track-index="0" data-media-start="30.000" src="media/04.mp4" muted playsinline></video>
+  <div id="e59" class="clip escena cuadricula" data-start="106.460" data-duration="2.600" data-track-index="0"><div class="frase">¿cómo <span class="rojo">pierde</span> el que sobrevivió a todo?</div></div>
+  <video id="e60" class="clip escena" data-start="109.060" data-duration="2.800" data-track-index="0" data-media-start="19.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e61" class="clip escena" data-start="111.860" data-duration="2.000" data-track-index="0" data-media-start="63.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e62" class="clip escena" data-start="113.860" data-duration="2.800" data-track-index="0" data-media-start="28.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e63" class="clip escena" data-start="116.660" data-duration="2.000" data-track-index="0" data-media-start="36.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e64" class="clip escena" data-start="118.660" data-duration="0.920" data-track-index="0" data-media-start="37.000" src="media/03.mp4" muted playsinline></video>
+  <div id="e65" class="clip escena cuadricula" data-start="119.580" data-duration="1.600" data-track-index="0"><div class="frase">un <span class="amarillo">sobreviviente</span></div></div>
+  <video id="e66" class="clip escena" data-start="121.180" data-duration="2.000" data-track-index="0" data-media-start="48.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e67" class="clip escena" data-start="123.180" data-duration="2.600" data-track-index="0" data-media-start="64.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e68" class="clip escena" data-start="125.780" data-duration="2.000" data-track-index="0" data-media-start="81.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e69" class="clip escena" data-start="127.780" data-duration="2.000" data-track-index="0" data-media-start="96.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e70" class="clip escena" data-start="129.780" data-duration="2.600" data-track-index="0" data-media-start="73.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e71" class="clip escena" data-start="132.380" data-duration="2.000" data-track-index="0" data-media-start="87.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e72" class="clip escena" data-start="134.380" data-duration="2.000" data-track-index="0" data-media-start="54.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e73" class="clip escena" data-start="136.380" data-duration="2.600" data-track-index="0" data-media-start="82.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e74" class="clip escena" data-start="138.980" data-duration="2.000" data-track-index="0" data-media-start="93.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e75" class="clip escena" data-start="140.980" data-duration="2.000" data-track-index="0" data-media-start="107.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e76" class="clip escena" data-start="142.980" data-duration="2.600" data-track-index="0" data-media-start="91.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e77" class="clip escena" data-start="145.580" data-duration="2.000" data-track-index="0" data-media-start="99.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e78" class="clip escena" data-start="147.580" data-duration="2.000" data-track-index="0" data-media-start="60.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e79" class="clip escena" data-start="149.580" data-duration="2.600" data-track-index="0" data-media-start="100.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e80" class="clip escena" data-start="152.180" data-duration="2.000" data-track-index="0" data-media-start="105.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e81" class="clip escena" data-start="154.180" data-duration="2.000" data-track-index="0" data-media-start="118.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e82" class="clip escena" data-start="156.180" data-duration="2.600" data-track-index="0" data-media-start="109.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e83" class="clip escena" data-start="158.780" data-duration="1.680" data-track-index="0" data-media-start="111.000" src="media/22.mp4" muted playsinline></video>
+  <div id="e84" class="clip escena cuadricula" data-start="160.460" data-duration="2.400" data-track-index="0"><div class="frase">Manual de <span class="amarillo">resistencia</span></div></div>
+  <video id="e85" class="clip escena" data-start="162.860" data-duration="2.600" data-track-index="0" data-media-start="16.000" src="media/01.mp4" muted playsinline></video>
+  <video id="e86" class="clip escena" data-start="165.460" data-duration="2.000" data-track-index="0" data-media-start="129.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e87" class="clip escena" data-start="167.460" data-duration="0.800" data-track-index="0" data-media-start="2.000" src="media/07.mp4" muted playsinline></video>
+  <div id="e88" class="clip escena foto" data-start="168.260" data-duration="2.800" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/rajoy.jpg&quot;)"></div><img class="foto-img" src="recortes/rajoy.jpg"><div class="rotulo"><div class="rot-nom">Mariano Rajoy</div><div class="rot-det">tumbado por la moción de censura · 2018</div></div></div>
+  <video id="e89" class="clip escena" data-start="171.060" data-duration="2.000" data-track-index="0" data-media-start="62.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e90" class="clip escena" data-start="173.060" data-duration="2.000" data-track-index="0" data-media-start="72.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e91" class="clip escena" data-start="175.060" data-duration="2.600" data-track-index="0" data-media-start="5.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e92" class="clip escena" data-start="177.660" data-duration="2.600" data-track-index="0" data-media-start="18.500" src="media/01.mp4" muted playsinline></video>
+  <video id="e93" class="clip escena" data-start="180.260" data-duration="1.030" data-track-index="0" data-media-start="140.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e94" class="clip escena" data-start="181.290" data-duration="1.030" data-track-index="0" data-media-start="8.000" src="media/07.mp4" muted playsinline></video>
+  <div id="e95" class="clip escena cuadricula" data-start="182.320" data-duration="2.600" data-track-index="0"><div class="frase">prometió <span class="amarillo">limpiar</span> la corrupción</div></div>
+  <video id="e96" class="clip escena" data-start="184.920" data-duration="2.000" data-track-index="0" data-media-start="69.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e97" class="clip escena" data-start="186.920" data-duration="2.000" data-track-index="0" data-media-start="78.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e98" class="clip escena" data-start="188.920" data-duration="1.540" data-track-index="0" data-media-start="11.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e99" class="clip escena" data-start="190.460" data-duration="1.540" data-track-index="0" data-media-start="76.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e100" class="clip escena" data-start="192.000" data-duration="2.000" data-track-index="0" data-media-start="162.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e101" class="clip escena" data-start="194.000" data-duration="2.800" data-track-index="0" data-media-start="127.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e102" class="clip escena" data-start="196.800" data-duration="2.800" data-track-index="0" data-media-start="17.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e103" class="clip escena" data-start="199.600" data-duration="2.000" data-track-index="0" data-media-start="90.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e104" class="clip escena" data-start="201.600" data-duration="2.800" data-track-index="0" data-media-start="136.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e105" class="clip escena" data-start="204.400" data-duration="2.800" data-track-index="0" data-media-start="20.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e106" class="clip escena" data-start="207.200" data-duration="2.000" data-track-index="0" data-media-start="173.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e107" class="clip escena" data-start="209.200" data-duration="2.800" data-track-index="0" data-media-start="145.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e108" class="clip escena" data-start="212.000" data-duration="2.800" data-track-index="0" data-media-start="23.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e109" class="clip escena" data-start="214.800" data-duration="2.000" data-track-index="0" data-media-start="96.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e110" class="clip escena" data-start="216.800" data-duration="1.780" data-track-index="0" data-media-start="154.000" src="media/03.mp4" muted playsinline></video>
+  <div id="e111" class="clip escena cuadricula" data-start="218.580" data-duration="2.400" data-track-index="0"><div class="frase"><span class="amarillo">5</span> días en silencio</div></div>
+  <video id="e112" class="clip escena" data-start="220.980" data-duration="2.800" data-track-index="0" data-media-start="26.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e113" class="clip escena" data-start="223.780" data-duration="2.000" data-track-index="0" data-media-start="184.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e114" class="clip escena" data-start="225.780" data-duration="2.800" data-track-index="0" data-media-start="163.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e115" class="clip escena" data-start="228.580" data-duration="2.800" data-track-index="0" data-media-start="29.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e116" class="clip escena" data-start="231.380" data-duration="2.000" data-track-index="0" data-media-start="102.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e117" class="clip escena" data-start="233.380" data-duration="2.800" data-track-index="0" data-media-start="172.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e118" class="clip escena" data-start="236.180" data-duration="2.820" data-track-index="0" data-media-start="32.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e119" class="clip escena" data-start="239.000" data-duration="2.000" data-track-index="0" data-media-start="5.000" src="media/06.mp4" muted playsinline></video>
+  <video id="e120" class="clip escena" data-start="241.000" data-duration="2.000" data-track-index="0" data-media-start="90.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e121" class="clip escena" data-start="243.000" data-duration="2.600" data-track-index="0" data-media-start="39.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e122" class="clip escena" data-start="245.600" data-duration="2.000" data-track-index="0" data-media-start="3.000" src="media/24.mp4" muted playsinline></video>
+  <video id="e123" class="clip escena" data-start="247.600" data-duration="2.000" data-track-index="0" data-media-start="97.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e124" class="clip escena" data-start="249.600" data-duration="2.000" data-track-index="0" data-media-start="10.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e125" class="clip escena" data-start="251.600" data-duration="2.000" data-track-index="0" data-media-start="3.000" src="media/25.mp4" muted playsinline></video>
+  <video id="e126" class="clip escena" data-start="253.600" data-duration="2.000" data-track-index="0" data-media-start="104.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e127" class="clip escena" data-start="255.600" data-duration="2.600" data-track-index="0" data-media-start="42.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e128" class="clip escena" data-start="258.200" data-duration="0.920" data-track-index="0" data-media-start="9.000" src="media/06.mp4" muted playsinline></video>
+  <div id="e129" class="clip escena foto" data-start="259.120" data-duration="3.000" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/puigdemont.jpg&quot;)"></div><img class="foto-img" src="recortes/puigdemont.jpg"><div class="rotulo"><div class="rot-nom">Carles Puigdemont</div><div class="rot-det">Junts · huyó tras el referéndum de 2017</div></div></div>
+  <video id="e130" class="clip escena" data-start="262.120" data-duration="2.000" data-track-index="0" data-media-start="111.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e131" class="clip escena" data-start="264.120" data-duration="2.000" data-track-index="0" data-media-start="14.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e132" class="clip escena" data-start="266.120" data-duration="1.900" data-track-index="0" data-media-start="7.000" src="media/24.mp4" muted playsinline></video>
+  <div id="e133" class="clip escena cuadricula" data-start="268.020" data-duration="2.200" data-track-index="0"><div class="frase">la ley de <span class="rojo">amnistía</span></div></div>
+  <video id="e134" class="clip escena" data-start="270.220" data-duration="2.000" data-track-index="0" data-media-start="118.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e135" class="clip escena" data-start="272.220" data-duration="2.600" data-track-index="0" data-media-start="45.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e136" class="clip escena" data-start="274.820" data-duration="2.000" data-track-index="0" data-media-start="7.000" src="media/25.mp4" muted playsinline></video>
+  <video id="e137" class="clip escena" data-start="276.820" data-duration="2.000" data-track-index="0" data-media-start="125.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e138" class="clip escena" data-start="278.820" data-duration="2.000" data-track-index="0" data-media-start="18.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e139" class="clip escena" data-start="280.820" data-duration="1.260" data-track-index="0" data-media-start="13.000" src="media/06.mp4" muted playsinline></video>
+  <div id="e140" class="clip escena cuadricula" data-start="282.080" data-duration="2.800" data-track-index="0"><div class="frase">dice una cosa y hace la <span class="rojo">contraria</span></div></div>
+  <video id="e141" class="clip escena" data-start="284.880" data-duration="2.000" data-track-index="0" data-media-start="132.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e142" class="clip escena" data-start="286.880" data-duration="2.120" data-track-index="0" data-media-start="48.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e143" class="clip escena" data-start="289.000" data-duration="2.000" data-track-index="0" data-media-start="8.000" src="media/26.mp4" muted playsinline></video>
+  <video id="e144" class="clip escena" data-start="291.000" data-duration="2.600" data-track-index="0" data-media-start="2.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e145" class="clip escena" data-start="293.600" data-duration="0.620" data-track-index="0" data-media-start="206.000" src="media/16.mp4" muted playsinline></video>
+  <div id="e146" class="clip escena cuadricula" data-start="294.220" data-duration="1.800" data-track-index="0"><div class="frase">los <span class="rojo">escándalos</span></div></div>
+  <video id="e147" class="clip escena" data-start="296.020" data-duration="2.000" data-track-index="0" data-media-start="2.000" src="media/27.mp4" muted playsinline></video>
+  <video id="e148" class="clip escena" data-start="298.020" data-duration="2.420" data-track-index="0" data-media-start="20.000" src="media/12.mp4" muted playsinline></video>
+  <div id="e149" class="clip escena foto" data-start="300.440" data-duration="3.000" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/abalos.jpg&quot;)"></div><img class="foto-img" src="recortes/abalos.jpg"><div class="rotulo"><div class="rot-nom">José Luis Ábalos</div><div class="rot-det">exministro de Transportes</div></div></div>
+  <video id="e150" class="clip escena" data-start="303.440" data-duration="2.000" data-track-index="0" data-media-start="114.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e151" class="clip escena" data-start="305.440" data-duration="2.000" data-track-index="0" data-media-start="14.000" src="media/26.mp4" muted playsinline></video>
+  <video id="e152" class="clip escena" data-start="307.440" data-duration="2.600" data-track-index="0" data-media-start="4.500" src="media/12.mp4" muted playsinline></video>
+  <video id="e153" class="clip escena" data-start="310.040" data-duration="2.000" data-track-index="0" data-media-start="217.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e154" class="clip escena" data-start="312.040" data-duration="2.000" data-track-index="0" data-media-start="10.000" src="media/27.mp4" muted playsinline></video>
+  <video id="e155" class="clip escena" data-start="314.040" data-duration="2.600" data-track-index="0" data-media-start="22.500" src="media/12.mp4" muted playsinline></video>
+  <video id="e156" class="clip escena" data-start="316.640" data-duration="2.000" data-track-index="0" data-media-start="120.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e157" class="clip escena" data-start="318.640" data-duration="2.000" data-track-index="0" data-media-start="20.000" src="media/26.mp4" muted playsinline></video>
+  <video id="e158" class="clip escena" data-start="320.640" data-duration="2.600" data-track-index="0" data-media-start="25.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e159" class="clip escena" data-start="323.240" data-duration="2.000" data-track-index="0" data-media-start="228.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e160" class="clip escena" data-start="325.240" data-duration="1.860" data-track-index="0" data-media-start="18.000" src="media/27.mp4" muted playsinline></video>
+  <div id="e161" class="clip escena foto" data-start="327.100" data-duration="3.000" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/cerdan.jpg&quot;)"></div><img class="foto-img" src="recortes/cerdan.jpg"><div class="rotulo"><div class="rot-nom">Santos Cerdán</div><div class="rot-det">ex número 3 del PSOE</div></div></div>
+  <video id="e162" class="clip escena" data-start="330.100" data-duration="2.600" data-track-index="0" data-media-start="27.500" src="media/12.mp4" muted playsinline></video>
+  <video id="e163" class="clip escena" data-start="332.700" data-duration="2.000" data-track-index="0" data-media-start="126.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e164" class="clip escena" data-start="334.700" data-duration="2.000" data-track-index="0" data-media-start="26.000" src="media/26.mp4" muted playsinline></video>
+  <video id="e165" class="clip escena" data-start="336.700" data-duration="2.600" data-track-index="0" data-media-start="30.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e166" class="clip escena" data-start="339.300" data-duration="2.000" data-track-index="0" data-media-start="239.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e167" class="clip escena" data-start="341.300" data-duration="2.000" data-track-index="0" data-media-start="26.000" src="media/27.mp4" muted playsinline></video>
+  <video id="e168" class="clip escena" data-start="343.300" data-duration="2.600" data-track-index="0" data-media-start="32.500" src="media/12.mp4" muted playsinline></video>
+  <video id="e169" class="clip escena" data-start="345.900" data-duration="2.000" data-track-index="0" data-media-start="132.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e170" class="clip escena" data-start="347.900" data-duration="2.000" data-track-index="0" data-media-start="32.000" src="media/26.mp4" muted playsinline></video>
+  <video id="e171" class="clip escena" data-start="349.900" data-duration="2.600" data-track-index="0" data-media-start="35.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e172" class="clip escena" data-start="352.500" data-duration="1.480" data-track-index="0" data-media-start="250.000" src="media/16.mp4" muted playsinline></video>
+  <div id="e173" class="clip escena cuadricula" data-start="353.980" data-duration="2.400" data-track-index="0"><div class="frase">¿el jefe <span class="rojo">no</span> se enteraba?</div></div>
+  <video id="e174" class="clip escena" data-start="356.380" data-duration="2.600" data-track-index="0" data-media-start="40.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e175" class="clip escena" data-start="358.980" data-duration="1.640" data-track-index="0" data-media-start="38.000" src="media/07.mp4" muted playsinline></video>
+  <div id="e176" class="clip escena foto" data-start="360.620" data-duration="3.000" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/begona.jpg&quot;)"></div><img class="foto-img" src="recortes/begona.jpg"><div class="rotulo"><div class="rot-nom">Begoña Gómez</div><div class="rot-det">investigada por un juez</div></div></div>
+  <video id="e177" class="clip escena" data-start="363.620" data-duration="2.000" data-track-index="0" data-media-start="261.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e178" class="clip escena" data-start="365.620" data-duration="2.600" data-track-index="0" data-media-start="42.500" src="media/12.mp4" muted playsinline></video>
+  <video id="e179" class="clip escena" data-start="368.220" data-duration="2.600" data-track-index="0" data-media-start="41.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e180" class="clip escena" data-start="370.820" data-duration="1.420" data-track-index="0" data-media-start="144.000" src="media/04.mp4" muted playsinline></video>
+  <div id="e181" class="clip escena cuadricula" data-start="372.240" data-duration="2.800" data-track-index="0"><div class="frase">el fiscal general, <span class="rojo">condenado</span></div></div>
+  <video id="e182" class="clip escena" data-start="375.040" data-duration="2.600" data-track-index="0" data-media-start="45.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e183" class="clip escena" data-start="377.640" data-duration="2.600" data-track-index="0" data-media-start="44.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e184" class="clip escena" data-start="380.240" data-duration="2.000" data-track-index="0" data-media-start="272.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e185" class="clip escena" data-start="382.240" data-duration="2.600" data-track-index="0" data-media-start="2.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e186" class="clip escena" data-start="384.840" data-duration="2.600" data-track-index="0" data-media-start="47.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e187" class="clip escena" data-start="387.440" data-duration="2.000" data-track-index="0" data-media-start="150.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e188" class="clip escena" data-start="389.440" data-duration="2.600" data-track-index="0" data-media-start="20.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e189" class="clip escena" data-start="392.040" data-duration="2.860" data-track-index="0" data-media-start="50.000" src="media/07.mp4" muted playsinline></video>
+  <div id="e190" class="clip escena cuadricula" data-start="394.900" data-duration="1.800" data-track-index="0"><div class="frase">y la <span class="amarillo">calle</span></div></div>
+  <video id="e191" class="clip escena" data-start="396.700" data-duration="2.000" data-track-index="0" data-media-start="5.000" src="media/20.mp4" muted playsinline></video>
+  <video id="e192" class="clip escena" data-start="398.700" data-duration="2.000" data-track-index="0" data-media-start="84.000" src="media/19.mp4" muted playsinline></video>
+  <video id="e193" class="clip escena" data-start="400.700" data-duration="2.000" data-track-index="0" data-media-start="11.000" src="media/20.mp4" muted playsinline></video>
+  <video id="e194" class="clip escena" data-start="402.700" data-duration="2.000" data-track-index="0" data-media-start="89.000" src="media/19.mp4" muted playsinline></video>
+  <video id="e195" class="clip escena" data-start="404.700" data-duration="2.000" data-track-index="0" data-media-start="17.000" src="media/20.mp4" muted playsinline></video>
+  <video id="e196" class="clip escena" data-start="406.700" data-duration="2.000" data-track-index="0" data-media-start="94.000" src="media/19.mp4" muted playsinline></video>
+  <video id="e197" class="clip escena" data-start="408.700" data-duration="2.000" data-track-index="0" data-media-start="23.000" src="media/20.mp4" muted playsinline></video>
+  <video id="e198" class="clip escena" data-start="410.700" data-duration="2.000" data-track-index="0" data-media-start="99.000" src="media/19.mp4" muted playsinline></video>
+  <video id="e199" class="clip escena" data-start="412.700" data-duration="2.000" data-track-index="0" data-media-start="29.000" src="media/20.mp4" muted playsinline></video>
+  <video id="e200" class="clip escena" data-start="414.700" data-duration="2.000" data-track-index="0" data-media-start="104.000" src="media/19.mp4" muted playsinline></video>
+  <video id="e201" class="clip escena" data-start="416.700" data-duration="1.300" data-track-index="0" data-media-start="35.000" src="media/20.mp4" muted playsinline></video>
+  <video id="e202" class="clip escena" data-start="418.000" data-duration="2.000" data-track-index="0" data-media-start="100.000" src="media/21.mp4" muted playsinline></video>
+  <video id="e203" class="clip escena" data-start="420.000" data-duration="2.000" data-track-index="0" data-media-start="290.000" src="media/21.mp4" muted playsinline></video>
+  <video id="e204" class="clip escena" data-start="422.000" data-duration="2.000" data-track-index="0" data-media-start="105.000" src="media/21.mp4" muted playsinline></video>
+  <video id="e205" class="clip escena" data-start="424.000" data-duration="2.000" data-track-index="0" data-media-start="296.000" src="media/21.mp4" muted playsinline></video>
+  <video id="e206" class="clip escena" data-start="426.000" data-duration="2.000" data-track-index="0" data-media-start="110.000" src="media/21.mp4" muted playsinline></video>
+  <video id="e207" class="clip escena" data-start="428.000" data-duration="1.000" data-track-index="0" data-media-start="302.000" src="media/21.mp4" muted playsinline></video>
+  <video id="e208" class="clip escena" data-start="429.000" data-duration="2.800" data-track-index="0" data-media-start="5.000" src="media/13.mp4" muted playsinline></video>
+  <video id="e209" class="clip escena" data-start="431.800" data-duration="2.800" data-track-index="0" data-media-start="190.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e210" class="clip escena" data-start="434.600" data-duration="2.800" data-track-index="0" data-media-start="10.000" src="media/13.mp4" muted playsinline></video>
+  <video id="e211" class="clip escena" data-start="437.400" data-duration="2.800" data-track-index="0" data-media-start="199.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e212" class="clip escena" data-start="440.200" data-duration="2.800" data-track-index="0" data-media-start="15.000" src="media/13.mp4" muted playsinline></video>
+  <video id="e213" class="clip escena" data-start="443.000" data-duration="2.800" data-track-index="0" data-media-start="208.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e214" class="clip escena" data-start="445.800" data-duration="2.800" data-track-index="0" data-media-start="20.000" src="media/13.mp4" muted playsinline></video>
+  <video id="e215" class="clip escena" data-start="448.600" data-duration="2.800" data-track-index="0" data-media-start="217.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e216" class="clip escena" data-start="451.400" data-duration="2.600" data-track-index="0" data-media-start="25.000" src="media/13.mp4" muted playsinline></video>
+  <video id="e217" class="clip escena" data-start="454.000" data-duration="1.630" data-track-index="0" data-media-start="10.000" src="media/08.mp4" muted playsinline></video>
+  <video id="e218" class="clip escena" data-start="455.630" data-duration="1.630" data-track-index="0" data-media-start="2.000" src="media/09.mp4" muted playsinline></video>
+  <div id="e219" class="clip escena cuadricula" data-start="457.260" data-duration="2.000" data-track-index="0"><div class="frase">Sánchez <span class="rojo">no</span> cayó hoy</div></div>
+  <video id="e220" class="clip escena" data-start="459.260" data-duration="2.800" data-track-index="0" data-media-start="253.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e221" class="clip escena" data-start="462.060" data-duration="2.000" data-track-index="0" data-media-start="123.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e222" class="clip escena" data-start="464.060" data-duration="2.800" data-track-index="0" data-media-start="22.000" src="media/08.mp4" muted playsinline></video>
+  <video id="e223" class="clip escena" data-start="466.860" data-duration="2.800" data-track-index="0" data-media-start="5.000" src="media/09.mp4" muted playsinline></video>
+  <video id="e224" class="clip escena" data-start="469.660" data-duration="2.800" data-track-index="0" data-media-start="262.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e225" class="clip escena" data-start="472.460" data-duration="2.000" data-track-index="0" data-media-start="129.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e226" class="clip escena" data-start="474.460" data-duration="2.800" data-track-index="0" data-media-start="34.000" src="media/08.mp4" muted playsinline></video>
+  <video id="e227" class="clip escena" data-start="477.260" data-duration="2.800" data-track-index="0" data-media-start="8.000" src="media/09.mp4" muted playsinline></video>
+  <video id="e228" class="clip escena" data-start="480.060" data-duration="2.800" data-track-index="0" data-media-start="271.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e229" class="clip escena" data-start="482.860" data-duration="2.000" data-track-index="0" data-media-start="135.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e230" class="clip escena" data-start="484.860" data-duration="2.800" data-track-index="0" data-media-start="46.000" src="media/08.mp4" muted playsinline></video>
+  <video id="e231" class="clip escena" data-start="487.660" data-duration="2.800" data-track-index="0" data-media-start="11.000" src="media/09.mp4" muted playsinline></video>
+  <video id="e232" class="clip escena" data-start="490.460" data-duration="2.800" data-track-index="0" data-media-start="280.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e233" class="clip escena" data-start="493.260" data-duration="2.000" data-track-index="0" data-media-start="141.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e234" class="clip escena" data-start="495.260" data-duration="2.160" data-track-index="0" data-media-start="58.000" src="media/08.mp4" muted playsinline></video>
+  <div id="e235" class="clip escena foto" data-start="497.420" data-duration="3.000" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/montero.jpg&quot;)"></div><img class="foto-img" src="recortes/montero.jpg"><div class="rotulo"><div class="rot-nom">María Jesús Montero</div><div class="rot-det">candidata en Andalucía</div></div></div>
+  <video id="e236" class="clip escena" data-start="500.420" data-duration="1.580" data-track-index="0" data-media-start="14.000" src="media/09.mp4" muted playsinline></video>
+  <video id="e237" class="clip escena" data-start="502.000" data-duration="2.000" data-track-index="0" data-media-start="146.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e238" class="clip escena" data-start="504.000" data-duration="2.000" data-track-index="0" data-media-start="162.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e239" class="clip escena" data-start="506.000" data-duration="2.000" data-track-index="0" data-media-start="25.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e240" class="clip escena" data-start="508.000" data-duration="2.600" data-track-index="0" data-media-start="307.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e241" class="clip escena" data-start="510.600" data-duration="2.000" data-track-index="0" data-media-start="153.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e242" class="clip escena" data-start="512.600" data-duration="2.000" data-track-index="0" data-media-start="305.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e243" class="clip escena" data-start="514.600" data-duration="2.000" data-track-index="0" data-media-start="29.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e244" class="clip escena" data-start="516.600" data-duration="1.700" data-track-index="0" data-media-start="316.000" src="media/03.mp4" muted playsinline></video>
+  <div id="e245" class="clip escena cuadricula" data-start="518.300" data-duration="2.000" data-track-index="0"><div class="frase">el miedo a <span class="rojo">Vox</span></div></div>
+  <video id="e246" class="clip escena" data-start="520.300" data-duration="2.000" data-track-index="0" data-media-start="160.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e247" class="clip escena" data-start="522.300" data-duration="2.000" data-track-index="0" data-media-start="168.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e248" class="clip escena" data-start="524.300" data-duration="2.000" data-track-index="0" data-media-start="33.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e249" class="clip escena" data-start="526.300" data-duration="2.600" data-track-index="0" data-media-start="325.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e250" class="clip escena" data-start="528.900" data-duration="2.000" data-track-index="0" data-media-start="167.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e251" class="clip escena" data-start="530.900" data-duration="2.000" data-track-index="0" data-media-start="316.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e252" class="clip escena" data-start="532.900" data-duration="2.000" data-track-index="0" data-media-start="37.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e253" class="clip escena" data-start="534.900" data-duration="2.600" data-track-index="0" data-media-start="334.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e254" class="clip escena" data-start="537.500" data-duration="2.000" data-track-index="0" data-media-start="174.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e255" class="clip escena" data-start="539.500" data-duration="2.000" data-track-index="0" data-media-start="174.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e256" class="clip escena" data-start="541.500" data-duration="2.000" data-track-index="0" data-media-start="41.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e257" class="clip escena" data-start="543.500" data-duration="2.600" data-track-index="0" data-media-start="343.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e258" class="clip escena" data-start="546.100" data-duration="2.000" data-track-index="0" data-media-start="181.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e259" class="clip escena" data-start="548.100" data-duration="2.000" data-track-index="0" data-media-start="327.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e260" class="clip escena" data-start="550.100" data-duration="1.660" data-track-index="0" data-media-start="45.000" src="media/30.mp4" muted playsinline></video>
+  <div id="e261" class="clip escena cuadricula" data-start="551.760" data-duration="2.200" data-track-index="0"><div class="frase">todo a una sola <span class="amarillo">carta</span></div></div>
+  <video id="e262" class="clip escena" data-start="553.960" data-duration="2.600" data-track-index="0" data-media-start="352.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e263" class="clip escena" data-start="556.560" data-duration="2.000" data-track-index="0" data-media-start="188.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e264" class="clip escena" data-start="558.560" data-duration="2.000" data-track-index="0" data-media-start="180.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e265" class="clip escena" data-start="560.560" data-duration="1.880" data-track-index="0" data-media-start="49.000" src="media/30.mp4" muted playsinline></video>
+  <div id="e266" class="clip escena cuadricula" data-start="562.440" data-duration="1.800" data-track-index="0"><div class="frase">esta vez <span class="rojo">no</span> hubo milagro</div></div>
+  <video id="e267" class="clip escena" data-start="564.240" data-duration="2.000" data-track-index="0" data-media-start="153.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e268" class="clip escena" data-start="566.240" data-duration="2.000" data-track-index="0" data-media-start="338.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e269" class="clip escena" data-start="568.240" data-duration="1.190" data-track-index="0" data-media-start="159.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e270" class="clip escena" data-start="569.430" data-duration="1.190" data-track-index="0" data-media-start="186.000" src="media/04.mp4" muted playsinline></video>
+  <div id="e271" class="clip escena cuadricula" data-start="570.620" data-duration="2.800" data-track-index="0"><div class="frase"><span class="amarillo">volveremos</span> a gobernar antes de lo que creen</div></div>
+  <video id="e272" class="clip escena" data-start="573.420" data-duration="2.000" data-track-index="0" data-media-start="165.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e273" class="clip escena" data-start="575.420" data-duration="2.000" data-track-index="0" data-media-start="349.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e274" class="clip escena" data-start="577.420" data-duration="2.000" data-track-index="0" data-media-start="171.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e275" class="clip escena" data-start="579.420" data-duration="2.000" data-track-index="0" data-media-start="192.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e276" class="clip escena" data-start="581.420" data-duration="2.000" data-track-index="0" data-media-start="177.000" src="media/22.mp4" muted playsinline></video>
+  <div id="e277" class="clip escena cuadricula" data-start="583.420" data-duration="2.200" data-track-index="0"><div class="frase">no habló de <span class="rojo">irse.</span> habló de <span class="amarillo">volver</span></div></div>
+  <video id="e278" class="clip escena" data-start="585.620" data-duration="2.000" data-track-index="0" data-media-start="360.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e279" class="clip escena" data-start="587.620" data-duration="2.000" data-track-index="0" data-media-start="183.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e280" class="clip escena" data-start="589.620" data-duration="2.000" data-track-index="0" data-media-start="198.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e281" class="clip escena" data-start="591.620" data-duration="2.000" data-track-index="0" data-media-start="189.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e282" class="clip escena" data-start="593.620" data-duration="2.000" data-track-index="0" data-media-start="371.000" src="media/16.mp4" muted playsinline></video>
+  <video id="e283" class="clip escena" data-start="595.620" data-duration="2.000" data-track-index="0" data-media-start="195.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e284" class="clip escena" data-start="597.620" data-duration="2.000" data-track-index="0" data-media-start="204.000" src="media/04.mp4" muted playsinline></video>
+  <video id="e285" class="clip escena" data-start="599.620" data-duration="1.380" data-track-index="0" data-media-start="201.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e286" class="clip escena" data-start="601.000" data-duration="2.000" data-track-index="0" data-media-start="28.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e287" class="clip escena" data-start="603.000" data-duration="1.840" data-track-index="0" data-media-start="26.000" src="media/17.mp4" muted playsinline></video>
+  <div id="e288" class="clip escena foto" data-start="604.840" data-duration="2.800" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/ayuso.jpg&quot;)"></div><img class="foto-img" src="recortes/ayuso.jpg"><div class="rotulo"><div class="rot-nom">Isabel Díaz Ayuso</div><div class="rot-det">celebra con Feijóo en Génova</div></div></div>
+  <video id="e289" class="clip escena" data-start="607.640" data-duration="2.000" data-track-index="0" data-media-start="32.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e290" class="clip escena" data-start="609.640" data-duration="1.500" data-track-index="0" data-media-start="30.000" src="media/17.mp4" muted playsinline></video>
+  <div id="e291" class="clip escena cuadricula" data-start="611.140" data-duration="2.400" data-track-index="0"><div class="frase">hemos conseguido derribar el <span class="amarillo">muro</span></div></div>
+  <video id="e292" class="clip escena" data-start="613.540" data-duration="2.000" data-track-index="0" data-media-start="36.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e293" class="clip escena" data-start="615.540" data-duration="2.000" data-track-index="0" data-media-start="34.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e294" class="clip escena" data-start="617.540" data-duration="2.000" data-track-index="0" data-media-start="40.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e295" class="clip escena" data-start="619.540" data-duration="2.000" data-track-index="0" data-media-start="38.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e296" class="clip escena" data-start="621.540" data-duration="1.460" data-track-index="0" data-media-start="44.000" src="media/23.mp4" muted playsinline></video>
+  <video id="e297" class="clip escena" data-start="623.000" data-duration="0.700" data-track-index="0" data-media-start="53.000" src="media/30.mp4" muted playsinline></video>
+  <div id="e298" class="clip escena cuadricula" data-start="623.700" data-duration="1.800" data-track-index="0"><div class="frase">¿y qué viene <span class="amarillo">ahora?</span></div></div>
+  <video id="e299" class="clip escena" data-start="625.500" data-duration="2.000" data-track-index="0" data-media-start="202.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e300" class="clip escena" data-start="627.500" data-duration="2.000" data-track-index="0" data-media-start="54.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e301" class="clip escena" data-start="629.500" data-duration="2.000" data-track-index="0" data-media-start="57.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e302" class="clip escena" data-start="631.500" data-duration="2.000" data-track-index="0" data-media-start="209.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e303" class="clip escena" data-start="633.500" data-duration="2.000" data-track-index="0" data-media-start="58.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e304" class="clip escena" data-start="635.500" data-duration="2.000" data-track-index="0" data-media-start="61.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e305" class="clip escena" data-start="637.500" data-duration="2.000" data-track-index="0" data-media-start="216.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e306" class="clip escena" data-start="639.500" data-duration="2.000" data-track-index="0" data-media-start="62.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e307" class="clip escena" data-start="641.500" data-duration="2.000" data-track-index="0" data-media-start="65.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e308" class="clip escena" data-start="643.500" data-duration="2.000" data-track-index="0" data-media-start="223.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e309" class="clip escena" data-start="645.500" data-duration="2.000" data-track-index="0" data-media-start="66.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e310" class="clip escena" data-start="647.500" data-duration="2.000" data-track-index="0" data-media-start="69.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e311" class="clip escena" data-start="649.500" data-duration="2.000" data-track-index="0" data-media-start="230.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e312" class="clip escena" data-start="651.500" data-duration="2.000" data-track-index="0" data-media-start="70.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e313" class="clip escena" data-start="653.500" data-duration="2.000" data-track-index="0" data-media-start="73.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e314" class="clip escena" data-start="655.500" data-duration="2.000" data-track-index="0" data-media-start="237.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e315" class="clip escena" data-start="657.500" data-duration="2.000" data-track-index="0" data-media-start="74.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e316" class="clip escena" data-start="659.500" data-duration="2.000" data-track-index="0" data-media-start="77.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e317" class="clip escena" data-start="661.500" data-duration="2.000" data-track-index="0" data-media-start="244.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e318" class="clip escena" data-start="663.500" data-duration="2.000" data-track-index="0" data-media-start="78.000" src="media/17.mp4" muted playsinline></video>
+  <video id="e319" class="clip escena" data-start="665.500" data-duration="1.250" data-track-index="0" data-media-start="81.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e320" class="clip escena" data-start="666.750" data-duration="1.250" data-track-index="0" data-media-start="251.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e321" class="clip escena" data-start="668.000" data-duration="2.800" data-track-index="0" data-media-start="25.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e322" class="clip escena" data-start="670.800" data-duration="2.000" data-track-index="0" data-media-start="42.000" src="media/27.mp4" muted playsinline></video>
+  <video id="e323" class="clip escena" data-start="672.800" data-duration="2.280" data-track-index="0" data-media-start="5.000" src="media/07.mp4" muted playsinline></video>
+  <div id="e324" class="clip escena cuadricula" data-start="675.080" data-duration="2.200" data-track-index="0"><div class="frase">pierde también el <span class="rojo">escudo</span></div></div>
+  <video id="e325" class="clip escena" data-start="677.280" data-duration="2.800" data-track-index="0" data-media-start="370.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e326" class="clip escena" data-start="680.080" data-duration="2.800" data-track-index="0" data-media-start="27.500" src="media/12.mp4" muted playsinline></video>
+  <video id="e327" class="clip escena" data-start="682.880" data-duration="2.000" data-track-index="0" data-media-start="44.000" src="media/26.mp4" muted playsinline></video>
+  <video id="e328" class="clip escena" data-start="684.880" data-duration="2.800" data-track-index="0" data-media-start="8.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e329" class="clip escena" data-start="687.680" data-duration="2.800" data-track-index="0" data-media-start="379.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e330" class="clip escena" data-start="690.480" data-duration="2.800" data-track-index="0" data-media-start="30.000" src="media/12.mp4" muted playsinline></video>
+  <video id="e331" class="clip escena" data-start="693.280" data-duration="2.000" data-track-index="0" data-media-start="50.000" src="media/27.mp4" muted playsinline></video>
+  <video id="e332" class="clip escena" data-start="695.280" data-duration="2.800" data-track-index="0" data-media-start="11.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e333" class="clip escena" data-start="698.080" data-duration="0.920" data-track-index="0" data-media-start="388.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e334" class="clip escena" data-start="699.000" data-duration="2.000" data-track-index="0" data-media-start="258.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e335" class="clip escena" data-start="701.000" data-duration="2.800" data-track-index="0" data-media-start="51.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e336" class="clip escena" data-start="703.800" data-duration="2.800" data-track-index="0" data-media-start="406.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e337" class="clip escena" data-start="706.600" data-duration="2.000" data-track-index="0" data-media-start="265.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e338" class="clip escena" data-start="708.600" data-duration="2.000" data-track-index="0" data-media-start="26.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e339" class="clip escena" data-start="710.600" data-duration="2.800" data-track-index="0" data-media-start="415.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e340" class="clip escena" data-start="713.400" data-duration="1.460" data-track-index="0" data-media-start="272.000" src="media/18.mp4" muted playsinline></video>
+  <div id="e341" class="clip escena foto" data-start="714.860" data-duration="3.000" data-track-index="0"><div class="foto-fondo" style="background-image:url(&quot;recortes/yolanda.jpg&quot;)"></div><img class="foto-img" src="recortes/yolanda.jpg"><div class="rotulo"><div class="rot-nom">Yolanda Díaz</div><div class="rot-det">Sumar</div></div></div>
+  <video id="e342" class="clip escena" data-start="717.860" data-duration="2.800" data-track-index="0" data-media-start="54.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e343" class="clip escena" data-start="720.660" data-duration="2.800" data-track-index="0" data-media-start="424.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e344" class="clip escena" data-start="723.460" data-duration="2.000" data-track-index="0" data-media-start="279.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e345" class="clip escena" data-start="725.460" data-duration="2.000" data-track-index="0" data-media-start="30.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e346" class="clip escena" data-start="727.460" data-duration="2.800" data-track-index="0" data-media-start="433.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e347" class="clip escena" data-start="730.260" data-duration="2.000" data-track-index="0" data-media-start="286.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e348" class="clip escena" data-start="732.260" data-duration="2.800" data-track-index="0" data-media-start="57.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e349" class="clip escena" data-start="735.060" data-duration="2.800" data-track-index="0" data-media-start="442.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e350" class="clip escena" data-start="737.860" data-duration="2.000" data-track-index="0" data-media-start="293.000" src="media/18.mp4" muted playsinline></video>
+  <video id="e351" class="clip escena" data-start="739.860" data-duration="1.070" data-track-index="0" data-media-start="34.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e352" class="clip escena" data-start="740.930" data-duration="1.070" data-track-index="0" data-media-start="451.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e353" class="clip escena" data-start="742.000" data-duration="2.000" data-track-index="0" data-media-start="85.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e354" class="clip escena" data-start="744.000" data-duration="2.000" data-track-index="0" data-media-start="38.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e355" class="clip escena" data-start="746.000" data-duration="2.000" data-track-index="0" data-media-start="17.000" src="media/06.mp4" muted playsinline></video>
+  <video id="e356" class="clip escena" data-start="748.000" data-duration="2.000" data-track-index="0" data-media-start="89.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e357" class="clip escena" data-start="750.000" data-duration="2.600" data-track-index="0" data-media-start="63.000" src="media/10.mp4" muted playsinline></video>
+  <video id="e358" class="clip escena" data-start="752.600" data-duration="2.000" data-track-index="0" data-media-start="15.000" src="media/24.mp4" muted playsinline></video>
+  <video id="e359" class="clip escena" data-start="754.600" data-duration="2.000" data-track-index="0" data-media-start="93.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e360" class="clip escena" data-start="756.600" data-duration="2.000" data-track-index="0" data-media-start="42.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e361" class="clip escena" data-start="758.600" data-duration="2.000" data-track-index="0" data-media-start="15.000" src="media/25.mp4" muted playsinline></video>
+  <video id="e362" class="clip escena" data-start="760.600" data-duration="2.000" data-track-index="0" data-media-start="97.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e363" class="clip escena" data-start="762.600" data-duration="2.000" data-track-index="0" data-media-start="46.000" src="media/29.mp4" muted playsinline></video>
+  <video id="e364" class="clip escena" data-start="764.600" data-duration="2.000" data-track-index="0" data-media-start="21.000" src="media/06.mp4" muted playsinline></video>
+  <video id="e365" class="clip escena" data-start="766.600" data-duration="1.280" data-track-index="0" data-media-start="101.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e366" class="clip escena" data-start="767.880" data-duration="1.280" data-track-index="0" data-media-start="50.000" src="media/29.mp4" muted playsinline></video>
+  <div id="e367" class="clip escena cuadricula" data-start="769.160" data-duration="3.000" data-track-index="0"><div class="frase">lo que lo mantuvo vivo lo terminó <span class="rojo">tumbando</span></div></div>
+  <video id="e368" class="clip escena" data-start="772.160" data-duration="2.000" data-track-index="0" data-media-start="19.000" src="media/24.mp4" muted playsinline></video>
+  <video id="e369" class="clip escena" data-start="774.160" data-duration="0.840" data-track-index="0" data-media-start="105.000" src="media/30.mp4" muted playsinline></video>
+  <video id="e370" class="clip escena" data-start="775.000" data-duration="3.000" data-track-index="0" data-media-start="1.000" src="media/14.mp4" muted playsinline></video>
+  <video id="e371" class="clip escena" data-start="778.000" data-duration="3.000" data-track-index="0" data-media-start="82.000" src="media/08.mp4" muted playsinline></video>
+  <video id="e372" class="clip escena" data-start="781.000" data-duration="3.000" data-track-index="0" data-media-start="469.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e373" class="clip escena" data-start="784.000" data-duration="3.000" data-track-index="0" data-media-start="4.000" src="media/14.mp4" muted playsinline></video>
+  <video id="e374" class="clip escena" data-start="787.000" data-duration="3.000" data-track-index="0" data-media-start="94.000" src="media/08.mp4" muted playsinline></video>
+  <video id="e375" class="clip escena" data-start="790.000" data-duration="3.000" data-track-index="0" data-media-start="10.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e376" class="clip escena" data-start="793.000" data-duration="3.000" data-track-index="0" data-media-start="7.000" src="media/14.mp4" muted playsinline></video>
+  <video id="e377" class="clip escena" data-start="796.000" data-duration="3.000" data-track-index="0" data-media-start="37.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e378" class="clip escena" data-start="799.000" data-duration="2.000" data-track-index="0" data-media-start="213.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e379" class="clip escena" data-start="801.000" data-duration="2.740" data-track-index="0" data-media-start="130.000" src="media/08.mp4" muted playsinline></video>
+  <div id="e380" class="clip escena cuadricula" data-start="803.740" data-duration="2.400" data-track-index="0"><div class="frase">el <span class="amarillo">voto</span> de la gente</div></div>
+  <video id="e381" class="clip escena" data-start="806.140" data-duration="3.000" data-track-index="0" data-media-start="17.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e382" class="clip escena" data-start="809.140" data-duration="3.000" data-track-index="0" data-media-start="46.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e383" class="clip escena" data-start="812.140" data-duration="1.200" data-track-index="0" data-media-start="219.000" src="media/22.mp4" muted playsinline></video>
+  <div id="e384" class="clip escena cuadricula" data-start="813.340" data-duration="2.400" data-track-index="0"><div class="frase">¿el <span class="rojo">fin</span> o el <span class="amarillo">regreso?</span></div></div>
+  <video id="e385" class="clip escena" data-start="815.740" data-duration="3.000" data-track-index="0" data-media-start="142.000" src="media/08.mp4" muted playsinline></video>
+  <video id="e386" class="clip escena" data-start="818.740" data-duration="3.000" data-track-index="0" data-media-start="20.000" src="media/07.mp4" muted playsinline></video>
+  <video id="e387" class="clip escena" data-start="821.740" data-duration="3.000" data-track-index="0" data-media-start="55.000" src="media/03.mp4" muted playsinline></video>
+  <video id="e388" class="clip escena" data-start="824.740" data-duration="2.000" data-track-index="0" data-media-start="225.000" src="media/22.mp4" muted playsinline></video>
+  <video id="e389" class="clip escena" data-start="826.740" data-duration="2.460" data-track-index="0" data-media-start="154.000" src="media/08.mp4" muted playsinline></video>
+  <div id="c390" class="clip capa pos-centro" data-start="0.300" data-duration="1.800" data-track-index="2"><div class="titulo mayus">LA CAÍDA DE SÁNCHEZ</div></div>
+  <div id="c391" class="clip capa pos-arriba-izq" data-start="2.660" data-duration="0.850" data-track-index="2"><div class="cifra mayus">8 AÑOS</div></div>
+  <div id="c392" class="clip capa pos-arriba-der" data-start="3.560" data-duration="1.400" data-track-index="2"><div class="cifra mayus">4 <span class="rojo">DERROTAS</span></div></div>
+  <div id="c393" class="clip capa pos-abajo" data-start="7.120" data-duration="1.800" data-track-index="2"><div class="subtitulo">señalado por los tribunales</div></div>
+  <div id="c394" class="clip capa pos-abajo-izq" data-start="15.640" data-duration="1.400" data-track-index="2"><div class="subtitulo">todo se vino <span class="rojo">abajo</span></div></div>
+  <div id="c395" class="clip capa pos-abajo-der" data-start="33.200" data-duration="1.800" data-track-index="2"><div class="subtitulo">quiénes lo arrastraron</div></div>
+  <div id="c396" class="clip capa pos-abajo" data-start="40.660" data-duration="2.000" data-track-index="2"><div class="subtitulo">un detalle del <span class="amarillo">discurso</span></div></div>
+  <div id="c397" class="clip capa pos-arriba-der" data-start="56.420" data-duration="1.600" data-track-index="2"><div class="cifra">32,5%</div></div>
+  <div id="c398" class="clip capa pos-izq" data-start="61.960" data-duration="6.500" data-track-index="2"><div class="panel barras"><div class="b-tit">escaños 29-N</div><div class="b-fila"><div class="b-eti">PP</div><div class="b-pista"><div class="b-barra b-dest" style="width:100.0%"></div></div><div class="b-val">132</div></div><div class="b-fila"><div class="b-eti">PSOE</div><div class="b-pista"><div class="b-barra" style="width:87.9%"></div></div><div class="b-val">116</div></div><div class="b-fila"><div class="b-eti">Vox</div><div class="b-pista"><div class="b-barra" style="width:39.4%"></div></div><div class="b-val">52</div></div><div class="b-fila"><div class="b-eti">Sumar</div><div class="b-pista"><div class="b-barra" style="width:7.6%"></div></div><div class="b-val">10</div></div></div></div>
+  <div id="c399" class="clip capa pos-arriba-der" data-start="70.560" data-duration="1.800" data-track-index="2"><div class="cifra">31 → <span class="rojo">10</span></div></div>
+  <div id="c400" class="clip capa pos-abajo-der" data-start="73.560" data-duration="1.800" data-track-index="2"><div class="subtitulo">Podemos <span class="rojo">desaparece</span></div></div>
+  <div id="c401" class="clip capa pos-centro" data-start="76.140" data-duration="2.000" data-track-index="2"><div class="cifra mayus">PP + VOX: 185</div></div>
+  <div id="c402" class="clip capa pos-arriba-der" data-start="79.720" data-duration="2.000" data-track-index="2"><div class="contador"><div class="ct-num"><span class="ct-v">176</span></div><div class="ct-eti">mayoría absoluta</div></div></div>
+  <div id="c403" class="clip capa pos-abajo" data-start="88.040" data-duration="2.000" data-track-index="2"><div class="subtitulo">sin pedirle permiso a nadie</div></div>
+  <div id="c404" class="clip capa pos-arriba-izq" data-start="90.940" data-duration="2.000" data-track-index="2"><div class="contador"><div class="ct-num"><span class="ct-v">80</span>%</div><div class="ct-eti">participación</div></div></div>
+  <div id="c405" class="clip capa pos-abajo" data-start="100.680" data-duration="2.000" data-track-index="2"><div class="subtitulo">votó para <span class="amarillo">cambiar</span> de gobierno</div></div>
+  <div id="c406" class="clip capa pos-abajo" data-start="123.200" data-duration="5.000" data-track-index="2"><div class="panel lt"><div class="lt-linea"></div><div class="lt-hito" style="left:12.5%"><div class="lt-anio">2014</div><div class="lt-punto"></div><div class="lt-txt">gana las primarias</div></div><div class="lt-hito" style="left:37.5%"><div class="lt-anio">2016</div><div class="lt-punto"></div><div class="lt-txt">su partido lo echa</div></div><div class="lt-hito" style="left:62.5%"><div class="lt-anio">2017</div><div class="lt-punto"></div><div class="lt-txt">vuelve y gana</div></div><div class="lt-hito" style="left:87.5%"><div class="lt-anio">2018</div><div class="lt-punto lt-dest"></div><div class="lt-txt">presidente</div></div></div></div>
+  <div id="c407" class="clip capa pos-abajo-izq" data-start="143.340" data-duration="1.800" data-track-index="2"><div class="subtitulo">pueblo por pueblo</div></div>
+  <div id="c408" class="clip capa pos-abajo-der" data-start="171.120" data-duration="1.800" data-track-index="2"><div class="subtitulo">moción de <span class="amarillo">censura</span></div></div>
+  <div id="c409" class="clip capa pos-abajo" data-start="178.800" data-duration="2.000" data-track-index="2"><div class="subtitulo"><span class="rojo">sin</span> ganar unas elecciones</div></div>
+  <div id="c410" class="clip capa pos-arriba-izq" data-start="196.520" data-duration="1.400" data-track-index="2"><div class="subtitulo">pandemia</div></div>
+  <div id="c411" class="clip capa pos-arriba-der" data-start="200.820" data-duration="1.400" data-track-index="2"><div class="subtitulo">inflación</div></div>
+  <div id="c412" class="clip capa pos-abajo" data-start="234.120" data-duration="2.000" data-track-index="2"><div class="subtitulo">¿amor o <span class="rojo">teatro?</span></div></div>
+  <div id="c413" class="clip capa pos-abajo-izq" data-start="245.600" data-duration="2.000" data-track-index="2"><div class="subtitulo">perdió, pero gobernó</div></div>
+  <div id="c414" class="clip capa pos-abajo" data-start="275.720" data-duration="1.800" data-track-index="2"><div class="subtitulo">una línea <span class="rojo">roja</span></div></div>
+  <div id="c415" class="clip capa pos-abajo-der" data-start="308.460" data-duration="2.000" data-track-index="2"><div class="subtitulo">comisiones en <span class="rojo">mascarillas</span></div></div>
+  <div id="c416" class="clip capa pos-abajo" data-start="324.660" data-duration="1.800" data-track-index="2"><div class="subtitulo"><span class="rojo">prisión</span> provisional</div></div>
+  <div id="c417" class="clip capa pos-arriba-izq" data-start="334.240" data-duration="1.600" data-track-index="2"><div class="subtitulo">Guardia Civil</div></div>
+  <div id="c418" class="clip capa pos-abajo-izq" data-start="341.840" data-duration="1.800" data-track-index="2"><div class="subtitulo">pidió perdón en público</div></div>
+  <div id="c419" class="clip capa pos-abajo-der" data-start="366.360" data-duration="1.800" data-track-index="2"><div class="subtitulo">su hermano, a juicio</div></div>
+  <div id="c420" class="clip capa pos-abajo" data-start="381.940" data-duration="1.800" data-track-index="2"><div class="subtitulo"><span class="rojo">nunca</span> antes visto</div></div>
+  <div id="c421" class="clip capa pos-arriba-der" data-start="403.900" data-duration="1.800" data-track-index="2"><div class="cifra mayus">+200 <span class="rojo">MUERTOS</span></div></div>
+  <div id="c422" class="clip capa pos-abajo" data-start="410.940" data-duration="2.200" data-track-index="2"><div class="subtitulo"><span class="rojo">barro,</span> insultos y empujones</div></div>
+  <div id="c423" class="clip capa pos-abajo-izq" data-start="420.700" data-duration="1.800" data-track-index="2"><div class="subtitulo">el gran apagón</div></div>
+  <div id="c424" class="clip capa pos-arriba-der" data-start="434.040" data-duration="2.400" data-track-index="2"><div class="cifra">US$1.100 / mes</div></div>
+  <div id="c425" class="clip capa pos-abajo" data-start="446.940" data-duration="2.200" data-track-index="2"><div class="subtitulo">trabajar para pagar un techo</div></div>
+  <div id="c426" class="clip capa pos-abajo" data-start="465.860" data-duration="9.000" data-track-index="2"><div class="panel lt"><div class="lt-linea"></div><div class="lt-hito" style="left:12.5%"><div class="lt-anio">dic 2025</div><div class="lt-punto"></div><div class="lt-txt">Extremadura</div></div><div class="lt-hito" style="left:37.5%"><div class="lt-anio">feb 2026</div><div class="lt-punto"></div><div class="lt-txt">Aragón</div></div><div class="lt-hito" style="left:62.5%"><div class="lt-anio">mar 2026</div><div class="lt-punto"></div><div class="lt-txt">Castilla y León</div></div><div class="lt-hito" style="left:87.5%"><div class="lt-anio">may 2026</div><div class="lt-punto lt-dest"></div><div class="lt-txt">Andalucía</div></div></div></div>
+  <div id="c427" class="clip capa pos-arriba-der" data-start="492.180" data-duration="1.800" data-track-index="2"><div class="cifra mayus"><span class="rojo">28</span> DIPUTADOS</div></div>
+  <div id="c428" class="clip capa pos-arriba-izq" data-start="502.180" data-duration="1.600" data-track-index="2"><div class="cifra mayus">4 <span class="rojo">DERROTAS</span></div></div>
+  <div id="c429" class="clip capa pos-abajo-der" data-start="528.700" data-duration="1.800" data-track-index="2"><div class="subtitulo">Junts <span class="rojo">rompió</span> con él</div></div>
+  <div id="c430" class="clip capa pos-abajo" data-start="542.700" data-duration="1.800" data-track-index="2"><div class="subtitulo">vivienda: <span class="rojo">bloqueada</span></div></div>
+  <div id="c431" class="clip capa pos-abajo-izq" data-start="545.020" data-duration="2.000" data-track-index="2"><div class="subtitulo">sin presupuestos, sin mayoría</div></div>
+  <div id="c432" class="clip capa pos-arriba-der" data-start="557.040" data-duration="1.600" data-track-index="2"><div class="cifra mayus">29-N</div></div>
+  <div id="c433" class="clip capa pos-abajo" data-start="574.100" data-duration="2.000" data-track-index="2"><div class="subtitulo">estaremos siempre enfrente</div></div>
+  <div id="c434" class="clip capa pos-abajo-der" data-start="577.840" data-duration="1.800" data-track-index="2"><div class="subtitulo">un nuevo <span class="amarillo">principio</span></div></div>
+  <div id="c435" class="clip capa pos-abajo-izq" data-start="595.360" data-duration="2.000" data-track-index="2"><div class="subtitulo">seguirá hasta mayo</div></div>
+  <div id="c436" class="clip capa pos-arriba-der" data-start="633.360" data-duration="1.800" data-track-index="2"><div class="cifra mayus">VOX: 52</div></div>
+  <div id="c437" class="clip capa pos-abajo" data-start="639.900" data-duration="2.400" data-track-index="2"><div class="subtitulo">inmigración, autonomías, economía</div></div>
+  <div id="c438" class="clip capa pos-arriba-izq" data-start="645.040" data-duration="2.000" data-track-index="2"><div class="cifra mayus">23 DE DICIEMBRE</div></div>
+  <div id="c439" class="clip capa pos-abajo-der" data-start="657.740" data-duration="2.000" data-track-index="2"><div class="subtitulo">antes de terminar el invierno</div></div>
+  <div id="c440" class="clip capa pos-abajo" data-start="693.480" data-duration="2.200" data-track-index="2"><div class="subtitulo">las cuentas empiezan a <span class="rojo">cobrarse</span></div></div>
+  <div id="c441" class="clip capa pos-der" data-start="713.740" data-duration="1.100" data-track-index="2"><div class="panel barras"><div class="b-tit">la izquierda se desploma</div><div class="b-fila"><div class="b-eti">Sumar 2023</div><div class="b-pista"><div class="b-barra" style="width:100.0%"></div></div><div class="b-val">31</div></div><div class="b-fila"><div class="b-eti">Sumar 2026</div><div class="b-pista"><div class="b-barra b-dest" style="width:32.3%"></div></div><div class="b-val">10</div></div><div class="b-fila"><div class="b-eti">Podemos 2026</div><div class="b-pista"><div class="b-barra" style="width:0.0%"></div></div><div class="b-val">0</div></div></div></div>
+  <div id="c442" class="clip capa pos-abajo" data-start="739.040" data-duration="2.000" data-track-index="2"><div class="subtitulo">ya <span class="rojo">no</span> tenía con quién sumar</div></div>
+  <div id="c443" class="clip capa pos-abajo-der" data-start="749.120" data-duration="1.800" data-track-index="2"><div class="subtitulo">la <span class="amarillo">llave</span> del gobierno</div></div>
+  <div id="c444" class="clip capa pos-abajo" data-start="765.920" data-duration="2.000" data-track-index="2"><div class="subtitulo">más gasolina a la derecha</div></div>
+  <div id="c445" class="clip capa pos-abajo-izq" data-start="785.360" data-duration="2.000" data-track-index="2"><div class="subtitulo">la izquierda europea, sola</div></div>
+  <div id="c446" class="clip capa pos-abajo" data-start="792.040" data-duration="2.200" data-track-index="2"><div class="subtitulo">corrupción y promesas <span class="rojo">rotas</span></div></div>
+  <div id="c447" class="clip capa pos-abajo-der" data-start="811.600" data-duration="1.720" data-track-index="2"><div class="subtitulo">¿el <span class="rojo">final</span> de una era?</div></div>
+  <div id="vineta"></div>
+  <div id="grano"></div>
+  <div id="flash"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e1", {scale: 1.15}, {scale: 1.265, duration: 0.850, ease: "none", immediateRender: false}, 0.450);
+    tl.fromTo("#e1", {scale: 1.552}, {scale: 1.150, duration: 0.45, ease: "expo.out", immediateRender: false}, 0.000);
+    tl.fromTo("#e2", {scale: 1.0}, {scale: 1.100, duration: 0.850, ease: "none", immediateRender: false}, 1.750);
+    tl.fromTo("#e2", {scale: 1.350}, {scale: 1.000, duration: 0.45, ease: "expo.out", immediateRender: false}, 1.300);
+    tl.fromTo("#e3", {scale: 1.0}, {scale: 1.100, duration: 1.300, ease: "none", immediateRender: true}, 2.600);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 2.600);
+    tl.fromTo("#e4", {scale: 1.12}, {scale: 1.232, duration: 1.300, ease: "none", immediateRender: true}, 3.900);
+    tl.fromTo("#e4", {x: -28}, {x: 0, duration: 0.45, ease: "elastic.out(1, 0.3)", immediateRender: false}, 3.900);
+    tl.fromTo("#e5", {scale: 1.0}, {scale: 1.100, duration: 1.300, ease: "none", immediateRender: true}, 5.200);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 5.200);
+    tl.fromTo("#e6", {scale: 1.0}, {scale: 1.100, duration: 0.850, ease: "none", immediateRender: false}, 6.950);
+    tl.fromTo("#e6", {scale: 1.350}, {scale: 1.000, duration: 0.45, ease: "expo.out", immediateRender: false}, 6.500);
+    tl.fromTo("#e7", {scale: 1.15}, {scale: 1.265, duration: 1.300, ease: "none", immediateRender: true}, 7.800);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 7.800);
+    tl.fromTo("#e8", {scale: 1.0}, {scale: 1.100, duration: 1.300, ease: "none", immediateRender: true}, 9.100);
+    tl.fromTo("#e8", {x: -28}, {x: 0, duration: 0.45, ease: "elastic.out(1, 0.3)", immediateRender: false}, 9.100);
+    tl.fromTo("#e9", {scale: 1.3}, {scale: 1.430, duration: 1.600, ease: "none", immediateRender: true}, 10.400);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 10.400);
+    tl.fromTo("#e10", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 12.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 12.000);
+    tl.fromTo("#e11", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 14.000);
+    tl.fromTo("#e12", {scale: 1.15}, {scale: 1.219, duration: 1.060, ease: "none", immediateRender: true}, 16.000);
+    tl.fromTo("#e13 .foto-img", {scale: 1}, {scale: 1.08, duration: 2.600, ease: "none"}, 17.060);
+    tl.from("#e13 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 17.310);
+    tl.fromTo("#e14", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 19.660);
+    tl.fromTo("#e15", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 21.660);
+    tl.fromTo("#e16", {scale: 1.0}, {scale: 1.060, duration: 1.140, ease: "none", immediateRender: true}, 24.060);
+    tl.fromTo("#e17", {scale: 1.3}, {scale: 1.378, duration: 1.140, ease: "none", immediateRender: true}, 25.200);
+    tl.from("#e18 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 26.340);
+    tl.fromTo("#e19", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 28.540);
+    tl.fromTo("#e20", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 30.540);
+    tl.fromTo("#e21", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 32.540);
+    tl.fromTo("#e22", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 34.540);
+    tl.fromTo("#e23", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 36.540);
+    tl.fromTo("#e24", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 38.540);
+    tl.fromTo("#e25", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 40.540);
+    tl.fromTo("#e26", {scale: 1.0}, {scale: 1.060, duration: 1.560, ease: "none", immediateRender: true}, 42.540);
+    tl.from("#e27 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 44.100);
+    tl.fromTo("#e28", {scale: 1.0}, {scale: 1.060, duration: 1.300, ease: "none", immediateRender: true}, 45.700);
+    tl.fromTo("#e29", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 47.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 47.000);
+    tl.fromTo("#e30", {scale: 1.0}, {scale: 1.060, duration: 1.600, ease: "none", immediateRender: true}, 49.000);
+    tl.fromTo("#e31 .foto-img", {scale: 1}, {scale: 1.08, duration: 2.800, ease: "none"}, 50.600);
+    tl.from("#e31 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 50.850);
+    tl.fromTo("#e32", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 53.400);
+    tl.fromTo("#e33", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 55.400);
+    tl.fromTo("#e34", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 57.400);
+    tl.fromTo("#e35", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 59.400);
+    tl.fromTo("#e36", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 61.400);
+    tl.fromTo("#e37", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 63.400);
+    tl.fromTo("#e38", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 65.400);
+    tl.fromTo("#e39", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 67.400);
+    tl.fromTo("#e40", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 69.400);
+    tl.fromTo("#e41", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 71.400);
+    tl.fromTo("#e42", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 74.000);
+    tl.fromTo("#e43", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 76.000);
+    tl.fromTo("#e44", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 78.000);
+    tl.fromTo("#e45", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 80.000);
+    tl.fromTo("#e46", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 82.000);
+    tl.fromTo("#e47", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 84.000);
+    tl.fromTo("#e48", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 86.000);
+    tl.fromTo("#e49", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 88.000);
+    tl.fromTo("#e50", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 90.000);
+    tl.fromTo("#e51", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 92.000);
+    tl.fromTo("#e52", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 94.600);
+    tl.fromTo("#e53", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 96.600);
+    tl.fromTo("#e54", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 98.600);
+    tl.fromTo("#e55", {scale: 1.0}, {scale: 1.060, duration: 1.400, ease: "none", immediateRender: true}, 100.600);
+    tl.fromTo("#e56", {scale: 1.0}, {scale: 1.060, duration: 1.160, ease: "none", immediateRender: true}, 102.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 102.000);
+    tl.from("#e57 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 103.160);
+    tl.fromTo("#e58", {scale: 1.0}, {scale: 1.060, duration: 1.500, ease: "none", immediateRender: true}, 104.960);
+    tl.from("#e59 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 106.460);
+    tl.fromTo("#e60", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 109.060);
+    tl.fromTo("#e61", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 111.860);
+    tl.fromTo("#e62", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 113.860);
+    tl.fromTo("#e63", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 116.660);
+    tl.fromTo("#e64", {scale: 1.0}, {scale: 1.060, duration: 0.920, ease: "none", immediateRender: true}, 118.660);
+    tl.from("#e65 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 119.580);
+    tl.fromTo("#e66", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 121.180);
+    tl.fromTo("#e67", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 123.180);
+    tl.fromTo("#e68", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 125.780);
+    tl.fromTo("#e69", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 127.780);
+    tl.fromTo("#e70", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 129.780);
+    tl.fromTo("#e71", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 132.380);
+    tl.fromTo("#e72", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 134.380);
+    tl.fromTo("#e73", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 136.380);
+    tl.fromTo("#e74", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 138.980);
+    tl.fromTo("#e75", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 140.980);
+    tl.fromTo("#e76", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 142.980);
+    tl.fromTo("#e77", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 145.580);
+    tl.fromTo("#e78", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 147.580);
+    tl.fromTo("#e79", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 149.580);
+    tl.fromTo("#e80", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 152.180);
+    tl.fromTo("#e81", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 154.180);
+    tl.fromTo("#e82", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 156.180);
+    tl.fromTo("#e83", {scale: 1.15}, {scale: 1.219, duration: 1.680, ease: "none", immediateRender: true}, 158.780);
+    tl.from("#e84 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 160.460);
+    tl.fromTo("#e85", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 162.860);
+    tl.fromTo("#e86", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 165.460);
+    tl.fromTo("#e87", {scale: 1.0}, {scale: 1.060, duration: 0.800, ease: "none", immediateRender: true}, 167.460);
+    tl.fromTo("#e88 .foto-img", {scale: 1}, {scale: 1.08, duration: 2.800, ease: "none"}, 168.260);
+    tl.from("#e88 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 168.510);
+    tl.fromTo("#e89", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 171.060);
+    tl.fromTo("#e90", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 173.060);
+    tl.fromTo("#e91", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 175.060);
+    tl.fromTo("#e92", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 177.660);
+    tl.fromTo("#e93", {scale: 1.3}, {scale: 1.378, duration: 1.030, ease: "none", immediateRender: true}, 180.260);
+    tl.fromTo("#e94", {scale: 1.0}, {scale: 1.060, duration: 1.030, ease: "none", immediateRender: true}, 181.290);
+    tl.from("#e95 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 182.320);
+    tl.fromTo("#e96", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 184.920);
+    tl.fromTo("#e97", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 186.920);
+    tl.fromTo("#e98", {scale: 1.0}, {scale: 1.060, duration: 1.540, ease: "none", immediateRender: true}, 188.920);
+    tl.fromTo("#e99", {scale: 1.15}, {scale: 1.219, duration: 1.540, ease: "none", immediateRender: true}, 190.460);
+    tl.fromTo("#e100", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 192.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 192.000);
+    tl.fromTo("#e101", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 194.000);
+    tl.fromTo("#e102", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 196.800);
+    tl.fromTo("#e103", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 199.600);
+    tl.fromTo("#e104", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 201.600);
+    tl.fromTo("#e105", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 204.400);
+    tl.fromTo("#e106", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 207.200);
+    tl.fromTo("#e107", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 209.200);
+    tl.fromTo("#e108", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 212.000);
+    tl.fromTo("#e109", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 214.800);
+    tl.fromTo("#e110", {scale: 1.0}, {scale: 1.060, duration: 1.780, ease: "none", immediateRender: true}, 216.800);
+    tl.from("#e111 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 218.580);
+    tl.fromTo("#e112", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 220.980);
+    tl.fromTo("#e113", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 223.780);
+    tl.fromTo("#e114", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 225.780);
+    tl.fromTo("#e115", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 228.580);
+    tl.fromTo("#e116", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 231.380);
+    tl.fromTo("#e117", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 233.380);
+    tl.fromTo("#e118", {scale: 1.0}, {scale: 1.060, duration: 2.820, ease: "none", immediateRender: true}, 236.180);
+    tl.fromTo("#e119", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 239.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 239.000);
+    tl.fromTo("#e120", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 241.000);
+    tl.fromTo("#e121", {scale: 1.12}, {scale: 1.187, duration: 2.600, ease: "none", immediateRender: true}, 243.000);
+    tl.fromTo("#e122", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 245.600);
+    tl.fromTo("#e123", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 247.600);
+    tl.fromTo("#e124", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 249.600);
+    tl.fromTo("#e125", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 251.600);
+    tl.fromTo("#e126", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 253.600);
+    tl.fromTo("#e127", {scale: 1.12}, {scale: 1.187, duration: 2.600, ease: "none", immediateRender: true}, 255.600);
+    tl.fromTo("#e128", {scale: 1.2}, {scale: 1.272, duration: 0.920, ease: "none", immediateRender: true}, 258.200);
+    tl.fromTo("#e129 .foto-img", {scale: 1}, {scale: 1.08, duration: 3.000, ease: "none"}, 259.120);
+    tl.from("#e129 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 259.370);
+    tl.fromTo("#e130", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 262.120);
+    tl.fromTo("#e131", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 264.120);
+    tl.fromTo("#e132", {scale: 1.2}, {scale: 1.272, duration: 1.900, ease: "none", immediateRender: true}, 266.120);
+    tl.from("#e133 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 268.020);
+    tl.fromTo("#e134", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 270.220);
+    tl.fromTo("#e135", {scale: 1.12}, {scale: 1.187, duration: 2.600, ease: "none", immediateRender: true}, 272.220);
+    tl.fromTo("#e136", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 274.820);
+    tl.fromTo("#e137", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 276.820);
+    tl.fromTo("#e138", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 278.820);
+    tl.fromTo("#e139", {scale: 1.2}, {scale: 1.272, duration: 1.260, ease: "none", immediateRender: true}, 280.820);
+    tl.from("#e140 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 282.080);
+    tl.fromTo("#e141", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 284.880);
+    tl.fromTo("#e142", {scale: 1.12}, {scale: 1.187, duration: 2.120, ease: "none", immediateRender: true}, 286.880);
+    tl.fromTo("#e143", {scale: 1.25}, {scale: 1.325, duration: 2.000, ease: "none", immediateRender: true}, 289.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 289.000);
+    tl.fromTo("#e144", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 291.000);
+    tl.fromTo("#e145", {scale: 1.3}, {scale: 1.378, duration: 0.620, ease: "none", immediateRender: true}, 293.600);
+    tl.from("#e146 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 294.220);
+    tl.fromTo("#e147", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 296.020);
+    tl.fromTo("#e148", {scale: 1.0}, {scale: 1.060, duration: 2.420, ease: "none", immediateRender: true}, 298.020);
+    tl.fromTo("#e149 .foto-img", {scale: 1}, {scale: 1.08, duration: 3.000, ease: "none"}, 300.440);
+    tl.from("#e149 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 300.690);
+    tl.fromTo("#e150", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 303.440);
+    tl.fromTo("#e151", {scale: 1.25}, {scale: 1.325, duration: 2.000, ease: "none", immediateRender: true}, 305.440);
+    tl.fromTo("#e152", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 307.440);
+    tl.fromTo("#e153", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 310.040);
+    tl.fromTo("#e154", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 312.040);
+    tl.fromTo("#e155", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 314.040);
+    tl.fromTo("#e156", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 316.640);
+    tl.fromTo("#e157", {scale: 1.25}, {scale: 1.325, duration: 2.000, ease: "none", immediateRender: true}, 318.640);
+    tl.fromTo("#e158", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 320.640);
+    tl.fromTo("#e159", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 323.240);
+    tl.fromTo("#e160", {scale: 1.0}, {scale: 1.060, duration: 1.860, ease: "none", immediateRender: true}, 325.240);
+    tl.fromTo("#e161 .foto-img", {scale: 1}, {scale: 1.08, duration: 3.000, ease: "none"}, 327.100);
+    tl.from("#e161 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 327.350);
+    tl.fromTo("#e162", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 330.100);
+    tl.fromTo("#e163", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 332.700);
+    tl.fromTo("#e164", {scale: 1.25}, {scale: 1.325, duration: 2.000, ease: "none", immediateRender: true}, 334.700);
+    tl.fromTo("#e165", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 336.700);
+    tl.fromTo("#e166", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 339.300);
+    tl.fromTo("#e167", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 341.300);
+    tl.fromTo("#e168", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 343.300);
+    tl.fromTo("#e169", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 345.900);
+    tl.fromTo("#e170", {scale: 1.25}, {scale: 1.325, duration: 2.000, ease: "none", immediateRender: true}, 347.900);
+    tl.fromTo("#e171", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 349.900);
+    tl.fromTo("#e172", {scale: 1.3}, {scale: 1.378, duration: 1.480, ease: "none", immediateRender: true}, 352.500);
+    tl.from("#e173 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 353.980);
+    tl.fromTo("#e174", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 356.380);
+    tl.fromTo("#e175", {scale: 1.0}, {scale: 1.060, duration: 1.640, ease: "none", immediateRender: true}, 358.980);
+    tl.fromTo("#e176 .foto-img", {scale: 1}, {scale: 1.08, duration: 3.000, ease: "none"}, 360.620);
+    tl.from("#e176 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 360.870);
+    tl.fromTo("#e177", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 363.620);
+    tl.fromTo("#e178", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 365.620);
+    tl.fromTo("#e179", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 368.220);
+    tl.fromTo("#e180", {scale: 1.0}, {scale: 1.060, duration: 1.420, ease: "none", immediateRender: true}, 370.820);
+    tl.from("#e181 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 372.240);
+    tl.fromTo("#e182", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 375.040);
+    tl.fromTo("#e183", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 377.640);
+    tl.fromTo("#e184", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 380.240);
+    tl.fromTo("#e185", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 382.240);
+    tl.fromTo("#e186", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 384.840);
+    tl.fromTo("#e187", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 387.440);
+    tl.fromTo("#e188", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 389.440);
+    tl.fromTo("#e189", {scale: 1.0}, {scale: 1.060, duration: 2.860, ease: "none", immediateRender: true}, 392.040);
+    tl.from("#e190 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 394.900);
+    tl.fromTo("#e191", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 396.700);
+    tl.fromTo("#e192", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 398.700);
+    tl.fromTo("#e193", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 400.700);
+    tl.fromTo("#e194", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 402.700);
+    tl.fromTo("#e195", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 404.700);
+    tl.fromTo("#e196", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 406.700);
+    tl.fromTo("#e197", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 408.700);
+    tl.fromTo("#e198", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 410.700);
+    tl.fromTo("#e199", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 412.700);
+    tl.fromTo("#e200", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 414.700);
+    tl.fromTo("#e201", {scale: 1.2}, {scale: 1.272, duration: 1.300, ease: "none", immediateRender: true}, 416.700);
+    tl.fromTo("#e202", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 418.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 418.000);
+    tl.fromTo("#e203", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 420.000);
+    tl.fromTo("#e204", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 422.000);
+    tl.fromTo("#e205", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 424.000);
+    tl.fromTo("#e206", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 426.000);
+    tl.fromTo("#e207", {scale: 1.0}, {scale: 1.060, duration: 1.000, ease: "none", immediateRender: true}, 428.000);
+    tl.fromTo("#e208", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 429.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 429.000);
+    tl.fromTo("#e209", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 431.800);
+    tl.fromTo("#e210", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 434.600);
+    tl.fromTo("#e211", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 437.400);
+    tl.fromTo("#e212", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 440.200);
+    tl.fromTo("#e213", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 443.000);
+    tl.fromTo("#e214", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 445.800);
+    tl.fromTo("#e215", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 448.600);
+    tl.fromTo("#e216", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 451.400);
+    tl.fromTo("#e217", {scale: 1.0}, {scale: 1.060, duration: 1.630, ease: "none", immediateRender: true}, 454.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 454.000);
+    tl.fromTo("#e218", {scale: 1.6}, {scale: 1.696, duration: 1.630, ease: "none", immediateRender: true}, 455.630);
+    tl.from("#e219 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 457.260);
+    tl.fromTo("#e220", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 459.260);
+    tl.fromTo("#e221", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 462.060);
+    tl.fromTo("#e222", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 464.060);
+    tl.fromTo("#e223", {scale: 1.6}, {scale: 1.696, duration: 2.800, ease: "none", immediateRender: true}, 466.860);
+    tl.fromTo("#e224", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 469.660);
+    tl.fromTo("#e225", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 472.460);
+    tl.fromTo("#e226", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 474.460);
+    tl.fromTo("#e227", {scale: 1.6}, {scale: 1.696, duration: 2.800, ease: "none", immediateRender: true}, 477.260);
+    tl.fromTo("#e228", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 480.060);
+    tl.fromTo("#e229", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 482.860);
+    tl.fromTo("#e230", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 484.860);
+    tl.fromTo("#e231", {scale: 1.6}, {scale: 1.696, duration: 2.800, ease: "none", immediateRender: true}, 487.660);
+    tl.fromTo("#e232", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 490.460);
+    tl.fromTo("#e233", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 493.260);
+    tl.fromTo("#e234", {scale: 1.0}, {scale: 1.060, duration: 2.160, ease: "none", immediateRender: true}, 495.260);
+    tl.fromTo("#e235 .foto-img", {scale: 1}, {scale: 1.08, duration: 3.000, ease: "none"}, 497.420);
+    tl.from("#e235 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 497.670);
+    tl.fromTo("#e236", {scale: 1.6}, {scale: 1.696, duration: 1.580, ease: "none", immediateRender: true}, 500.420);
+    tl.fromTo("#e237", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 502.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 502.000);
+    tl.fromTo("#e238", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 504.000);
+    tl.fromTo("#e239", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 506.000);
+    tl.fromTo("#e240", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 508.000);
+    tl.fromTo("#e241", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 510.600);
+    tl.fromTo("#e242", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 512.600);
+    tl.fromTo("#e243", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 514.600);
+    tl.fromTo("#e244", {scale: 1.0}, {scale: 1.060, duration: 1.700, ease: "none", immediateRender: true}, 516.600);
+    tl.from("#e245 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 518.300);
+    tl.fromTo("#e246", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 520.300);
+    tl.fromTo("#e247", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 522.300);
+    tl.fromTo("#e248", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 524.300);
+    tl.fromTo("#e249", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 526.300);
+    tl.fromTo("#e250", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 528.900);
+    tl.fromTo("#e251", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 530.900);
+    tl.fromTo("#e252", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 532.900);
+    tl.fromTo("#e253", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 534.900);
+    tl.fromTo("#e254", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 537.500);
+    tl.fromTo("#e255", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 539.500);
+    tl.fromTo("#e256", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 541.500);
+    tl.fromTo("#e257", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 543.500);
+    tl.fromTo("#e258", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 546.100);
+    tl.fromTo("#e259", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 548.100);
+    tl.fromTo("#e260", {scale: 1.0}, {scale: 1.060, duration: 1.660, ease: "none", immediateRender: true}, 550.100);
+    tl.from("#e261 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 551.760);
+    tl.fromTo("#e262", {scale: 1.0}, {scale: 1.060, duration: 2.600, ease: "none", immediateRender: true}, 553.960);
+    tl.fromTo("#e263", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 556.560);
+    tl.fromTo("#e264", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 558.560);
+    tl.fromTo("#e265", {scale: 1.0}, {scale: 1.060, duration: 1.880, ease: "none", immediateRender: true}, 560.560);
+    tl.from("#e266 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 562.440);
+    tl.fromTo("#e267", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 564.240);
+    tl.fromTo("#e268", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 566.240);
+    tl.fromTo("#e269", {scale: 1.15}, {scale: 1.219, duration: 1.190, ease: "none", immediateRender: true}, 568.240);
+    tl.fromTo("#e270", {scale: 1.0}, {scale: 1.060, duration: 1.190, ease: "none", immediateRender: true}, 569.430);
+    tl.from("#e271 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 570.620);
+    tl.fromTo("#e272", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 573.420);
+    tl.fromTo("#e273", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 575.420);
+    tl.fromTo("#e274", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 577.420);
+    tl.fromTo("#e275", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 579.420);
+    tl.fromTo("#e276", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 581.420);
+    tl.from("#e277 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 583.420);
+    tl.fromTo("#e278", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 585.620);
+    tl.fromTo("#e279", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 587.620);
+    tl.fromTo("#e280", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 589.620);
+    tl.fromTo("#e281", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 591.620);
+    tl.fromTo("#e282", {scale: 1.3}, {scale: 1.378, duration: 2.000, ease: "none", immediateRender: true}, 593.620);
+    tl.fromTo("#e283", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 595.620);
+    tl.fromTo("#e284", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 597.620);
+    tl.fromTo("#e285", {scale: 1.15}, {scale: 1.219, duration: 1.380, ease: "none", immediateRender: true}, 599.620);
+    tl.fromTo("#e286", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 601.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 601.000);
+    tl.fromTo("#e287", {scale: 1.0}, {scale: 1.060, duration: 1.840, ease: "none", immediateRender: true}, 603.000);
+    tl.fromTo("#e288 .foto-img", {scale: 1}, {scale: 1.08, duration: 2.800, ease: "none"}, 604.840);
+    tl.from("#e288 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 605.090);
+    tl.fromTo("#e289", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 607.640);
+    tl.fromTo("#e290", {scale: 1.0}, {scale: 1.060, duration: 1.500, ease: "none", immediateRender: true}, 609.640);
+    tl.from("#e291 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 611.140);
+    tl.fromTo("#e292", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 613.540);
+    tl.fromTo("#e293", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 615.540);
+    tl.fromTo("#e294", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 617.540);
+    tl.fromTo("#e295", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 619.540);
+    tl.fromTo("#e296", {scale: 1.2}, {scale: 1.272, duration: 1.460, ease: "none", immediateRender: true}, 621.540);
+    tl.fromTo("#e297", {scale: 1.0}, {scale: 1.060, duration: 0.700, ease: "none", immediateRender: true}, 623.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 623.000);
+    tl.from("#e298 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 623.700);
+    tl.fromTo("#e299", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 625.500);
+    tl.fromTo("#e300", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 627.500);
+    tl.fromTo("#e301", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 629.500);
+    tl.fromTo("#e302", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 631.500);
+    tl.fromTo("#e303", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 633.500);
+    tl.fromTo("#e304", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 635.500);
+    tl.fromTo("#e305", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 637.500);
+    tl.fromTo("#e306", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 639.500);
+    tl.fromTo("#e307", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 641.500);
+    tl.fromTo("#e308", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 643.500);
+    tl.fromTo("#e309", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 645.500);
+    tl.fromTo("#e310", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 647.500);
+    tl.fromTo("#e311", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 649.500);
+    tl.fromTo("#e312", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 651.500);
+    tl.fromTo("#e313", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 653.500);
+    tl.fromTo("#e314", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 655.500);
+    tl.fromTo("#e315", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 657.500);
+    tl.fromTo("#e316", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 659.500);
+    tl.fromTo("#e317", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 661.500);
+    tl.fromTo("#e318", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 663.500);
+    tl.fromTo("#e319", {scale: 1.0}, {scale: 1.060, duration: 1.250, ease: "none", immediateRender: true}, 665.500);
+    tl.fromTo("#e320", {scale: 1.15}, {scale: 1.219, duration: 1.250, ease: "none", immediateRender: true}, 666.750);
+    tl.fromTo("#e321", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 668.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 668.000);
+    tl.fromTo("#e322", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 670.800);
+    tl.fromTo("#e323", {scale: 1.0}, {scale: 1.060, duration: 2.280, ease: "none", immediateRender: true}, 672.800);
+    tl.from("#e324 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 675.080);
+    tl.fromTo("#e325", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 677.280);
+    tl.fromTo("#e326", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 680.080);
+    tl.fromTo("#e327", {scale: 1.25}, {scale: 1.325, duration: 2.000, ease: "none", immediateRender: true}, 682.880);
+    tl.fromTo("#e328", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 684.880);
+    tl.fromTo("#e329", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 687.680);
+    tl.fromTo("#e330", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 690.480);
+    tl.fromTo("#e331", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 693.280);
+    tl.fromTo("#e332", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 695.280);
+    tl.fromTo("#e333", {scale: 1.0}, {scale: 1.060, duration: 0.920, ease: "none", immediateRender: true}, 698.080);
+    tl.fromTo("#e334", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 699.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 699.000);
+    tl.fromTo("#e335", {scale: 1.12}, {scale: 1.187, duration: 2.800, ease: "none", immediateRender: true}, 701.000);
+    tl.fromTo("#e336", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 703.800);
+    tl.fromTo("#e337", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 706.600);
+    tl.fromTo("#e338", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 708.600);
+    tl.fromTo("#e339", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 710.600);
+    tl.fromTo("#e340", {scale: 1.15}, {scale: 1.219, duration: 1.460, ease: "none", immediateRender: true}, 713.400);
+    tl.fromTo("#e341 .foto-img", {scale: 1}, {scale: 1.08, duration: 3.000, ease: "none"}, 714.860);
+    tl.from("#e341 .rotulo", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, 715.110);
+    tl.fromTo("#e342", {scale: 1.12}, {scale: 1.187, duration: 2.800, ease: "none", immediateRender: true}, 717.860);
+    tl.fromTo("#e343", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 720.660);
+    tl.fromTo("#e344", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 723.460);
+    tl.fromTo("#e345", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 725.460);
+    tl.fromTo("#e346", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 727.460);
+    tl.fromTo("#e347", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 730.260);
+    tl.fromTo("#e348", {scale: 1.12}, {scale: 1.187, duration: 2.800, ease: "none", immediateRender: true}, 732.260);
+    tl.fromTo("#e349", {scale: 1.0}, {scale: 1.060, duration: 2.800, ease: "none", immediateRender: true}, 735.060);
+    tl.fromTo("#e350", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 737.860);
+    tl.fromTo("#e351", {scale: 1.15}, {scale: 1.219, duration: 1.070, ease: "none", immediateRender: true}, 739.860);
+    tl.fromTo("#e352", {scale: 1.0}, {scale: 1.060, duration: 1.070, ease: "none", immediateRender: true}, 740.930);
+    tl.fromTo("#e353", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 742.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 742.000);
+    tl.fromTo("#e354", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 744.000);
+    tl.fromTo("#e355", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 746.000);
+    tl.fromTo("#e356", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 748.000);
+    tl.fromTo("#e357", {scale: 1.12}, {scale: 1.187, duration: 2.600, ease: "none", immediateRender: true}, 750.000);
+    tl.fromTo("#e358", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 752.600);
+    tl.fromTo("#e359", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 754.600);
+    tl.fromTo("#e360", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 756.600);
+    tl.fromTo("#e361", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 758.600);
+    tl.fromTo("#e362", {scale: 1.0}, {scale: 1.060, duration: 2.000, ease: "none", immediateRender: true}, 760.600);
+    tl.fromTo("#e363", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 762.600);
+    tl.fromTo("#e364", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 764.600);
+    tl.fromTo("#e365", {scale: 1.0}, {scale: 1.060, duration: 1.280, ease: "none", immediateRender: true}, 766.600);
+    tl.fromTo("#e366", {scale: 1.15}, {scale: 1.219, duration: 1.280, ease: "none", immediateRender: true}, 767.880);
+    tl.from("#e367 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 769.160);
+    tl.fromTo("#e368", {scale: 1.2}, {scale: 1.272, duration: 2.000, ease: "none", immediateRender: true}, 772.160);
+    tl.fromTo("#e369", {scale: 1.0}, {scale: 1.060, duration: 0.840, ease: "none", immediateRender: true}, 774.160);
+    tl.fromTo("#e370", {scale: 1.34}, {scale: 1.420, duration: 3.000, ease: "none", immediateRender: true}, 775.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 775.000);
+    tl.fromTo("#e371", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 778.000);
+    tl.fromTo("#e372", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 781.000);
+    tl.fromTo("#e373", {scale: 1.34}, {scale: 1.420, duration: 3.000, ease: "none", immediateRender: true}, 784.000);
+    tl.fromTo("#e374", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 787.000);
+    tl.fromTo("#e375", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 790.000);
+    tl.fromTo("#e376", {scale: 1.34}, {scale: 1.420, duration: 3.000, ease: "none", immediateRender: true}, 793.000);
+    tl.fromTo("#e377", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 796.000);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 796.000);
+    tl.fromTo("#e378", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 799.000);
+    tl.fromTo("#e379", {scale: 1.0}, {scale: 1.060, duration: 2.740, ease: "none", immediateRender: true}, 801.000);
+    tl.from("#e380 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 803.740);
+    tl.fromTo("#e381", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 806.140);
+    tl.fromTo("#e382", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 809.140);
+    tl.fromTo("#e383", {scale: 1.15}, {scale: 1.219, duration: 1.200, ease: "none", immediateRender: true}, 812.140);
+    tl.from("#e384 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 813.340);
+    tl.fromTo("#e385", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 815.740);
+    tl.fromTo("#e386", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 818.740);
+    tl.fromTo("#e387", {scale: 1.0}, {scale: 1.060, duration: 3.000, ease: "none", immediateRender: true}, 821.740);
+    tl.fromTo("#e388", {scale: 1.15}, {scale: 1.219, duration: 2.000, ease: "none", immediateRender: true}, 824.740);
+    tl.fromTo("#e389", {scale: 1.0}, {scale: 1.060, duration: 2.460, ease: "none", immediateRender: true}, 826.740);
+    tl.from("#c390 .titulo", {scale: 2.4, opacity: 0, filter: "blur(16px)", duration: 0.35, ease: "expo.out"}, 0.300);
+    tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false}, 0.300);
+    tl.from("#c391 .cifra", {scale: 0.5, x: -50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 2.660);
+    tl.from("#c392 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 3.560);
+    tl.from("#c393 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 7.120);
+    tl.from("#c394 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 15.640);
+    tl.from("#c395 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 33.200);
+    tl.from("#c396 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 40.660);
+    tl.from("#c397 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 56.420);
+    tl.from("#c398 .panel", {x: -60, opacity: 0, duration: 0.35, ease: "power3.out"}, 61.960);
+    tl.from("#c398 .b-barra", {scaleX: 0, transformOrigin: "0% 50%", duration: 0.7, stagger: 0.15, ease: "power3.out"}, 62.210);
+    tl.from("#c398 .b-val", {opacity: 0, x: -10, duration: 0.3, stagger: 0.15}, 62.660);
+    tl.from("#c399 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 70.560);
+    tl.from("#c400 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 73.560);
+    tl.from("#c401 .cifra", {scale: 0.5, x: 0, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 76.140);
+    (() => { const o = {v: 0}; const el = document.querySelector("#c402 .ct-v"); tl.fromTo(o, {v: 0}, {v: 176.0, duration: 1.20, ease: "power2.out", immediateRender: false, onUpdate: () => { el.textContent = o.v.toFixed(0); }}, 79.720); })();
+    tl.from("#c402 .contador", {scale: 0.6, opacity: 0, duration: 0.3, ease: "back.out(2)"}, 79.720);
+    tl.from("#c402 .ct-eti", {y: 20, opacity: 0, duration: 0.3}, 80.020);
+    tl.from("#c403 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 88.040);
+    (() => { const o = {v: 0}; const el = document.querySelector("#c404 .ct-v"); tl.fromTo(o, {v: 0}, {v: 80.0, duration: 1.20, ease: "power2.out", immediateRender: false, onUpdate: () => { el.textContent = o.v.toFixed(0); }}, 90.940); })();
+    tl.from("#c404 .contador", {scale: 0.6, opacity: 0, duration: 0.3, ease: "back.out(2)"}, 90.940);
+    tl.from("#c404 .ct-eti", {y: 20, opacity: 0, duration: 0.3}, 91.240);
+    tl.from("#c405 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 100.680);
+    tl.from("#c406 .panel", {opacity: 0, y: 30, duration: 0.3}, 123.200);
+    tl.from("#c406 .lt-linea", {scaleX: 0, transformOrigin: "0% 50%", duration: 0.8, ease: "power2.inOut"}, 123.350);
+    tl.from("#c406 .lt-hito", {scale: 0, opacity: 0, duration: 0.35, stagger: 0.25, ease: "back.out(2)"}, 123.500);
+    tl.from("#c407 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 143.340);
+    tl.from("#c408 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 171.120);
+    tl.from("#c409 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 178.800);
+    tl.from("#c410 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 196.520);
+    tl.from("#c411 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 200.820);
+    tl.from("#c412 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 234.120);
+    tl.from("#c413 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 245.600);
+    tl.from("#c414 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 275.720);
+    tl.from("#c415 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 308.460);
+    tl.from("#c416 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 324.660);
+    tl.from("#c417 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 334.240);
+    tl.from("#c418 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 341.840);
+    tl.from("#c419 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 366.360);
+    tl.from("#c420 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 381.940);
+    tl.from("#c421 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 403.900);
+    tl.from("#c422 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 410.940);
+    tl.from("#c423 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 420.700);
+    tl.from("#c424 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 434.040);
+    tl.from("#c425 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 446.940);
+    tl.from("#c426 .panel", {opacity: 0, y: 30, duration: 0.3}, 465.860);
+    tl.from("#c426 .lt-linea", {scaleX: 0, transformOrigin: "0% 50%", duration: 0.8, ease: "power2.inOut"}, 466.010);
+    tl.from("#c426 .lt-hito", {scale: 0, opacity: 0, duration: 0.35, stagger: 0.25, ease: "back.out(2)"}, 466.160);
+    tl.from("#c427 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 492.180);
+    tl.from("#c428 .cifra", {scale: 0.5, x: -50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 502.180);
+    tl.from("#c429 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 528.700);
+    tl.from("#c430 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 542.700);
+    tl.from("#c431 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 545.020);
+    tl.from("#c432 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 557.040);
+    tl.from("#c433 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 574.100);
+    tl.from("#c434 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 577.840);
+    tl.from("#c435 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 595.360);
+    tl.from("#c436 .cifra", {scale: 0.5, x: 50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 633.360);
+    tl.from("#c437 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 639.900);
+    tl.from("#c438 .cifra", {scale: 0.5, x: -50, opacity: 0, duration: 0.3, ease: "back.out(2.2)"}, 645.040);
+    tl.from("#c439 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 657.740);
+    tl.from("#c440 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 693.480);
+    tl.from("#c441 .panel", {x: -60, opacity: 0, duration: 0.35, ease: "power3.out"}, 713.740);
+    tl.from("#c441 .b-barra", {scaleX: 0, transformOrigin: "0% 50%", duration: 0.7, stagger: 0.15, ease: "power3.out"}, 713.990);
+    tl.from("#c441 .b-val", {opacity: 0, x: -10, duration: 0.3, stagger: 0.15}, 714.440);
+    tl.from("#c442 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 739.040);
+    tl.from("#c443 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 749.120);
+    tl.from("#c444 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 765.920);
+    tl.from("#c445 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 785.360);
+    tl.from("#c446 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 792.040);
+    tl.from("#c447 .subtitulo", {x: 50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 811.600);
+    if (document.getElementById('grano')) tl.to('#grano', {x: 37, y: -23, duration: 0.08, repeat: Math.floor(829.200 / 0.08), yoyo: true, ease: 'steps(1)'}, 0);
+    tl.set({}, {}, 829.200);
+    window.__timelines = window.__timelines || {};
+    window.__timelines.montaje = tl;
+  </script>
+</div>
+</body>
+</html>

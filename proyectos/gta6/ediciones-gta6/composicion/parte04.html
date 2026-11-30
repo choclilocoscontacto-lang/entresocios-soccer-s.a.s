@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Anton&family=Lato:ital,wght@1,700&family=Space+Mono:wght@700&display=block" rel="stylesheet">
+<style>
+  /* ===== Estilo de la referencia (ver estilo.md) ===== */
+  :root {
+    --blanco: #ffffff;
+    --rojo: #ff3b4e;
+    --glow-blanco: 0 0 6px rgba(255,255,255,.9), 0 0 18px rgba(255,255,255,.55), 0 0 40px rgba(255,255,255,.25);
+    --glow-rojo: 0 0 4px rgba(255,80,95,.95), 0 0 16px rgba(255,59,78,.7), 0 0 36px rgba(255,59,78,.35);
+    --contorno: 0 0 2px rgba(0,0,0,.9), 0 2px 4px rgba(0,0,0,.8), 0 4px 14px rgba(0,0,0,.6);
+    --sombra: 0 4px 14px rgba(0,0,0,.55);
+  }
+  html, body { margin: 0; background: #000; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #000;
+           font-family: "Montserrat", "Segoe UI", Arial, sans-serif; }
+  .clip { position: absolute; inset: 0; }
+  .escena { z-index: 1; }
+  video.escena { width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%;
+                 filter: contrast(1.12) saturate(.88) brightness(.92); }
+
+  /* Viñeta + gradación oscura permanente */
+  #vineta { position: absolute; inset: 0; z-index: 5; pointer-events: none;
+            background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); }
+
+  /* 1. Tarjeta de frase: fondo negro con cuadrícula */
+  .cuadricula { display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(ellipse at center, rgba(0,0,0,0) 40%, rgba(0,0,0,.85) 100%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.30) 0 2px, transparent 2px 96px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.30) 0 2px, transparent 2px 96px),
+      #050505; }
+  .frase { color: var(--blanco); font-weight: 800; font-size: 104px; letter-spacing: -1px;
+           text-shadow: var(--glow-blanco); text-transform: uppercase; text-align: center; max-width: 1600px; }
+  /* Contraste de caja: minúsculas por defecto (acción menor), MAYÚSCULAS para lo que se resalta */
+  .mayus { text-transform: uppercase !important; letter-spacing: 1px; }
+  /* Golpe de gancho (capa "titulo") */
+  .titulo { color: var(--blanco); font-weight: 900; font-size: 170px; line-height: 1; letter-spacing: -2px;
+            text-align: center; max-width: 1700px; text-transform: none;
+            text-shadow: var(--contorno), var(--glow-blanco); }
+  .titulo.mayus { letter-spacing: 2px; }
+  #flash { position: absolute; inset: 0; z-index: 8; background: #fff; opacity: 0; pointer-events: none; }
+
+  /* Palabra clave en amarillo y cursiva (estilo referencia Mourinho) */
+  .amarillo { color: #ffd60a !important; text-shadow: 0 0 2px rgba(0,0,0,.9), 0 3px 8px rgba(0,0,0,.7), 0 0 22px rgba(255,214,10,.45) !important; }
+  .cursiva { font-style: italic; }
+
+  /* Foto de internet a pantalla completa */
+  .foto { background: #000; overflow: hidden; }
+  .foto-fondo { position: absolute; inset: -40px; background-size: cover; background-position: center;
+                filter: blur(30px) brightness(.45) saturate(.8); }
+  .foto-img { position: absolute; left: 50%; top: 50%; max-width: 92%; max-height: 92%; transform-origin: 50% 50%;
+              translate: -50% -50%; box-shadow: 0 20px 60px rgba(0,0,0,.6); filter: contrast(1.05); }
+  .foto.bn .foto-img, .foto.bn .foto-fondo { filter: grayscale(1) contrast(1.1); }
+  .rotulo { position: absolute; left: 90px; bottom: 110px; z-index: 3; }
+  .rot-nom { background: #fff; color: #111; font-weight: 900; font-style: italic; font-size: 54px; padding: 8px 26px;
+             text-transform: uppercase; }
+  .rot-det { display: inline-block; background: #ffd60a; color: #111; font-weight: 800; font-size: 32px; padding: 4px 18px; }
+
+  /* Camiseta con dorsal */
+  .camiseta-esc { display: flex; flex-direction: column; align-items: center; justify-content: center;
+                  background: radial-gradient(circle at 50% 45%, #163a63 0, #050b14 70%); }
+  .camiseta { width: 620px; height: 650px; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); }
+  .cam-num { font-family: "Montserrat"; font-weight: 900; font-size: 170px; fill: #0b2a4a; }
+  .cam-nom { font-family: "Montserrat"; font-weight: 900; font-size: 34px; fill: #0b2a4a; letter-spacing: 4px; }
+  .cam-pie { margin-top: 10px; color: #fff; font-weight: 800; font-size: 56px; text-shadow: var(--glow-blanco); }
+
+  /* Paneles de datos (barras, línea de tiempo) */
+  .panel { background: rgba(8,10,16,.82); border-left: 8px solid #ffd60a; border-radius: 10px; padding: 34px 44px;
+           box-shadow: 0 20px 50px rgba(0,0,0,.55); color: #fff; }
+  .barras { width: 760px; }
+  .b-tit { font-weight: 900; font-style: italic; font-size: 40px; margin-bottom: 22px; text-transform: uppercase; }
+  .b-fila { display: grid; grid-template-columns: 210px 1fr 110px; align-items: center; gap: 18px; margin: 14px 0; }
+  .b-eti { font-weight: 800; font-size: 32px; }
+  .b-pista { height: 34px; background: rgba(255,255,255,.12); border-radius: 6px; overflow: hidden; }
+  .b-barra { height: 100%; background: linear-gradient(90deg, #75aadb, #b9dbff); border-radius: 6px; }
+  .b-barra.b-dest { background: linear-gradient(90deg, #ffb703, #ffd60a); box-shadow: 0 0 18px rgba(255,214,10,.6); }
+  .b-val { font-weight: 900; font-size: 44px; text-align: right; }
+  .lt { position: relative; width: 1500px; height: 230px; }
+  .lt-linea { position: absolute; left: 40px; right: 40px; top: 118px; height: 6px; background: #ffd60a; border-radius: 3px; }
+  .lt-hito { position: absolute; top: 20px; width: 300px; margin-left: -150px; text-align: center; }
+  .lt-anio { font-weight: 900; font-size: 50px; }
+  .lt-punto { width: 34px; height: 34px; margin: 14px auto; border-radius: 50%; background: #fff; border: 6px solid #ffd60a; }
+  .lt-punto.lt-dest { background: #ff3b4e; box-shadow: 0 0 20px rgba(255,59,78,.8); }
+  .lt-txt { font-weight: 700; font-size: 28px; opacity: .9; }
+
+  /* Contador */
+  .contador { text-align: center; }
+  .ct-num { color: #fff; font-weight: 900; font-size: 190px; line-height: 1; text-shadow: var(--contorno), var(--glow-blanco); }
+  .ct-eti { color: #fff; font-weight: 800; font-size: 54px; margin-top: 8px; text-shadow: var(--contorno); }
+
+  /* Publicación de redes */
+  .post { width: 640px; background: #fff; border-radius: 22px; overflow: hidden; color: #111;
+          box-shadow: 0 24px 60px rgba(0,0,0,.6); font-family: "Segoe UI", Arial, sans-serif; }
+  .po-img { width: 100%; height: 400px; object-fit: cover; display: block; }
+  .po-cab { display: flex; align-items: center; gap: 16px; padding: 20px 24px 6px; }
+  .po-av { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: #ccc; }
+  .po-usr { font-weight: 800; font-size: 30px; }
+  .po-handle { font-size: 24px; color: #777; }
+  .po-txt { font-size: 40px; font-weight: 700; padding: 6px 24px 26px; }
+
+  /* Titular de prensa con marcador */
+  .titular { width: 1100px; background: #f7f5ef; color: #111; padding: 40px 54px 50px; border-radius: 6px;
+             box-shadow: 0 30px 70px rgba(0,0,0,.7); font-family: Georgia, "Times New Roman", serif; }
+  .ti-medio { font-family: "Montserrat"; font-weight: 900; font-size: 30px; color: #c1121f; letter-spacing: 3px;
+              text-transform: uppercase; margin-bottom: 16px; }
+  .ti-txt { font-size: 62px; line-height: 1.2; font-weight: 700; }
+  .ti-res { position: relative; display: inline; }
+  .ti-marca { position: absolute; left: -6px; right: -6px; top: 18%; bottom: 4%; background: #ff2d2d; opacity: .85; z-index: 0; }
+  .ti-r { position: relative; z-index: 1; color: #fff; }
+  .rojo { color: var(--rojo) !important; text-shadow: var(--glow-rojo) !important; }
+  /* Sobre video, el rojo lleva contorno oscuro para leerse en fondos con movimiento */
+  .capa .rojo { text-shadow: var(--contorno), var(--glow-rojo) !important; }
+
+  /* 2-3. Subtítulo dinámico y cifra grande sobre el clip */
+  .capa { z-index: 6; }
+  .centro { display: flex; align-items: center; justify-content: center; }
+  /* Posiciones de textos y cifras sobre el video (se elige según el espacio libre del clip) */
+  .capa[class*="pos-"] { display: flex; box-sizing: border-box; padding: 120px 150px; }
+  .pos-centro     { align-items: center;     justify-content: center; }
+  .pos-arriba     { align-items: flex-start; justify-content: center; }
+  .pos-abajo      { align-items: flex-end;   justify-content: center; padding-bottom: 150px !important; }
+  .pos-izq        { align-items: center;     justify-content: flex-start; }
+  .pos-der        { align-items: center;     justify-content: flex-end; }
+  .pos-arriba-izq { align-items: flex-start; justify-content: flex-start; }
+  .pos-arriba-der { align-items: flex-start; justify-content: flex-end; }
+  .pos-abajo-izq  { align-items: flex-end;   justify-content: flex-start; padding-bottom: 150px !important; }
+  .pos-abajo-der  { align-items: flex-end;   justify-content: flex-end;   padding-bottom: 150px !important; }
+  [class*="pos-"][class*="izq"] > div { text-align: left; }
+  [class*="pos-"][class*="der"] > div { text-align: right; }
+  .subtitulo { color: var(--blanco); font-weight: 800; font-size: 76px; text-transform: none;
+               text-shadow: var(--contorno), var(--glow-blanco); text-align: center; max-width: 1500px; }
+  .cifra { color: var(--blanco); font-weight: 900; font-size: 150px; letter-spacing: -2px;
+           text-shadow: var(--glow-blanco), var(--sombra); }
+
+  /* 4. Escena de papel arrugado */
+  .papel { background: #e9e8e4; filter: none; }
+  .papel::before { content: ""; position: absolute; inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='0.004 0.006' numOctaves='5' seed='7'/><feDiffuseLighting lighting-color='%23f4f3ef' surfaceScale='5'><feDistantLight azimuth='45' elevation='55'/></feDiffuseLighting></filter><rect width='100%' height='100%' filter='url(%23p)'/></svg>");
+    opacity: .95; }
+  .papel::after { content: ""; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,.22) 100%); }
+  .figuras { position: absolute; inset: 0; z-index: 2; display: flex; align-items: flex-end;
+             justify-content: center; gap: 160px; }
+  .figura { display: flex; flex-direction: column; align-items: center; }
+  .cuerpo { position: relative; }
+  .figura img { height: 720px; display: block; filter: drop-shadow(0 18px 22px rgba(0,0,0,.35)); }
+  .etiqueta { font-weight: 800; font-size: 64px; color: #111; margin-bottom: 14px; }
+  .sobre { position: absolute; left: 50%; top: 30%; transform: translateX(-50%); color: #fff;
+           font-weight: 900; font-size: 92px; text-shadow: var(--sombra), var(--glow-blanco); }
+  .nombre { font-weight: 800; font-size: 34px; color: #333; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 2px; }
+  .papel-titulo { position: absolute; top: 60px; width: 100%; text-align: center; z-index: 2;
+                  font-weight: 900; font-size: 72px; color: #111; }
+  .regla { position: absolute; right: -90px; top: 0; bottom: 0; width: 34px;
+    background: repeating-linear-gradient(180deg, #222 0 3px, transparent 3px 24px) right / 34px 100% no-repeat,
+                repeating-linear-gradient(180deg, #222 0 3px, transparent 3px 8px) right / 18px 100% no-repeat;
+    border-right: 3px solid #222; }
+  .regla-txt { position: absolute; right: -250px; top: 45%; font-weight: 900; font-size: 56px; color: #111; }
+
+  /* 5. Foco (spotlight) sobre un jugador */
+  .foco { z-index: 4; background: radial-gradient(circle at var(--x) var(--y),
+           rgba(255,236,140,.38) 0, rgba(255,236,140,.22) calc(var(--r) * .7),
+           rgba(0,0,0,.35) calc(var(--r) * 1.15), rgba(0,0,0,.45) 100%); }
+
+  /* 6. Marcador táctico */
+  .marcador { position: absolute; transform: translate(-50%, -100%); display: flex; flex-direction: column;
+              align-items: center; }
+  .m-txt { color: #fff; font-weight: 800; font-size: 44px; text-shadow: var(--sombra); white-space: nowrap; }
+  .m-tri { width: 0; height: 0; border-left: 16px solid transparent; border-right: 16px solid transparent;
+           border-top: 24px solid #3be0c0; margin: 6px 0 150px; }
+  .m-elipse { width: 170px; height: 46px; border-radius: 50%; background: rgba(59,224,192,.55);
+              box-shadow: 0 0 18px rgba(59,224,192,.8); }
+
+  /* 7. Imagen centrada (ficha de estadísticas / foto) */
+  .ficha { display: flex; align-items: center; justify-content: center; background: #0d0d0d; }
+  .ficha img { max-width: 70%; max-height: 80%; border-radius: 18px; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+
+  /* Color por contexto ("tema" en capas; "verde"/"azul" por palabra): dinero=verde, Barça/frío=azul, Madrid/prestigio=dorado, polémica=rojo */
+  .verde { color: #2ee59d !important; text-shadow: var(--contorno), 0 0 22px rgba(46,229,157,.5) !important; }
+  .azul  { color: #4da3ff !important; text-shadow: var(--contorno), 0 0 22px rgba(77,163,255,.5) !important; }
+  .tema-verde { --acento: #2ee59d; } .tema-azul { --acento: #4da3ff; } .tema-dorado { --acento: #e8c15a; }
+  .tema-rojo { --acento: #ff3b4e; } .tema-morado { --acento: #a78bfa; }
+  [class*="tema-"] .cifra, [class*="tema-"] .ct-num, [class*="tema-"] .subtitulo {
+      color: var(--acento); text-shadow: var(--contorno), 0 0 24px color-mix(in srgb, var(--acento) 55%, transparent); }
+  [class*="tema-"] .panel { border-left-color: var(--acento); }
+  [class*="tema-"] .b-barra.b-dest, [class*="tema-"] .lt-punto.lt-dest { background: var(--acento);
+      box-shadow: 0 0 18px color-mix(in srgb, var(--acento) 60%, transparent); }
+
+  /* ===== Estilo "micro" (canal de economía): tarjetas claras con curvas de nivel, sobrio ===== */
+  .topo { background: #ecebe8 url("topo.png") center / cover; }
+  .estilo-micro .cuadricula { background: #ecebe8 url("topo.png") center / cover; }
+  .estilo-micro .frase { color: #151515; text-shadow: none; font-family: "Space Mono", monospace; font-size: 84px;
+                         letter-spacing: 3px; line-height: 1.25; }
+  .estilo-micro .frase .rojo { color: #d62828 !important; text-shadow: none !important; }
+  .estilo-micro .frase .amarillo { color: #151515 !important; background: #f5b700; padding: 0 12px; text-shadow: none !important; }
+  .estilo-micro .cifra { font-family: "Space Mono", monospace; font-size: 120px; letter-spacing: 2px;
+                         text-shadow: 0 0 3px rgba(0,0,0,.9), 0 6px 24px rgba(0,0,0,.75); }
+  .estilo-micro .subtitulo { font-size: 54px; font-weight: 800; background: rgba(12,12,14,.78); padding: 14px 30px;
+                             border-left: 10px solid #f5b700; text-shadow: none; }
+  .estilo-micro .capa .rojo { text-shadow: none !important; }
+  .estilo-micro #vineta { background: radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(0,0,0,.35) 100%); }
+  /* ===== Estilo "bigcompany" (canal de empresas): documental oscuro de cine, grano, fugas de luz ===== */
+  .estilo-bigcompany video.escena { filter: sepia(.28) contrast(1.15) saturate(.8) brightness(.9); }
+  .estilo-bigcompany .cuadricula { background:
+      radial-gradient(ellipse at 85% 110%, rgba(255,110,30,.30) 0%, rgba(0,0,0,0) 45%),
+      radial-gradient(ellipse at center, rgba(40,36,32,1) 0%, rgba(6,6,6,1) 75%); }
+  .estilo-bigcompany .frase { font-family: "Anton", sans-serif; font-weight: 400; font-size: 150px; letter-spacing: 2px;
+      line-height: 1.05; color: #e9e6df; text-shadow: 0 4px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.8); }
+  .estilo-bigcompany .frase .rojo { color: #e53935 !important; text-shadow: 0 4px 0 rgba(0,0,0,.6) !important; }
+  .estilo-bigcompany .frase .amarillo { color: #f2b33d !important; text-shadow: 0 4px 0 rgba(0,0,0,.6) !important; }
+  .estilo-bigcompany .titulo { font-family: "Anton", sans-serif; font-weight: 400; font-size: 190px; color: #e9e6df; }
+  .estilo-bigcompany .cifra { font-family: "Anton", sans-serif; font-weight: 400; font-size: 150px; letter-spacing: 3px;
+      color: #f2b33d; text-shadow: 0 4px 0 rgba(0,0,0,.7), 0 0 30px rgba(0,0,0,.8); }
+  .estilo-bigcompany .subtitulo { font-family: "Anton", sans-serif; font-weight: 400; font-size: 92px; letter-spacing: 1px;
+      text-transform: uppercase; color: #fff; text-shadow: 0 3px 0 rgba(0,0,0,.75), 0 0 26px rgba(0,0,0,.85); }
+  .estilo-bigcompany .subtitulo .rojo, .estilo-bigcompany .capa .rojo { color: #e53935 !important; text-shadow: 0 3px 0 rgba(0,0,0,.75) !important; }
+  .estilo-bigcompany .cursiva { font-family: "Lato", sans-serif; font-style: italic; font-weight: 700; text-transform: none; }
+  .estilo-bigcompany .foto { background: radial-gradient(ellipse at 15% 100%, rgba(255,100,20,.35) 0%, rgba(0,0,0,0) 50%), #0b0a09; }
+  .estilo-bigcompany .foto-fondo { opacity: .35; }
+  .estilo-bigcompany .foto-img { max-width: 70%; max-height: 74%; border: 14px solid #efe9dc; border-radius: 6px;
+      filter: sepia(.35) contrast(1.08); box-shadow: 0 30px 80px rgba(0,0,0,.85); }
+  .estilo-bigcompany .foto.bn .foto-img { filter: grayscale(1) contrast(1.15); }
+  .estilo-bigcompany .rot-nom { background: #e53935; color: #fff; font-style: normal; font-family: "Anton", sans-serif; font-weight: 400; }
+  .estilo-bigcompany #vineta { background: radial-gradient(ellipse at center, rgba(0,0,0,0) 45%, rgba(0,0,0,.7) 100%); }
+  .estilo-bigcompany #grano { position: absolute; inset: -50%; z-index: 6; pointer-events: none; opacity: .10; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+  #grano { display: none; } .estilo-bigcompany #grano { display: block; }
+  /* Tarjeta de datos: icono en círculo + cifra monoespaciada, entran una a una */
+  .dato { display: flex; align-items: center; justify-content: center; }
+  .d-caja { display: flex; flex-direction: column; gap: 44px; }
+  .d-tit { font-family: "Space Mono", monospace; font-size: 40px; color: #555; letter-spacing: 4px; text-transform: uppercase; }
+  .d-fila { display: flex; align-items: center; gap: 56px; }
+  .d-ico { width: 170px; height: 170px; border-radius: 50%; background: #fff; display: flex; align-items: center;
+           justify-content: center; box-shadow: 0 14px 34px rgba(0,0,0,.18); overflow: hidden;
+           font-weight: 900; font-size: 44px; color: #222; text-align: center; line-height: 1.05; }
+  .d-ico img { max-width: 72%; max-height: 72%; }
+  .d-txt { font-family: "Space Mono", monospace; font-size: 76px; color: #151515; letter-spacing: 3px; }
+  .d-txt.d-dest { background: #f5b700; padding: 0 14px; }
+  /* Documento en papel inclinado con frase resaltada */
+  .doc-esc { display: flex; align-items: center; justify-content: center; }
+  .doc { width: 1080px; background: #fbfbf9; padding: 60px 74px 70px; box-shadow: 0 30px 70px rgba(0,0,0,.28);
+         font-family: Georgia, "Times New Roman", serif; color: #222; }
+  .doc-medio { font-family: "Montserrat"; font-weight: 900; font-size: 30px; letter-spacing: 4px; color: #111;
+               text-transform: uppercase; text-align: center; margin-bottom: 18px; }
+  .doc-tit { font-size: 50px; font-weight: 700; line-height: 1.2; text-align: center; margin-bottom: 30px; }
+  .doc-lin { height: 14px; background: #d5d5d2; border-radius: 3px; margin: 16px 0; }
+  .doc-cita { font-size: 40px; line-height: 1.45; margin: 26px 0; }
+  .doc-res { position: relative; }
+  .doc-marca { position: absolute; left: -4px; right: -4px; top: 8%; bottom: 0; background: #ffe14d; z-index: 0; }
+  .doc-r { position: relative; z-index: 1; }
+  /* Mapa satelital con zoom lento, pines y etiqueta */
+  .mapa { overflow: hidden; background: #0b1220; }
+  .mapa-cap { position: absolute; inset: 0; }
+  .mapa-cap > img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.9) contrast(1.05); }
+  .pin { position: absolute; transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; }
+  .pin-txt { color: #fff; font-weight: 800; font-size: 34px; text-transform: uppercase; letter-spacing: 2px; white-space: nowrap;
+             background: rgba(10,10,12,.72); padding: 6px 16px; margin-bottom: 12px; }
+  .pin-ico { width: 46px; height: 46px; background: #e63946; border-radius: 50% 50% 50% 0; transform: rotate(-45deg);
+             box-shadow: 0 6px 14px rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; }
+  .pin-ico::after { content: ""; width: 16px; height: 16px; background: #fff; border-radius: 50%; }
+  .mapa-eti { position: absolute; left: 70px; top: 60px; z-index: 2; background: rgba(10,10,12,.72); color: #fff;
+              font-family: "Space Mono", monospace; font-size: 34px; letter-spacing: 4px; padding: 10px 22px; text-transform: uppercase; }
+
+  /* Estilo GTA (referencia Nik Solo, virales de GTA 6): colores vivos, blanco + rosa neón, fondos gris oscuro sin cuadrícula */
+  .credito { display: none; }
+  .estilo-gta .credito { display: block; inset: auto 34px 26px auto; z-index: 7; font-size: 19px; font-style: italic;
+      color: rgba(255,255,255,.62); text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+  .estilo-gta video.escena { filter: saturate(1.06) contrast(1.03); }
+  .estilo-gta #vineta { background: radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(0,0,0,.35) 100%); }
+  .estilo-gta .cuadricula, .estilo-gta .topo { background: radial-gradient(ellipse at 50% 45%, #34343a 0%, #1c1c20 55%, #0d0d0f 100%); }
+  .estilo-gta .frase { font-weight: 900; font-size: 96px; letter-spacing: 0; text-shadow: 0 6px 24px rgba(0,0,0,.55); }
+  .estilo-gta .amarillo, .estilo-gta .rojo, .estilo-gta .capa .rojo { color: #ff3ea5 !important;
+      text-shadow: 0 4px 18px rgba(0,0,0,.45) !important; }
+  .estilo-gta .titulo { color: #ff3ea5; font-size: 230px; font-weight: 900; letter-spacing: 0; transform: rotate(-4deg);
+      text-shadow: 0 8px 30px rgba(0,0,0,.45); }
+  .estilo-gta .subtitulo { font-weight: 900; font-size: 64px; text-transform: uppercase; letter-spacing: 1px;
+      text-shadow: 0 3px 14px rgba(0,0,0,.7), 0 0 2px rgba(0,0,0,.8); }
+  .estilo-gta .cifra { font-size: 120px; letter-spacing: 0; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
+  .estilo-gta .d-caja { gap: 34px; }
+  .estilo-gta .d-tit { font-family: "Montserrat"; font-weight: 900; font-size: 40px; color: #ff3ea5; letter-spacing: 3px; }
+  .estilo-gta .d-ico { width: 120px; height: 120px; border-radius: 22px; background: #26262b; color: #ff3ea5;
+      box-shadow: 0 16px 40px rgba(0,0,0,.55); font-size: 52px; }
+  .estilo-gta .d-txt { font-family: "Montserrat"; font-weight: 800; font-size: 58px; color: #fff; letter-spacing: 0; text-transform: uppercase; }
+  .estilo-gta .d-txt.d-dest { background: none; color: #ff3ea5; padding: 0; }
+  .estilo-gta .ct-eti { color: #ff3ea5 !important; }
+</style>
+</head>
+<body>
+<div id="stage" class="estilo-gta" data-composition-id="montaje" data-start="0" data-duration="80.773"
+     data-width="1920" data-height="1080">
+  <video id="e1" class="clip escena" data-start="0.000" data-duration="2.393" data-track-index="0" data-media-start="226.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e1c" class="clip credito" data-start="0.000" data-duration="2.393" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e2" class="clip escena" data-start="2.393" data-duration="2.400" data-track-index="0" data-media-start="300.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e2c" class="clip credito" data-start="2.393" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e3" class="clip escena" data-start="4.793" data-duration="2.400" data-track-index="0" data-media-start="230.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e3c" class="clip credito" data-start="4.793" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e4" class="clip escena" data-start="7.193" data-duration="1.300" data-track-index="0" data-media-start="305.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e4c" class="clip credito" data-start="7.193" data-duration="1.300" data-track-index="4">GTA Online · Rockstar Games</div>
+  <div id="e5" class="clip escena cuadricula" data-start="8.493" data-duration="1.200" data-track-index="0"><div class="frase"><span class="amarillo">5</span> · el que no sabe</div></div>
+  <video id="e6" class="clip escena" data-start="9.693" data-duration="2.400" data-track-index="0" data-media-start="315.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e6c" class="clip credito" data-start="9.693" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e7" class="clip escena" data-start="12.093" data-duration="2.400" data-track-index="0" data-media-start="242.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e7c" class="clip credito" data-start="12.093" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e8" class="clip escena" data-start="14.493" data-duration="2.400" data-track-index="0" data-media-start="320.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e8c" class="clip credito" data-start="14.493" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e9" class="clip escena" data-start="16.893" data-duration="2.400" data-track-index="0" data-media-start="246.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e9c" class="clip credito" data-start="16.893" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e10" class="clip escena" data-start="19.293" data-duration="2.400" data-track-index="0" data-media-start="325.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e10c" class="clip credito" data-start="19.293" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e11" class="clip escena" data-start="21.693" data-duration="2.400" data-track-index="0" data-media-start="250.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e11c" class="clip credito" data-start="21.693" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e12" class="clip escena" data-start="24.093" data-duration="2.400" data-track-index="0" data-media-start="330.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e12c" class="clip credito" data-start="24.093" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e13" class="clip escena" data-start="26.493" data-duration="2.400" data-track-index="0" data-media-start="254.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e13c" class="clip credito" data-start="26.493" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e14" class="clip escena" data-start="28.893" data-duration="2.400" data-track-index="0" data-media-start="335.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e14c" class="clip credito" data-start="28.893" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e15" class="clip escena" data-start="31.293" data-duration="2.400" data-track-index="0" data-media-start="258.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e15c" class="clip credito" data-start="31.293" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e16" class="clip escena" data-start="33.693" data-duration="1.820" data-track-index="0" data-media-start="340.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e16c" class="clip credito" data-start="33.693" data-duration="1.820" data-track-index="4">GTA Online · Rockstar Games</div>
+  <div id="e17" class="clip escena cuadricula" data-start="35.513" data-duration="1.200" data-track-index="0"><div class="frase">en <span class="amarillo">resumen</span></div></div>
+  <div id="e18" class="clip escena topo dato" data-start="36.713" data-duration="6.760" data-track-index="0"><div class="d-caja"><div class="d-tit">Resumen</div><div class="d-fila"><div class="d-ico">E</div><div class="d-txt">Estándar · 79,99 US$ · juego completo</div></div><div class="d-fila"><div class="d-ico">U</div><div class="d-txt d-dest">Ultimate · +20 US$ · 16 bonos</div></div><div class="d-fila"><div class="d-ico">✓</div><div class="d-txt">Vintage Vice City · las dos</div></div><div class="d-fila"><div class="d-ico">✓</div><div class="d-txt">1 mes de GTA+ · se renueva</div></div><div class="d-fila"><div class="d-ico">✓</div><div class="d-txt">Mejora a Ultimate · después</div></div></div></div>
+  <video id="e19" class="clip escena" data-start="43.473" data-duration="2.400" data-track-index="0" data-media-start="355.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e19c" class="clip credito" data-start="43.473" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e20" class="clip escena" data-start="45.873" data-duration="2.400" data-track-index="0" data-media-start="274.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e20c" class="clip credito" data-start="45.873" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e21" class="clip escena" data-start="48.273" data-duration="2.400" data-track-index="0" data-media-start="360.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e21c" class="clip credito" data-start="48.273" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e22" class="clip escena" data-start="50.673" data-duration="2.400" data-track-index="0" data-media-start="278.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e22c" class="clip credito" data-start="50.673" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e23" class="clip escena" data-start="53.073" data-duration="2.400" data-track-index="0" data-media-start="365.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e23c" class="clip credito" data-start="53.073" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e24" class="clip escena" data-start="55.473" data-duration="2.400" data-track-index="0" data-media-start="282.000" src="media/14.mp4" muted playsinline></video>
+  <div id="e24c" class="clip credito" data-start="55.473" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e25" class="clip escena" data-start="57.873" data-duration="2.760" data-track-index="0" data-media-start="370.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e25c" class="clip credito" data-start="57.873" data-duration="2.760" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e26" class="clip escena" data-start="60.633" data-duration="1.880" data-track-index="0" data-media-start="395.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e26c" class="clip credito" data-start="60.633" data-duration="1.880" data-track-index="4">GTA Online · Rockstar Games</div>
+  <div id="e27" class="clip escena cuadricula" data-start="62.513" data-duration="1.600" data-track-index="0"><div class="frase"><span class="rojo">no</span> gastes en lo que <span class="rojo">no</span> vas a usar</div></div>
+  <video id="e28" class="clip escena" data-start="64.113" data-duration="2.400" data-track-index="0" data-media-start="400.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e28c" class="clip credito" data-start="64.113" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e29" class="clip escena" data-start="66.513" data-duration="2.400" data-track-index="0" data-media-start="405.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e29c" class="clip credito" data-start="66.513" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e30" class="clip escena" data-start="68.913" data-duration="2.400" data-track-index="0" data-media-start="410.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e30c" class="clip credito" data-start="68.913" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e31" class="clip escena" data-start="71.313" data-duration="2.400" data-track-index="0" data-media-start="415.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e31c" class="clip credito" data-start="71.313" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e32" class="clip escena" data-start="73.713" data-duration="2.400" data-track-index="0" data-media-start="420.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e32c" class="clip credito" data-start="73.713" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e33" class="clip escena" data-start="76.113" data-duration="2.400" data-track-index="0" data-media-start="425.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e33c" class="clip credito" data-start="76.113" data-duration="2.400" data-track-index="4">GTA Online · Rockstar Games</div>
+  <video id="e34" class="clip escena" data-start="78.513" data-duration="2.260" data-track-index="0" data-media-start="430.000" src="media/11.mp4" muted playsinline></video>
+  <div id="e34c" class="clip credito" data-start="78.513" data-duration="2.260" data-track-index="4">GTA Online · Rockstar Games</div>
+  <div id="c35" class="clip capa pos-centro" data-start="2.453" data-duration="1.600" data-track-index="2"><div class="subtitulo"><span class="amarillo">Ultimate</span> también</div></div>
+  <div id="c36" class="clip capa pos-centro" data-start="15.713" data-duration="1.600" data-track-index="2"><div class="subtitulo">compra la <span class="amarillo">Estándar</span></div></div>
+  <div id="c37" class="clip capa pos-abajo-izq" data-start="27.733" data-duration="1.800" data-track-index="2"><div class="subtitulo"><span class="rojo">ni</span> gráficos <span class="rojo">ni</span> mapa más grande</div></div>
+  <div id="c38" class="clip capa pos-centro" data-start="67.133" data-duration="2.000" data-track-index="2"><div class="subtitulo">¿Estándar o <span class="amarillo">Ultimate?</span></div></div>
+  <div id="c39" class="clip capa pos-centro" data-start="73.493" data-duration="2.000" data-track-index="2"><div class="subtitulo">dale like y <span class="amarillo">suscríbete</span></div></div>
+  <div id="vineta"></div>
+  <div id="grano"></div>
+  <div id="flash"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e1", {scale: 1.0}, {scale: 1.060, duration: 2.393, ease: "none", immediateRender: true}, 0.000);
+    tl.fromTo("#e2", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 2.393);
+    tl.fromTo("#e3", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 4.793);
+    tl.fromTo("#e4", {scale: 1.0}, {scale: 1.060, duration: 1.300, ease: "none", immediateRender: true}, 7.193);
+    tl.from("#e5 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 8.493);
+    tl.fromTo("#e6", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 9.693);
+    tl.fromTo("#e7", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 12.093);
+    tl.fromTo("#e8", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 14.493);
+    tl.fromTo("#e9", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 16.893);
+    tl.fromTo("#e10", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 19.293);
+    tl.fromTo("#e11", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 21.693);
+    tl.fromTo("#e12", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 24.093);
+    tl.fromTo("#e13", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 26.493);
+    tl.fromTo("#e14", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 28.893);
+    tl.fromTo("#e15", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 31.293);
+    tl.fromTo("#e16", {scale: 1.0}, {scale: 1.060, duration: 1.820, ease: "none", immediateRender: true}, 33.693);
+    tl.from("#e17 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 35.513);
+    tl.from("#e18 .d-fila", {x: -50, opacity: 0, duration: 0.4, stagger: 0.74, ease: "power2.out"}, 36.813);
+    tl.fromTo("#e19", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 43.473);
+    tl.fromTo("#e20", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 45.873);
+    tl.fromTo("#e21", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 48.273);
+    tl.fromTo("#e22", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 50.673);
+    tl.fromTo("#e23", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 53.073);
+    tl.fromTo("#e24", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 55.473);
+    tl.fromTo("#e25", {scale: 1.0}, {scale: 1.060, duration: 2.760, ease: "none", immediateRender: true}, 57.873);
+    tl.fromTo("#e26", {scale: 1.0}, {scale: 1.060, duration: 1.880, ease: "none", immediateRender: true}, 60.633);
+    tl.from("#e27 .frase", {opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.35, ease: "power2.out"}, 62.513);
+    tl.fromTo("#e28", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 64.113);
+    tl.fromTo("#e29", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 66.513);
+    tl.fromTo("#e30", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 68.913);
+    tl.fromTo("#e31", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 71.313);
+    tl.fromTo("#e32", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 73.713);
+    tl.fromTo("#e33", {scale: 1.0}, {scale: 1.060, duration: 2.400, ease: "none", immediateRender: true}, 76.113);
+    tl.fromTo("#e34", {scale: 1.0}, {scale: 1.060, duration: 2.260, ease: "none", immediateRender: true}, 78.513);
+    tl.from("#c35 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 2.453);
+    tl.from("#c36 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 15.713);
+    tl.from("#c37 .subtitulo", {x: -50, y: 0, opacity: 0, duration: 0.25, ease: "power2.out"}, 27.733);
+    tl.from("#c38 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 67.133);
+    tl.from("#c39 .subtitulo", {x: 0, y: 18, opacity: 0, duration: 0.25, ease: "power2.out"}, 73.493);
+    if (document.getElementById('grano')) tl.to('#grano', {x: 37, y: -23, duration: 0.08, repeat: Math.floor(80.773 / 0.08), yoyo: true, ease: 'steps(1)'}, 0);
+    tl.set({}, {}, 80.773);
+    window.__timelines = window.__timelines || {};
+    window.__timelines.montaje = tl;
+  </script>
+</div>
+</body>
+</html>

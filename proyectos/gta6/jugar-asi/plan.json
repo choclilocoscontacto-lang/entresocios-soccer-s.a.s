@@ -1,0 +1,4099 @@
+{
+ "duracion": 1101.72,
+ "ducking": 8,
+ "escenas": [
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 2.0,
+   "inicio": 0.0,
+   "dur": 1.4,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 62.0,
+   "inicio": 1.4,
+   "dur": 1.4,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 80.0,
+   "inicio": 2.8,
+   "dur": 1.4,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 200.0,
+   "inicio": 4.2,
+   "dur": 1.4,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 25.0,
+   "inicio": 5.6,
+   "dur": 1.4,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 79.0,
+   "inicio": 7.0,
+   "dur": 1.4,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 111.0,
+   "inicio": 8.4,
+   "dur": 1.4,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 241.0,
+   "inicio": 9.8,
+   "dur": 1.4,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 48.0,
+   "inicio": 11.2,
+   "dur": 1.4,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 96.0,
+   "inicio": 12.6,
+   "dur": 1.4,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 142.0,
+   "inicio": 14.0,
+   "dur": 1.4,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 282.0,
+   "inicio": 15.4,
+   "dur": 1.4,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 71.0,
+   "inicio": 16.8,
+   "dur": 1.2,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 0.0,
+   "inicio": 18.0,
+   "dur": 2.6,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 200.0,
+   "inicio": 20.6,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 0.0,
+   "inicio": 23.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 240.0,
+   "inicio": 25.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 9.0,
+   "inicio": 28.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 211.0,
+   "inicio": 31.0,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 9.0,
+   "inicio": 33.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 255.0,
+   "inicio": 36.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 18.0,
+   "inicio": 38.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 222.0,
+   "inicio": 41.4,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 18.0,
+   "inicio": 44.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 270.0,
+   "inicio": 46.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 27.0,
+   "inicio": 49.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 233.0,
+   "inicio": 51.8,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 27.0,
+   "inicio": 54.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 285.0,
+   "inicio": 57.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 36.0,
+   "inicio": 59.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 244.0,
+   "inicio": 62.2,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 36.0,
+   "inicio": 64.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 300.0,
+   "inicio": 67.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 45.0,
+   "inicio": 70.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 255.0,
+   "inicio": 72.6,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 45.0,
+   "inicio": 75.2,
+   "dur": 0.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 40.0,
+   "inicio": 76.0,
+   "dur": 2.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 380.0,
+   "inicio": 78.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 0.0,
+   "inicio": 81.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 0.0,
+   "inicio": 84.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 45.0,
+   "inicio": 87.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 389.0,
+   "inicio": 90.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 6.0,
+   "inicio": 92.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 7.0,
+   "inicio": 95.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 50.0,
+   "inicio": 98.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 398.0,
+   "inicio": 101.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 12.0,
+   "inicio": 104.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 14.0,
+   "inicio": 106.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 55.0,
+   "inicio": 109.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 407.0,
+   "inicio": 112.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 18.0,
+   "inicio": 115.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 21.0,
+   "inicio": 118.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 60.0,
+   "inicio": 120.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 416.0,
+   "inicio": 123.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 24.0,
+   "inicio": 126.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 28.0,
+   "inicio": 129.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 65.0,
+   "inicio": 132.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 425.0,
+   "inicio": 134.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 30.0,
+   "inicio": 137.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 35.0,
+   "inicio": 140.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 70.0,
+   "inicio": 143.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 434.0,
+   "inicio": 146.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 36.0,
+   "inicio": 148.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 42.0,
+   "inicio": 151.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 75.0,
+   "inicio": 154.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 443.0,
+   "inicio": 157.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 42.0,
+   "inicio": 160.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 49.0,
+   "inicio": 162.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 80.0,
+   "inicio": 165.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 452.0,
+   "inicio": 168.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 48.0,
+   "inicio": 171.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 56.0,
+   "inicio": 174.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 85.0,
+   "inicio": 176.8,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 0.0,
+   "inicio": 178.0,
+   "dur": 2.3,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "comparar",
+   "titulo": "[cuatro bolsas] entre dos",
+   "items": [
+    {
+     "img": "robo.jpg",
+     "texto": "Jason carga 2"
+    },
+    {
+     "img": "lucia_bolsa.jpg",
+     "texto": "Lucía carga 2"
+    },
+    {
+     "img": "ryde.jpg",
+     "texto": "RydeMe al reducidor"
+    }
+   ],
+   "fondo": "fondo_aereo.jpg",
+   "transicion": "zoom",
+   "inicio": 180.3,
+   "dur": 3.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 150.0,
+   "inicio": 183.9,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 200.0,
+   "inicio": 186.5,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 4.0,
+   "inicio": 189.1,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 156.0,
+   "inicio": 191.7,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 209.0,
+   "inicio": 194.3,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 8.0,
+   "inicio": 196.9,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 162.0,
+   "inicio": 199.5,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 218.0,
+   "inicio": 202.1,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 12.0,
+   "inicio": 204.7,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 168.0,
+   "inicio": 207.3,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 227.0,
+   "inicio": 209.9,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 16.0,
+   "inicio": 212.5,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 174.0,
+   "inicio": 215.1,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 236.0,
+   "inicio": 217.7,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 20.0,
+   "inicio": 220.3,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 180.0,
+   "inicio": 222.9,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 245.0,
+   "inicio": 225.5,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 24.0,
+   "inicio": 228.1,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 186.0,
+   "inicio": 230.7,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 254.0,
+   "inicio": 233.3,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 28.0,
+   "inicio": 235.9,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 192.0,
+   "inicio": 238.5,
+   "dur": 1.5
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 186.0,
+   "inicio": 240.0,
+   "dur": 2.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 300.0,
+   "inicio": 242.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 125.0,
+   "inicio": 244.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 193.0,
+   "inicio": 247.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 311.0,
+   "inicio": 249.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 133.0,
+   "inicio": 252.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 200.0,
+   "inicio": 254.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 322.0,
+   "inicio": 256.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 141.0,
+   "inicio": 259.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 207.0,
+   "inicio": 261.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 333.0,
+   "inicio": 264.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 149.0,
+   "inicio": 266.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 214.0,
+   "inicio": 268.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 344.0,
+   "inicio": 271.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 157.0,
+   "inicio": 273.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 221.0,
+   "inicio": 276.0,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 355.0,
+   "inicio": 278.4,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 165.0,
+   "inicio": 280.8,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 228.0,
+   "inicio": 283.2,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 366.0,
+   "inicio": 285.6,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 173.0,
+   "inicio": 288.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 60.0,
+   "inicio": 290.0,
+   "dur": 2.6,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 100.0,
+   "inicio": 292.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 230.0,
+   "inicio": 295.2,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 480.0,
+   "inicio": 297.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 67.0,
+   "inicio": 300.4,
+   "dur": 1.16
+  },
+  {
+   "tipo": "mapa_neon",
+   "img": "mapa_fence.jpg",
+   "lugar": "Reducidor",
+   "x": 0.52,
+   "y": 0.42,
+   "pie": "marca el que [paga más]",
+   "inicio": 301.56,
+   "dur": 3.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 106.0,
+   "inicio": 305.16,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 237.0,
+   "inicio": 307.76,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 491.0,
+   "inicio": 310.36,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 74.0,
+   "inicio": 312.96,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 112.0,
+   "inicio": 315.56,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 244.0,
+   "inicio": 318.16,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 502.0,
+   "inicio": 320.76,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 81.0,
+   "inicio": 323.36,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 118.0,
+   "inicio": 325.96,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 251.0,
+   "inicio": 328.56,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 513.0,
+   "inicio": 331.16,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 88.0,
+   "inicio": 333.76,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 124.0,
+   "inicio": 336.36,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 258.0,
+   "inicio": 338.96,
+   "dur": 2.6,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 524.0,
+   "inicio": 341.56,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 95.0,
+   "inicio": 344.16,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 130.0,
+   "inicio": 346.76,
+   "dur": 2.24
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 100.0,
+   "inicio": 349.0,
+   "dur": 2.8,
+   "brillo": 1.4,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 270.0,
+   "inicio": 351.8,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 330.0,
+   "inicio": 354.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 60.0,
+   "inicio": 357.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 180.0,
+   "inicio": 360.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 106.0,
+   "inicio": 363.0,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 273.0,
+   "inicio": 365.8,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 335.0,
+   "inicio": 368.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 64.0,
+   "inicio": 371.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 186.0,
+   "inicio": 374.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 112.0,
+   "inicio": 377.0,
+   "dur": 1.76,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "comparar",
+   "titulo": "sube tu [focus]",
+   "items": [
+    {
+     "img": "basket.jpg",
+     "texto": "básquetbol y tiro"
+    },
+    {
+     "img": "tienda.jpg",
+     "texto": "café antes de salir"
+    },
+    {
+     "img": "focus.jpg",
+     "texto": "combate no letal"
+    }
+   ],
+   "fondo": "fondo_aereo.jpg",
+   "inicio": 378.76,
+   "dur": 3.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 276.0,
+   "inicio": 382.56,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 340.0,
+   "inicio": 385.36,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 68.0,
+   "inicio": 388.16,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 192.0,
+   "inicio": 390.96,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 118.0,
+   "inicio": 393.76,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 279.0,
+   "inicio": 396.56,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 345.0,
+   "inicio": 399.36,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 72.0,
+   "inicio": 402.16,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 198.0,
+   "inicio": 404.96,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 124.0,
+   "inicio": 407.76,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 282.0,
+   "inicio": 410.56,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 350.0,
+   "inicio": 413.36,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 76.0,
+   "inicio": 416.16,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 204.0,
+   "inicio": 418.96,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 130.0,
+   "inicio": 421.76,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 285.0,
+   "inicio": 424.56,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 355.0,
+   "inicio": 427.36,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 80.0,
+   "inicio": 430.16,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 210.0,
+   "inicio": 432.96,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 136.0,
+   "inicio": 435.76,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 288.0,
+   "inicio": 438.56,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 360.0,
+   "inicio": 441.36,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 84.0,
+   "inicio": 444.16,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 216.0,
+   "inicio": 446.96,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 142.0,
+   "inicio": 449.76,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 291.0,
+   "inicio": 452.56,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 365.0,
+   "inicio": 455.36,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 88.0,
+   "inicio": 458.16,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 148.0,
+   "inicio": 460.96,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 294.0,
+   "inicio": 463.76,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 370.0,
+   "inicio": 466.56,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 92.0,
+   "inicio": 469.36,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 154.0,
+   "inicio": 472.16,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 297.0,
+   "inicio": 474.96,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 375.0,
+   "inicio": 477.76,
+   "dur": 1.24
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 4.0,
+   "inicio": 479.0,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%",
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 360.0,
+   "inicio": 481.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 440.0,
+   "inicio": 484.6,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 13.0,
+   "inicio": 487.4,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 366.0,
+   "inicio": 490.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 448.0,
+   "inicio": 493.0,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 22.0,
+   "inicio": 495.8,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 372.0,
+   "inicio": 498.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 456.0,
+   "inicio": 501.4,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 31.0,
+   "inicio": 504.2,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 378.0,
+   "inicio": 507.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 464.0,
+   "inicio": 509.8,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 40.0,
+   "inicio": 512.6,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 384.0,
+   "inicio": 515.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 472.0,
+   "inicio": 518.2,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 49.0,
+   "inicio": 521.0,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 390.0,
+   "inicio": 523.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 480.0,
+   "inicio": 526.6,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 58.0,
+   "inicio": 529.4,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 396.0,
+   "inicio": 532.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 488.0,
+   "inicio": 535.0,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 67.0,
+   "inicio": 537.8,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 402.0,
+   "inicio": 540.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 496.0,
+   "inicio": 543.4,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 76.0,
+   "inicio": 546.2,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 408.0,
+   "inicio": 549.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 504.0,
+   "inicio": 551.8,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 85.0,
+   "inicio": 554.6,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 414.0,
+   "inicio": 557.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 512.0,
+   "inicio": 560.2,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 94.0,
+   "inicio": 563.0,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 520.0,
+   "inicio": 565.8,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 103.0,
+   "inicio": 568.6,
+   "dur": 2.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 528.0,
+   "inicio": 571.4,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 112.0,
+   "inicio": 574.2,
+   "dur": 0.8,
+   "encuadre": 1.25,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 160.0,
+   "inicio": 575.0,
+   "dur": 2.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 20.0,
+   "inicio": 577.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 100.0,
+   "inicio": 580.6,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 2.0,
+   "inicio": 583.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 167.0,
+   "inicio": 585.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 33.0,
+   "inicio": 588.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 140.0,
+   "inicio": 591.0,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 11.0,
+   "inicio": 593.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 174.0,
+   "inicio": 595.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 46.0,
+   "inicio": 598.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 180.0,
+   "inicio": 601.4,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 20.0,
+   "inicio": 604.2,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 181.0,
+   "inicio": 606.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 59.0,
+   "inicio": 609.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 220.0,
+   "inicio": 611.8,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 29.0,
+   "inicio": 614.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 188.0,
+   "inicio": 616.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 72.0,
+   "inicio": 619.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 260.0,
+   "inicio": 622.2,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 195.0,
+   "inicio": 625.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 85.0,
+   "inicio": 627.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 300.0,
+   "inicio": 630.6,
+   "dur": 1.54,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "mapa_neon",
+   "img": "mapa_azul.jpg",
+   "lugar": "Interiores",
+   "x": 0.45,
+   "y": 0.48,
+   "pie": "azul oscuro = [hay interior]",
+   "inicio": 632.14,
+   "dur": 3.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 202.0,
+   "inicio": 635.94,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 98.0,
+   "inicio": 638.74,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 340.0,
+   "inicio": 641.54,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 209.0,
+   "inicio": 644.34,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 111.0,
+   "inicio": 647.14,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 380.0,
+   "inicio": 649.94,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 216.0,
+   "inicio": 652.74,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 124.0,
+   "inicio": 655.54,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 420.0,
+   "inicio": 658.34,
+   "dur": 2.8,
+   "encuadre": 1.22,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 223.0,
+   "inicio": 661.14,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 137.0,
+   "inicio": 663.94,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 230.0,
+   "inicio": 666.74,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 150.0,
+   "inicio": 669.54,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 237.0,
+   "inicio": 672.34,
+   "dur": 0.66
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 60.0,
+   "inicio": 673.0,
+   "dur": 2.6,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 40.0,
+   "inicio": 675.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 376.0,
+   "inicio": 677.6,
+   "dur": 2.6,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 66.0,
+   "inicio": 680.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 46.0,
+   "inicio": 682.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 380.0,
+   "inicio": 684.8,
+   "dur": 2.6,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 72.0,
+   "inicio": 687.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 52.0,
+   "inicio": 690.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 384.0,
+   "inicio": 692.0,
+   "dur": 2.6,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 78.0,
+   "inicio": 694.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 58.0,
+   "inicio": 697.2,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 388.0,
+   "inicio": 699.2,
+   "dur": 2.6,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 84.0,
+   "inicio": 701.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 64.0,
+   "inicio": 704.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 90.0,
+   "inicio": 706.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 70.0,
+   "inicio": 709.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 96.0,
+   "inicio": 711.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 102.0,
+   "inicio": 713.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 108.0,
+   "inicio": 716.2,
+   "dur": 0.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 60.0,
+   "inicio": 717.0,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%",
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 338.0,
+   "inicio": 719.8,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 240.0,
+   "inicio": 722.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 360.0,
+   "inicio": 725.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 64.0,
+   "inicio": 728.2,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 342.0,
+   "inicio": 731.0,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 247.0,
+   "inicio": 733.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 368.0,
+   "inicio": 736.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 68.0,
+   "inicio": 739.4,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 346.0,
+   "inicio": 742.2,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 254.0,
+   "inicio": 745.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 376.0,
+   "inicio": 747.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 72.0,
+   "inicio": 750.6,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 350.0,
+   "inicio": 753.4,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 261.0,
+   "inicio": 756.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 384.0,
+   "inicio": 759.0,
+   "dur": 1.64
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 76.0,
+   "inicio": 760.64,
+   "dur": 1.64,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "resultados",
+   "titulo": "metas del [ahorro]",
+   "items": [
+    {
+     "texto": "RydeMe",
+     "detalle": "en cada viaje",
+     "valor": "-20%"
+    },
+    {
+     "texto": "Garajes",
+     "detalle": "al comprar",
+     "valor": "-20%",
+     "gana": true
+    }
+   ],
+   "fondo": "playa.jpg",
+   "inicio": 762.28,
+   "dur": 4.0
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 354.0,
+   "inicio": 766.28,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 268.0,
+   "inicio": 769.08,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 392.0,
+   "inicio": 771.88,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 80.0,
+   "inicio": 774.68,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 275.0,
+   "inicio": 777.48,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 400.0,
+   "inicio": 780.28,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 84.0,
+   "inicio": 783.08,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 282.0,
+   "inicio": 785.88,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 408.0,
+   "inicio": 788.68,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 88.0,
+   "inicio": 791.48,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 289.0,
+   "inicio": 794.28,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 416.0,
+   "inicio": 797.08,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 92.0,
+   "inicio": 799.88,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 296.0,
+   "inicio": 802.68,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 424.0,
+   "inicio": 805.48,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 96.0,
+   "inicio": 808.28,
+   "dur": 2.8,
+   "encuadre": 1.32,
+   "origen": "50% 0%"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 303.0,
+   "inicio": 811.08,
+   "dur": 2.92
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 20.0,
+   "inicio": 814.0,
+   "dur": 2.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 524.0,
+   "inicio": 816.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 27.0,
+   "inicio": 819.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 23.0,
+   "inicio": 822.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 532.0,
+   "inicio": 825.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 40.0,
+   "inicio": 828.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 26.0,
+   "inicio": 830.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 540.0,
+   "inicio": 833.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 53.0,
+   "inicio": 836.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 29.0,
+   "inicio": 839.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 548.0,
+   "inicio": 842.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 66.0,
+   "inicio": 844.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 32.0,
+   "inicio": 847.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 556.0,
+   "inicio": 850.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 79.0,
+   "inicio": 853.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 35.0,
+   "inicio": 856.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 564.0,
+   "inicio": 858.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 92.0,
+   "inicio": 861.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 38.0,
+   "inicio": 864.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 572.0,
+   "inicio": 867.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 105.0,
+   "inicio": 870.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 41.0,
+   "inicio": 872.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 580.0,
+   "inicio": 875.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 118.0,
+   "inicio": 878.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 44.0,
+   "inicio": 881.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 588.0,
+   "inicio": 884.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 131.0,
+   "inicio": 886.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 47.0,
+   "inicio": 889.6,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 25.0,
+   "inicio": 891.0,
+   "dur": 2.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 120.0,
+   "inicio": 893.8,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 420.0,
+   "inicio": 896.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 29.0,
+   "inicio": 899.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 127.0,
+   "inicio": 902.2,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 429.0,
+   "inicio": 905.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 33.0,
+   "inicio": 907.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 134.0,
+   "inicio": 910.6,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 438.0,
+   "inicio": 913.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 37.0,
+   "inicio": 916.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 141.0,
+   "inicio": 919.0,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 447.0,
+   "inicio": 921.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 41.0,
+   "inicio": 924.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 148.0,
+   "inicio": 927.4,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 456.0,
+   "inicio": 930.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 45.0,
+   "inicio": 933.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 155.0,
+   "inicio": 935.8,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 465.0,
+   "inicio": 938.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 49.0,
+   "inicio": 941.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 162.0,
+   "inicio": 944.2,
+   "dur": 2.8,
+   "brillo": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 474.0,
+   "inicio": 947.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 8.0,
+   "inicio": 949.0,
+   "dur": 2.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 380.0,
+   "inicio": 951.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 140.0,
+   "inicio": 954.6,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 12.0,
+   "inicio": 957.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 389.0,
+   "inicio": 960.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 149.0,
+   "inicio": 963.0,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 16.0,
+   "inicio": 965.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 398.0,
+   "inicio": 968.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 158.0,
+   "inicio": 971.4,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 20.0,
+   "inicio": 974.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 407.0,
+   "inicio": 977.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 167.0,
+   "inicio": 979.8,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 24.0,
+   "inicio": 982.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 416.0,
+   "inicio": 985.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 176.0,
+   "inicio": 988.2,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 28.0,
+   "inicio": 991.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 425.0,
+   "inicio": 993.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 185.0,
+   "inicio": 996.6,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 32.0,
+   "inicio": 999.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 434.0,
+   "inicio": 1002.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 194.0,
+   "inicio": 1005.0,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 36.0,
+   "inicio": 1007.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 443.0,
+   "inicio": 1010.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 203.0,
+   "inicio": 1013.4,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 40.0,
+   "inicio": 1016.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 452.0,
+   "inicio": 1019.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 212.0,
+   "inicio": 1021.8,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 44.0,
+   "inicio": 1024.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 461.0,
+   "inicio": 1027.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 221.0,
+   "inicio": 1030.2,
+   "dur": 2.8,
+   "encuadre": 1.38,
+   "origen": "100% 100%"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 48.0,
+   "inicio": 1033.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 470.0,
+   "inicio": 1035.8,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 200.0,
+   "inicio": 1037.0,
+   "dur": 2.6,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 120.0,
+   "inicio": 1039.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 100.0,
+   "inicio": 1042.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 380.0,
+   "inicio": 1044.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 209.0,
+   "inicio": 1047.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 133.0,
+   "inicio": 1050.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 111.0,
+   "inicio": 1052.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 392.0,
+   "inicio": 1055.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 218.0,
+   "inicio": 1057.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 146.0,
+   "inicio": 1060.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 122.0,
+   "inicio": 1063.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 404.0,
+   "inicio": 1065.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 227.0,
+   "inicio": 1068.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 159.0,
+   "inicio": 1070.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 133.0,
+   "inicio": 1073.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 416.0,
+   "inicio": 1076.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 236.0,
+   "inicio": 1078.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 172.0,
+   "inicio": 1081.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 144.0,
+   "inicio": 1083.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 428.0,
+   "inicio": 1086.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 245.0,
+   "inicio": 1089.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 185.0,
+   "inicio": 1091.6,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 155.0,
+   "inicio": 1094.2,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 440.0,
+   "inicio": 1096.8,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 254.0,
+   "inicio": 1099.4,
+   "dur": 2.32
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "texto",
+   "texto": "¿Lucía vende el botín [sola]?",
+   "inicio": 5.08,
+   "dur": 3.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "no es truco ni [glitch]",
+   "inicio": 11.8,
+   "dur": 2.4,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "misión, viaje, misión... [repetitivo]",
+   "inicio": 23.3,
+   "dur": 3.2,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "el problema es [cómo lo juegas]",
+   "inicio": 28.48,
+   "dur": 2.8,
+   "pos": "der"
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "la pareja"
+    ],
+    [
+     "2",
+     "el focus"
+    ],
+    [
+     "3",
+     "los extraños"
+    ],
+    [
+     "4",
+     "el mapa"
+    ],
+    [
+     "5",
+     "el celular"
+    ],
+    [
+     "6",
+     "el dinero"
+    ]
+   ],
+   "inicio": 51.58,
+   "dur": 6.35,
+   "pos": "izq",
+   "titulo": "lo que [vas a usar]"
+  },
+  {
+   "tipo": "texto",
+   "texto": "sin [spoilers]",
+   "inicio": 57.98,
+   "dur": 2.2,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "deja de explorar [solo]",
+   "inicio": 76.52,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "juntos [hablan]",
+   "inicio": 88.72,
+   "dur": 2.2,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "detalles de su [pasado]",
+   "inicio": 99.08,
+   "dur": 2.4,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "también sirve para [jugar mejor]",
+   "inicio": 124.96,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "!",
+     "una entrada por atrás"
+    ],
+    [
+     "!",
+     "esa cámara"
+    ],
+    [
+     "!",
+     "algo que revisar"
+    ]
+   ],
+   "inicio": 134.1,
+   "dur": 5.0,
+   "pos": "izq",
+   "titulo": "te [avisa]"
+  },
+  {
+   "tipo": "texto",
+   "texto": "sube el volumen de los [diálogos]",
+   "inicio": 149.32,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "mira a tu pareja = [más opciones]",
+   "inicio": 171.32,
+   "dur": 2.8,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "[menos viajes], más plata",
+   "inicio": 201.8,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "gatillo izq. = [prepara el carro]",
+   "inicio": 213.04,
+   "dur": 3.0,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "decision",
+   "titulo": "¿cómo [escapas]?",
+   "items": [
+    [
+     "A",
+     "juntos en un carro"
+    ],
+    [
+     "B",
+     "cada uno por su lado"
+    ]
+   ],
+   "inicio": 240.86,
+   "dur": 4.5
+  },
+  {
+   "tipo": "texto",
+   "texto": "el helicóptero sigue [al otro]",
+   "inicio": 254.8,
+   "dur": 2.8,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "[mándalo a vender]",
+   "inicio": 286.4,
+   "dur": 2.2,
+   "pos": "der"
+  },
+  {
+   "tipo": "minimapa",
+   "img": "mapa_mariana.jpg",
+   "lugar": "Reducidor",
+   "inicio": 290.22,
+   "dur": 3.0,
+   "x": 0.55,
+   "y": 0.45
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "robas"
+    ],
+    [
+     "2",
+     "Lucía vende"
+    ],
+    [
+     "3",
+     "tú al siguiente golpe"
+    ]
+   ],
+   "inicio": 315.76,
+   "dur": 6.0,
+   "pos": "izq",
+   "titulo": "la [rutina]"
+  },
+  {
+   "tipo": "texto",
+   "texto": "[el doble] por hora",
+   "inicio": 336.82,
+   "dur": 2.4,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "son un [equipo]",
+   "inicio": 346.08,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "el focus no es solo para [disparar]",
+   "inicio": 351.12,
+   "dur": 2.8,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "cigarrillos = [recargan]",
+   "inicio": 393.94,
+   "dur": 2.4,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "tu [perfil criminal]",
+   "inicio": 413.9,
+   "dur": 2.4,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "botín"
+    ],
+    [
+     "2",
+     "armas"
+    ],
+    [
+     "3",
+     "salud"
+    ],
+    [
+     "4",
+     "coleccionables"
+    ],
+    [
+     "5",
+     "puertas ocultas"
+    ]
+   ],
+   "inicio": 433.36,
+   "dur": 6.5,
+   "pos": "izq",
+   "titulo": "el focus [resalta]"
+  },
+  {
+   "tipo": "texto",
+   "texto": "la [caja fuerte]",
+   "inicio": 457.96,
+   "dur": 2.4,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "en Leonida la gente [habla]",
+   "inicio": 479.74,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "gatillo izq. = [interactuar]",
+   "inicio": 494.26,
+   "dur": 2.6,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "una charla"
+    ],
+    [
+     "2",
+     "un lugar con botín"
+    ],
+    [
+     "3",
+     "una misión nueva"
+    ]
+   ],
+   "inicio": 500.04,
+   "dur": 6.0,
+   "pos": "izq",
+   "titulo": "¿qué te [puede salir]?"
+  },
+  {
+   "tipo": "texto",
+   "texto": "práctica de tiro con [extraños]",
+   "inicio": 552.24,
+   "dur": 3.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "[oportunidad], no ruido",
+   "inicio": 569.62,
+   "dur": 2.4,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "cambia tu forma de [explorar]",
+   "inicio": 575.68,
+   "dur": 2.8,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "cuadrado / X = [marcador]",
+   "inicio": 605.84,
+   "dur": 3.0,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "tu mejor [libreta]",
+   "inicio": 613.92,
+   "dur": 2.4,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "descubrimientos de [verdad]",
+   "inicio": 660.76,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "no toda la ropa [se compra]",
+   "inicio": 680.04,
+   "dur": 2.6,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "[objetos encontrados]",
+   "inicio": 695.04,
+   "dur": 2.4,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "el centro comercial [más barato]",
+   "inicio": 713.74,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "ahorro [familiar]",
+   "inicio": 719.42,
+   "dur": 2.4,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "la [mitad] al ahorro",
+   "inicio": 740.48,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "aportes pequeños pero [constantes]",
+   "inicio": 793.06,
+   "dur": 2.6,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "tarda unos días: [es normal]",
+   "inicio": 806.38,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "no es solo para [robar carros]",
+   "inicio": 820.78,
+   "dur": 2.6,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "vinilos"
+    ],
+    [
+     "2",
+     "pinturas"
+    ],
+    [
+     "3",
+     "rines"
+    ]
+   ],
+   "inicio": 842.02,
+   "dur": 5.0,
+   "pos": "izq",
+   "titulo": "carros [especiales]"
+  },
+  {
+   "tipo": "texto",
+   "texto": "códigos [QR] escondidos",
+   "inicio": 871.64,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "[apúntale] con el celular",
+   "inicio": 890.1,
+   "dur": 2.2,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "lee y [responde]",
+   "inicio": 906.04,
+   "dur": 2.4,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "algunos [vencen]",
+   "inicio": 925.74,
+   "dur": 2.6,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "[para siempre]",
+   "inicio": 934.96,
+   "dur": 2.0,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Snapmatic, la red social del [juego]",
+   "inicio": 949.42,
+   "dur": 3.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "ícono de [ubicación]",
+   "inicio": 973.22,
+   "dur": 1.23,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "texto",
+   "texto": "cuadrado / X = [marcar en el mapa]",
+   "inicio": 974.5,
+   "dur": 3.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "tiendas"
+    ],
+    [
+     "2",
+     "minijuegos"
+    ],
+    [
+     "3",
+     "personajes"
+    ],
+    [
+     "4",
+     "lugares"
+    ]
+   ],
+   "inicio": 982.8,
+   "dur": 5.5,
+   "pos": "der",
+   "titulo": "te [lleva a]"
+  },
+  {
+   "tipo": "texto",
+   "texto": "pistas de [motos]",
+   "inicio": 996.4,
+   "dur": 2.6,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "revisa el feed [cada pocas misiones]",
+   "inicio": 1016.84,
+   "dur": 3.0,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "pildoras",
+   "items": [
+    [
+     "1",
+     "la pareja"
+    ],
+    [
+     "2",
+     "el focus"
+    ],
+    [
+     "3",
+     "los extraños"
+    ],
+    [
+     "4",
+     "el mapa"
+    ],
+    [
+     "5",
+     "el ahorro"
+    ],
+    [
+     "6",
+     "el escáner"
+    ],
+    [
+     "7",
+     "los mensajes"
+    ],
+    [
+     "8",
+     "Snapmatic"
+    ]
+   ],
+   "inicio": 1038.58,
+   "dur": 8.0,
+   "pos": "izq",
+   "titulo": "[todo] junto"
+  },
+  {
+   "tipo": "texto",
+   "texto": "estaba ahí [desde el primer día]",
+   "inicio": 1066.94,
+   "dur": 0.69,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "texto",
+   "texto": "la diferencia era [cómo lo jugabas]",
+   "inicio": 1067.68,
+   "dur": 3.0,
+   "pos": "der"
+  },
+  {
+   "tipo": "texto",
+   "texto": "¿cuál [no conocías]?",
+   "inicio": 1089.3,
+   "dur": 3.0,
+   "pos": "abajo"
+  }
+ ],
+ "musica": [
+  {
+   "inicio": 0,
+   "dur": 18,
+   "desde": 0,
+   "volumen": 0.1,
+   "volumen_fin": 0.05,
+   "fade_in": 0.2,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 17,
+   "dur": 96,
+   "desde": 38,
+   "volumen": 0.045,
+   "volumen_fin": 0.045,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 112,
+   "dur": 96,
+   "desde": 38,
+   "volumen": 0.045,
+   "volumen_fin": 0.045,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 207,
+   "dur": 31,
+   "desde": 38,
+   "volumen": 0.045,
+   "volumen_fin": 0.045,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 246,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 302,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 358,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 414,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 470,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 526,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 582,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 638,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 694,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 750,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 806,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 862,
+   "dur": 57,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 918,
+   "dur": 28,
+   "desde": 77,
+   "volumen": 0.04,
+   "volumen_fin": 0.04,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 955,
+   "dur": 58,
+   "desde": 134,
+   "volumen": 0.05,
+   "volumen_fin": 0.05,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 1012,
+   "dur": 44,
+   "desde": 134,
+   "volumen": 0.05,
+   "volumen_fin": 0.05,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 1068,
+   "dur": 33.72,
+   "desde": 134,
+   "volumen": 0.06,
+   "volumen_fin": 0.06,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  }
+ ],
+ "sonidos": [
+  {
+   "tipo": "whoosh",
+   "inicio": 0,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 2.8,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 8.4,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 12.35,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "glitch",
+   "inicio": 12.74,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 14.0,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 75.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 177.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 239.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 254.8,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 289.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 348.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 478.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 574.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 672.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 716.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "dinero",
+   "inicio": 740.48,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "dinero",
+   "inicio": 764.66,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 813.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 890.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "riser",
+   "inicio": 947.42,
+   "volumen": 0.3
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 948.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 1036.75,
+   "volumen": 0.4
+  }
+ ],
+ "estilo": "neon"
+}

@@ -1,0 +1,13 @@
+{
+  "titulo": "Video de prueba",
+  "subtitulo": "Tella + FFmpeg + HyperFrames",
+  "nombre": "Sistema de edición",
+  "cargo": "Prueba automática",
+  "llamado_accion": "¡Suscríbete!",
+  "color_principal": "#ff5a36",
+  "color_fondo": "#111111",
+  "duracion_intro": 3,
+  "duracion_outro": 4,
+  "musica": "entrada/musica.mp3",
+  "volumen_musica": 0.12
+}

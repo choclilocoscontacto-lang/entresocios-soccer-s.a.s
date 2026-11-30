@@ -1,0 +1,2731 @@
+{
+ "duracion": 529.14,
+ "ducking": 3,
+ "escenas": [
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 6.0,
+   "inicio": 0.0,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 4.0,
+   "inicio": 1.3,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 0.5,
+   "inicio": 2.6,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 10.0,
+   "inicio": 3.9,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 4.5,
+   "inicio": 5.2,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 8.5,
+   "inicio": 6.5,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 6.5,
+   "inicio": 7.8,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 3.0,
+   "inicio": 9.1,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 12.5,
+   "inicio": 10.4,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 8.5,
+   "inicio": 11.7,
+   "dur": 1.3,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 11.5,
+   "inicio": 13.0,
+   "dur": 1.8,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 140.0,
+   "inicio": 14.8,
+   "dur": 1.8,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 13.5,
+   "inicio": 16.6,
+   "dur": 1.8,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 5.5,
+   "inicio": 18.4,
+   "dur": 1.8,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 10.0,
+   "inicio": 20.2,
+   "dur": 1.8,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 14.0,
+   "inicio": 22.0,
+   "dur": 1.8,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 144.0,
+   "inicio": 23.8,
+   "dur": 2.24,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "el detalle que nadie cuenta",
+   "rojo": [],
+   "amarillo": [
+    "nadie"
+   ],
+   "inicio": 26.04,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 16.0,
+   "inicio": 27.44,
+   "dur": 1.8,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 8.0,
+   "inicio": 29.24,
+   "dur": 1.76,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 18.5,
+   "inicio": 31.0,
+   "dur": 1.07,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 14.5,
+   "inicio": 32.07,
+   "dur": 1.07,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "dato",
+   "items": [
+    {
+     "icono": "1",
+     "texto": "Qué trae cada edición",
+     "destacar": false
+    },
+    {
+     "icono": "2",
+     "texto": "Los 16 bonos de la Ultimate",
+     "destacar": true
+    },
+    {
+     "icono": "3",
+     "texto": "Lo que te dan al reservar",
+     "destacar": false
+    },
+    {
+     "icono": "4",
+     "texto": "Qué edición te conviene",
+     "destacar": false
+    }
+   ],
+   "titulo": "En este video",
+   "inicio": 33.14,
+   "dur": 3.6
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 19.0,
+   "inicio": 36.74,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 21.0,
+   "inicio": 38.74,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 16.5,
+   "inicio": 40.74,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 21.5,
+   "inicio": 42.74,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 23.5,
+   "inicio": 44.74,
+   "dur": 1.26,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "02.mp4",
+   "desde": 18.5,
+   "inicio": 46.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 26.5,
+   "inicio": 48.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 7.0,
+   "inicio": 50.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 28.5,
+   "inicio": 52.0,
+   "dur": 1.84,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "estándar · 79,99 US$",
+   "rojo": [],
+   "amarillo": [
+    "79,99"
+   ],
+   "inicio": 53.84,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 12.0,
+   "inicio": 55.14,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 31.0,
+   "inicio": 57.54,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 16.0,
+   "inicio": 59.54,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 31.5,
+   "inicio": 61.94,
+   "dur": 1.06,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 36.0,
+   "inicio": 63.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 34.0,
+   "inicio": 65.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 10.5,
+   "inicio": 67.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 21.5,
+   "inicio": 69.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 38.5,
+   "inicio": 71.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 36.5,
+   "inicio": 73.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 13.0,
+   "inicio": 75.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 25.0,
+   "inicio": 77.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 41.0,
+   "inicio": 79.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 39.0,
+   "inicio": 81.0,
+   "dur": 1.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 24.0,
+   "inicio": 82.0,
+   "dur": 1.74
+  },
+  {
+   "tipo": "frase",
+   "texto": "ultimate · 99,99 US$",
+   "rojo": [],
+   "amarillo": [
+    "99,99"
+   ],
+   "inicio": 83.74,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 152.0,
+   "inicio": 85.04,
+   "dur": 2.2,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 150.0,
+   "inicio": 87.24,
+   "dur": 2.2,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 20.0,
+   "inicio": 89.44,
+   "dur": 2.2,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 28.0,
+   "inicio": 91.64,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 156.0,
+   "inicio": 93.84,
+   "dur": 2.2,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 155.0,
+   "inicio": 96.04,
+   "dur": 1.96,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 41.5,
+   "inicio": 98.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 160.0,
+   "inicio": 100.0,
+   "dur": 1.32,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "dato",
+   "items": [
+    {
+     "icono": "✕",
+     "texto": "Historia más larga",
+     "destacar": false
+    },
+    {
+     "icono": "✕",
+     "texto": "Mapa más grande",
+     "destacar": false
+    },
+    {
+     "icono": "✕",
+     "texto": "Mejores gráficos",
+     "destacar": false
+    }
+   ],
+   "titulo": "Lo que la Ultimate NO trae",
+   "inicio": 101.32,
+   "dur": 4.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 43.5,
+   "inicio": 105.72,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 36.0,
+   "inicio": 107.72,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 44.0,
+   "inicio": 110.12,
+   "dur": 1.34,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "la trampa",
+   "rojo": [
+    "trampa"
+   ],
+   "amarillo": [],
+   "inicio": 111.46,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 164.0,
+   "inicio": 112.66,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 46.0,
+   "inicio": 115.06,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 40.0,
+   "inicio": 117.06,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 46.5,
+   "inicio": 119.46,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 330.0,
+   "inicio": 121.46,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 48.5,
+   "inicio": 123.86,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 44.0,
+   "inicio": 125.86,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 49.0,
+   "inicio": 128.26,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 335.0,
+   "inicio": 130.26,
+   "dur": 0.74,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 340.0,
+   "inicio": 131.0,
+   "dur": 0.44,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "16 bonos",
+   "rojo": [],
+   "amarillo": [
+    "16"
+   ],
+   "inicio": 131.44,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 30.0,
+   "inicio": 132.74,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 345.0,
+   "inicio": 135.14,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 35.0,
+   "inicio": 137.54,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 350.0,
+   "inicio": 139.94,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 40.0,
+   "inicio": 142.34,
+   "dur": 2.78,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "1 · vehículos y garajes",
+   "rojo": [],
+   "amarillo": [
+    "1"
+   ],
+   "inicio": 145.12,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 50.0,
+   "inicio": 146.32,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 54.0,
+   "inicio": 148.72,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 55.0,
+   "inicio": 150.72,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 70.0,
+   "inicio": 153.12,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 60.0,
+   "inicio": 155.52,
+   "dur": 2.48,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 59.0,
+   "inicio": 158.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 53.5,
+   "inicio": 160.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 18.0,
+   "inicio": 162.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 61.5,
+   "inicio": 164.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 56.0,
+   "inicio": 166.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 20.5,
+   "inicio": 168.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 64.0,
+   "inicio": 170.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 58.5,
+   "inicio": 172.0,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 23.0,
+   "inicio": 174.0,
+   "dur": 1.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 360.0,
+   "inicio": 175.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 74.0,
+   "inicio": 177.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 365.0,
+   "inicio": 179.8,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 78.0,
+   "inicio": 182.2,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 370.0,
+   "inicio": 184.6,
+   "dur": 1.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 380.0,
+   "inicio": 186.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 86.0,
+   "inicio": 188.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 70.0,
+   "inicio": 190.8,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 385.0,
+   "inicio": 193.2,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 90.0,
+   "inicio": 195.6,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 75.0,
+   "inicio": 198.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 390.0,
+   "inicio": 200.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 94.0,
+   "inicio": 202.8,
+   "dur": 2.64,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "2 · armas y ropa",
+   "rojo": [],
+   "amarillo": [
+    "2"
+   ],
+   "inicio": 205.44,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 80.0,
+   "inicio": 206.64,
+   "dur": 0.36,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 195.0,
+   "inicio": 207.0,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 61.0,
+   "inicio": 209.4,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 69.0,
+   "inicio": 211.4,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 200.0,
+   "inicio": 213.4,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 63.5,
+   "inicio": 215.8,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 71.5,
+   "inicio": 217.8,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 240.0,
+   "inicio": 219.8,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 66.0,
+   "inicio": 222.2,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 245.0,
+   "inicio": 224.2,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 68.5,
+   "inicio": 226.6,
+   "dur": 1.2,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 372.0,
+   "inicio": 227.8,
+   "dur": 1.2,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 5.0,
+   "inicio": 229.0,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 27.0,
+   "inicio": 231.4,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 85.0,
+   "inicio": 233.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 25.5,
+   "inicio": 235.8,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 18.0,
+   "inicio": 237.8,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 35.5,
+   "inicio": 240.2,
+   "dur": 1.03,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 90.0,
+   "inicio": 241.23,
+   "dur": 1.03,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "3 · tiendas y lugares",
+   "rojo": [],
+   "amarillo": [
+    "3"
+   ],
+   "inicio": 242.26,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 43.0,
+   "inicio": 243.46,
+   "dur": 0.54,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 102.0,
+   "inicio": 244.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 95.0,
+   "inicio": 246.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 106.0,
+   "inicio": 248.8,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 100.0,
+   "inicio": 251.2,
+   "dur": 1.8,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 107.0,
+   "inicio": 253.0,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 119.0,
+   "inicio": 255.4,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 110.0,
+   "inicio": 257.8,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 114.0,
+   "inicio": 260.2,
+   "dur": 2.8,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 120.0,
+   "inicio": 263.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 122.0,
+   "inicio": 265.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 410.0,
+   "inicio": 267.8,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 125.0,
+   "inicio": 270.2,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 126.0,
+   "inicio": 272.6,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 415.0,
+   "inicio": 275.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 130.0,
+   "inicio": 277.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 130.0,
+   "inicio": 279.8,
+   "dur": 2.98,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "4 · los dos últimos",
+   "rojo": [],
+   "amarillo": [
+    "4"
+   ],
+   "inicio": 282.78,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 138.0,
+   "inicio": 283.98,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 430.0,
+   "inicio": 286.38,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 142.0,
+   "inicio": 288.78,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 435.0,
+   "inicio": 291.18,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 146.0,
+   "inicio": 293.58,
+   "dur": 2.42,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 445.0,
+   "inicio": 296.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 417.0,
+   "inicio": 298.4,
+   "dur": 0.74,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "dato",
+   "items": [
+    {
+     "icono": "✓",
+     "texto": "Vehículos",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Armas",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Ropa",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Clásicos para restaurar",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Lugares nuevos",
+     "destacar": false
+    }
+   ],
+   "titulo": "Los 16 bonos",
+   "inicio": 299.14,
+   "dur": 4.2
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 450.0,
+   "inicio": 303.34,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 422.0,
+   "inicio": 305.74,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 455.0,
+   "inicio": 308.14,
+   "dur": 0.86,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 52.0,
+   "inicio": 309.0,
+   "dur": 1.14
+  },
+  {
+   "tipo": "frase",
+   "texto": "bonos para todos",
+   "rojo": [],
+   "amarillo": [
+    "todos"
+   ],
+   "inicio": 310.14,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 465.0,
+   "inicio": 311.54,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 140.0,
+   "inicio": 313.94,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 56.0,
+   "inicio": 316.34,
+   "dur": 1.28
+  },
+  {
+   "tipo": "dato",
+   "items": [
+    {
+     "icono": "✓",
+     "texto": "Vapid Stanier del 55 + garaje",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Ropa y peinados extra",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Diseño de arma exclusivo",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Estándar y Ultimate",
+     "destacar": true
+    }
+   ],
+   "titulo": "Paquete Vintage Vice City",
+   "inicio": 317.62,
+   "dur": 5.0
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 470.0,
+   "inicio": 322.62,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 145.0,
+   "inicio": 325.02,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 475.0,
+   "inicio": 327.42,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 150.0,
+   "inicio": 329.82,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 480.0,
+   "inicio": 332.22,
+   "dur": 1.78,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 205.0,
+   "inicio": 334.0,
+   "dur": 0.42,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "se renueva sola",
+   "rojo": [
+    "sola"
+   ],
+   "amarillo": [],
+   "inicio": 334.42,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 154.0,
+   "inicio": 335.72,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 165.0,
+   "inicio": 338.12,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 252.0,
+   "inicio": 340.52,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 158.0,
+   "inicio": 342.92,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 170.0,
+   "inicio": 345.32,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 298.0,
+   "inicio": 347.72,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 162.0,
+   "inicio": 350.12,
+   "dur": 2.88,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 436.0,
+   "inicio": 353.0,
+   "dur": 1.8,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "lo que más plata te ahorra",
+   "rojo": [],
+   "amarillo": [
+    "plata"
+   ],
+   "inicio": 354.8,
+   "dur": 1.5
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 528.0,
+   "inicio": 356.3,
+   "dur": 2.4,
+   "credito": "GTA VI · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 180.0,
+   "inicio": 358.7,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 166.0,
+   "inicio": 361.1,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 495.0,
+   "inicio": 363.5,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 185.0,
+   "inicio": 365.9,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 170.0,
+   "inicio": 368.3,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 500.0,
+   "inicio": 370.7,
+   "dur": 2.62,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "dato",
+   "items": [
+    {
+     "icono": "1",
+     "texto": "Compra la Estándar",
+     "destacar": false
+    },
+    {
+     "icono": "2",
+     "texto": "Juega la historia",
+     "destacar": false
+    },
+    {
+     "icono": "3",
+     "texto": "¿Quieres más? Compra la mejora",
+     "destacar": true
+    }
+   ],
+   "titulo": "La jugada inteligente",
+   "inicio": 373.32,
+   "dur": 5.2
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 190.0,
+   "inicio": 378.52,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 174.0,
+   "inicio": 380.92,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 505.0,
+   "inicio": 383.32,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 195.0,
+   "inicio": 385.72,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 178.0,
+   "inicio": 388.12,
+   "dur": 1.88,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 210.0,
+   "inicio": 390.0,
+   "dur": 2.62,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿qué jugador eres?",
+   "rojo": [],
+   "amarillo": [
+    "jugador"
+   ],
+   "inicio": 392.62,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 190.0,
+   "inicio": 394.02,
+   "dur": 2.12,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "1 · el de la historia",
+   "rojo": [],
+   "amarillo": [
+    "1"
+   ],
+   "inicio": 396.14,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 520.0,
+   "inicio": 397.34,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 215.0,
+   "inicio": 399.74,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 194.0,
+   "inicio": 402.14,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "15.mp4",
+   "desde": 525.0,
+   "inicio": 404.54,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 220.0,
+   "inicio": 406.94,
+   "dur": 2.06,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 235.0,
+   "inicio": 409.0,
+   "dur": 0.88,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "2 · el explorador",
+   "rojo": [],
+   "amarillo": [
+    "2"
+   ],
+   "inicio": 409.88,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 38.0,
+   "inicio": 411.08,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 240.0,
+   "inicio": 413.08,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 245.0,
+   "inicio": 415.48,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 40.5,
+   "inicio": 417.88,
+   "dur": 2.0,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 250.0,
+   "inicio": 419.88,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 255.0,
+   "inicio": 422.28,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 43.0,
+   "inicio": 424.68,
+   "dur": 1.06,
+   "credito": "Tráiler oficial · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 260.0,
+   "inicio": 425.74,
+   "dur": 1.06,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "3 · el coleccionista",
+   "rojo": [],
+   "amarillo": [
+    "3"
+   ],
+   "inicio": 426.8,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 206.0,
+   "inicio": 428.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 270.0,
+   "inicio": 430.4,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 210.0,
+   "inicio": 432.8,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 275.0,
+   "inicio": 435.2,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 214.0,
+   "inicio": 437.6,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 280.0,
+   "inicio": 440.0,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 218.0,
+   "inicio": 442.4,
+   "dur": 2.36,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "4 · el de la pinta",
+   "rojo": [],
+   "amarillo": [
+    "4"
+   ],
+   "inicio": 444.76,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 295.0,
+   "inicio": 445.96,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 226.0,
+   "inicio": 448.36,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 300.0,
+   "inicio": 450.76,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 230.0,
+   "inicio": 453.16,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 305.0,
+   "inicio": 455.56,
+   "dur": 1.3,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "5 · el que no sabe",
+   "rojo": [],
+   "amarillo": [
+    "5"
+   ],
+   "inicio": 456.86,
+   "dur": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 315.0,
+   "inicio": 458.06,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 242.0,
+   "inicio": 460.46,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 320.0,
+   "inicio": 462.86,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 246.0,
+   "inicio": 465.26,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 325.0,
+   "inicio": 467.66,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 250.0,
+   "inicio": 470.06,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 330.0,
+   "inicio": 472.46,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 254.0,
+   "inicio": 474.86,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 335.0,
+   "inicio": 477.26,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 258.0,
+   "inicio": 479.66,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 340.0,
+   "inicio": 482.06,
+   "dur": 1.82,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "en resumen",
+   "rojo": [],
+   "amarillo": [
+    "resumen"
+   ],
+   "inicio": 483.88,
+   "dur": 1.2
+  },
+  {
+   "tipo": "dato",
+   "items": [
+    {
+     "icono": "E",
+     "texto": "Estándar · 79,99 US$ · juego completo",
+     "destacar": false
+    },
+    {
+     "icono": "U",
+     "texto": "Ultimate · +20 US$ · 16 bonos",
+     "destacar": true
+    },
+    {
+     "icono": "✓",
+     "texto": "Vintage Vice City · las dos",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "1 mes de GTA+ · se renueva",
+     "destacar": false
+    },
+    {
+     "icono": "✓",
+     "texto": "Mejora a Ultimate · después",
+     "destacar": false
+    }
+   ],
+   "titulo": "Resumen",
+   "inicio": 485.08,
+   "dur": 6.76
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 355.0,
+   "inicio": 491.84,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 274.0,
+   "inicio": 494.24,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 360.0,
+   "inicio": 496.64,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 278.0,
+   "inicio": 499.04,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 365.0,
+   "inicio": 501.44,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 282.0,
+   "inicio": 503.84,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 370.0,
+   "inicio": 506.24,
+   "dur": 2.76,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 395.0,
+   "inicio": 509.0,
+   "dur": 1.88,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "frase",
+   "texto": "no gastes en lo que no vas a usar",
+   "rojo": [
+    "no"
+   ],
+   "amarillo": [],
+   "inicio": 510.88,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 400.0,
+   "inicio": 512.48,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 405.0,
+   "inicio": 514.88,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 410.0,
+   "inicio": 517.28,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 415.0,
+   "inicio": 519.68,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 420.0,
+   "inicio": 522.08,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 425.0,
+   "inicio": 524.48,
+   "dur": 2.4,
+   "credito": "GTA Online · Rockstar Games"
+  },
+  {
+   "tipo": "clip",
+   "src": "11.mp4",
+   "desde": 430.0,
+   "inicio": 526.88,
+   "dur": 2.26,
+   "credito": "GTA Online · Rockstar Games"
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "texto": "¿80 O 100?",
+   "inicio": 0.3,
+   "dur": 1.8
+  },
+  {
+   "tipo": "cifra",
+   "texto": "79,99 US$",
+   "inicio": 9.28,
+   "dur": 1.6,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "+20 US$",
+   "inicio": 11.42,
+   "dur": 1.5,
+   "pos": "arriba-der",
+   "mayus": true,
+   "tema": "verde"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "bonos que crees exclusivos",
+   "inicio": 16.22,
+   "dur": 1.8,
+   "pos": "centro"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "no desde el primer minuto",
+   "inicio": 24.52,
+   "dur": 1.5,
+   "pos": "centro",
+   "rojo": [
+    "no"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "ni un dólar extra",
+   "inicio": 30.4,
+   "dur": 1.6,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "dólar"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "no todos jugamos igual",
+   "inicio": 43.32,
+   "dur": 1.6,
+   "pos": "centro"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "suscríbete y activa la campanita",
+   "inicio": 48.48,
+   "dur": 2.5,
+   "pos": "centro",
+   "amarillo": [
+    "suscríbete"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "79,99 US$",
+   "inicio": 56.62,
+   "dur": 1.6,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "tienda de PlayStation de EE. UU.",
+   "inicio": 59.08,
+   "dur": 1.8,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "no es una demo",
+   "inicio": 65.72,
+   "dur": 1.4,
+   "pos": "centro",
+   "rojo": [
+    "no"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el juego completo",
+   "inicio": 70.32,
+   "dur": 1.29,
+   "pos": "centro",
+   "amarillo": [
+    "completo"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Jason y Lucía",
+   "inicio": 71.66,
+   "dur": 1.5,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "vehículos · armas · ropa",
+   "inicio": 93.58,
+   "dur": 2.2,
+   "pos": "centro"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "no todo desde el inicio",
+   "inicio": 116.82,
+   "dur": 1.6,
+   "pos": "centro",
+   "rojo": [
+    "no"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "ligado a tu progreso",
+   "inicio": 119.7,
+   "dur": 1.6,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "progreso"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "eso no va a pasar",
+   "inicio": 128.64,
+   "dur": 1.4,
+   "pos": "centro",
+   "rojo": [
+    "no"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "objetos · colecciones · lugares",
+   "inicio": 137.46,
+   "dur": 2.0,
+   "pos": "centro"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Grotti Cheetah '95",
+   "inicio": 147.4,
+   "dur": 2.0,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "vuelve de GTA Online",
+   "inicio": 152.74,
+   "dur": 1.6,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Dinka Enduro + kayak Kraken",
+   "inicio": 159.36,
+   "dur": 2.2,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "pantanos y ríos",
+   "inicio": 166.0,
+   "dur": 1.6,
+   "pos": "centro"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Shitzu Squalo",
+   "inicio": 171.12,
+   "dur": 1.8,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Vapid Dominator '67 + garaje",
+   "inicio": 175.8,
+   "dur": 2.2,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "casillero de armas",
+   "inicio": 182.06,
+   "dur": 1.6,
+   "pos": "centro"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "colección de carros clásicos",
+   "inicio": 187.58,
+   "dur": 2.0,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "clásicos"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "encontrar y restaurar",
+   "inicio": 195.9,
+   "dur": 1.6,
+   "pos": "centro"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Hawk & Little Morgan",
+   "inicio": 208.54,
+   "dur": 2.0,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "estilo, no daño",
+   "inicio": 227.38,
+   "dur": 1.6,
+   "pos": "centro",
+   "rojo": [
+    "daño"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Vice City Styles + Good Time Gear",
+   "inicio": 230.88,
+   "dur": 2.4,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Right Up Customs",
+   "inicio": 244.86,
+   "dur": 1.6,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "One-Eyed Willie's",
+   "inicio": 248.58,
+   "dur": 1.6,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Salón de Sarah",
+   "inicio": 253.72,
+   "dur": 1.6,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Stock 305",
+   "inicio": 259.78,
+   "dur": 1.4,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "contador",
+   "valor": 50,
+   "inicio": 264.08,
+   "dur": 1.8,
+   "pos": "arriba-der",
+   "prefijo": "+",
+   "etiqueta": "tatuajes"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "¿exclusivo o no?",
+   "inicio": 276.44,
+   "dur": 1.6,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Vapid Ganado retro",
+   "inicio": 284.3,
+   "dur": 1.8,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Compuesto PTT Youngan",
+   "inicio": 289.46,
+   "dur": 1.8,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "¿cuánto vas a usar?",
+   "inicio": 307.44,
+   "dur": 1.6,
+   "pos": "centro",
+   "amarillo": [
+    "usar"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "1 MES DE GTA+",
+   "inicio": 333.14,
+   "dur": 1.26,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "cancélala a tiempo",
+   "inicio": 341.0,
+   "dur": 1.6,
+   "pos": "centro",
+   "rojo": [
+    "cancélala"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "revisa la tienda de tu país",
+   "inicio": 348.24,
+   "dur": 1.8,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "PlayStation y Microsoft",
+   "inicio": 365.8,
+   "dur": 1.8,
+   "pos": "centro"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "sin haber jugado ni una hora",
+   "inicio": 372.72,
+   "dur": 0.6,
+   "pos": "centro"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el precio cambia por región",
+   "inicio": 383.54,
+   "dur": 1.8,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Estándar sin dudarlo",
+   "inicio": 403.12,
+   "dur": 1.8,
+   "pos": "centro",
+   "amarillo": [
+    "Estándar"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el mapa es el mismo",
+   "inicio": 419.36,
+   "dur": 1.6,
+   "pos": "centro"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Ultimate sí vale la pena",
+   "inicio": 434.98,
+   "dur": 1.8,
+   "pos": "abajo-izq",
+   "amarillo": [
+    "Ultimate"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Ultimate también",
+   "inicio": 450.82,
+   "dur": 1.6,
+   "pos": "centro",
+   "amarillo": [
+    "Ultimate"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "compra la Estándar",
+   "inicio": 464.08,
+   "dur": 1.6,
+   "pos": "centro",
+   "amarillo": [
+    "Estándar"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "ni gráficos ni mapa más grande",
+   "inicio": 476.1,
+   "dur": 1.8,
+   "pos": "abajo-izq",
+   "rojo": [
+    "ni"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "¿Estándar o Ultimate?",
+   "inicio": 515.5,
+   "dur": 2.0,
+   "pos": "centro",
+   "amarillo": [
+    "Ultimate"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "dale like y suscríbete",
+   "inicio": 521.86,
+   "dur": 2.0,
+   "pos": "centro",
+   "amarillo": [
+    "suscríbete"
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "inicio": 0,
+   "dur": 14,
+   "desde": 85,
+   "volumen": 0.2,
+   "volumen_fin": 0.16,
+   "fade_in": 0.2,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 13,
+   "dur": 42,
+   "desde": 0,
+   "volumen": 0.1,
+   "volumen_fin": 0.1,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 54,
+   "dur": 77,
+   "desde": 42,
+   "volumen": 0.09,
+   "volumen_fin": 0.09,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 130,
+   "dur": 81,
+   "desde": 160,
+   "volumen": 0.09,
+   "volumen_fin": 0.09,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 210,
+   "dur": 66,
+   "desde": 119,
+   "volumen": 0.08,
+   "volumen_fin": 0.08,
+   "fade_in": 1.0,
+   "fade_out": 2.0
+  },
+  {
+   "inicio": 309,
+   "dur": 45,
+   "desde": 236,
+   "volumen": 0.1,
+   "volumen_fin": 0.1,
+   "fade_in": 2.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 353,
+   "dur": 38,
+   "desde": 85,
+   "volumen": 0.13,
+   "volumen_fin": 0.16,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 390,
+   "dur": 94,
+   "desde": 180,
+   "volumen": 0.09,
+   "volumen_fin": 0.09,
+   "fade_in": 1.0,
+   "fade_out": 2.0
+  },
+  {
+   "inicio": 509,
+   "dur": 20.14,
+   "desde": 100,
+   "volumen": 0.11,
+   "volumen_fin": 0.18,
+   "fade_in": 1.5,
+   "fade_out": 1.5
+  }
+ ],
+ "sonidos": [
+  {
+   "tipo": "impacto",
+   "inicio": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "dinero",
+   "inicio": 11.42,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "tic",
+   "inicio": 264.08,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "riser",
+   "inicio": 357.76,
+   "volumen": 0.3
+  }
+ ],
+ "estilo": "gta"
+}

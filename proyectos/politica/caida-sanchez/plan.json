@@ -1,0 +1,3859 @@
+{
+ "duracion": 829.2,
+ "ducking": 3,
+ "escenas": [
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 15.0,
+   "inicio": 0.0,
+   "dur": 1.3,
+   "encuadre": 1.15,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 1.0,
+   "inicio": 1.3,
+   "dur": 1.3,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 12.0,
+   "inicio": 2.6,
+   "dur": 1.3,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 36.0,
+   "inicio": 3.9,
+   "dur": 1.3,
+   "encuadre": 1.12,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 2.0,
+   "inicio": 5.2,
+   "dur": 1.3,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 1.0,
+   "inicio": 6.5,
+   "dur": 1.3,
+   "transicion": "zoom",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 21.0,
+   "inicio": 7.8,
+   "dur": 1.3,
+   "encuadre": 1.15,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 3.5,
+   "inicio": 9.1,
+   "dur": 1.3,
+   "transicion": "sacudida",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 30.0,
+   "inicio": 10.4,
+   "dur": 1.6,
+   "encuadre": 1.3,
+   "transicion": "flash",
+   "zoom": 1.1
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 6.0,
+   "inicio": 12.0,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 18.0,
+   "inicio": 14.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 27.0,
+   "inicio": 16.0,
+   "dur": 1.06,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "foto",
+   "img": "sanchez_serio.jpg",
+   "nombre": "Pedro Sánchez",
+   "detalle": "pierde las elecciones · 29-N",
+   "inicio": 17.06,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 6.0,
+   "inicio": 19.66,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 3.5,
+   "inicio": 21.66,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 8.5,
+   "inicio": 24.06,
+   "dur": 1.14
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 41.0,
+   "inicio": 25.2,
+   "dur": 1.14,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "frase",
+   "texto": "la caída empezó mucho antes",
+   "rojo": [
+    "caída"
+   ],
+   "amarillo": [],
+   "inicio": 26.34,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 33.0,
+   "inicio": 28.54,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 12.0,
+   "inicio": 30.54,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 27.0,
+   "inicio": 32.54,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 11.0,
+   "inicio": 34.54,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 24.0,
+   "inicio": 36.54,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 39.0,
+   "inicio": 38.54,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 10.0,
+   "inicio": 40.54,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 6.0,
+   "inicio": 42.54,
+   "dur": 1.56
+  },
+  {
+   "tipo": "frase",
+   "texto": "primero, los números",
+   "rojo": [],
+   "amarillo": [
+    "números"
+   ],
+   "inicio": 44.1,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 13.5,
+   "inicio": 45.7,
+   "dur": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 16.0,
+   "inicio": 47.0,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 8.5,
+   "inicio": 49.0,
+   "dur": 1.6
+  },
+  {
+   "tipo": "foto",
+   "img": "feijoo.jpg",
+   "nombre": "Alberto Núñez Feijóo",
+   "detalle": "Partido Popular · gana el 29-N",
+   "inicio": 50.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 14.0,
+   "inicio": 53.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 5.0,
+   "inicio": 55.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 51.0,
+   "inicio": 57.4,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 18.5,
+   "inicio": 59.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 41.0,
+   "inicio": 61.4,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 20.0,
+   "inicio": 63.4,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 9.0,
+   "inicio": 65.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 57.0,
+   "inicio": 67.4,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 21.0,
+   "inicio": 69.4,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 11.0,
+   "inicio": 71.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 18.0,
+   "inicio": 74.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 13.0,
+   "inicio": 76.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 63.0,
+   "inicio": 78.0,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 23.5,
+   "inicio": 80.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 48.0,
+   "inicio": 82.0,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 24.0,
+   "inicio": 84.0,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 17.0,
+   "inicio": 86.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 69.0,
+   "inicio": 88.0,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 26.0,
+   "inicio": 90.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 13.5,
+   "inicio": 92.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 22.0,
+   "inicio": 94.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 21.0,
+   "inicio": 96.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 75.0,
+   "inicio": 98.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "05.mp4",
+   "desde": 28.5,
+   "inicio": 100.6,
+   "dur": 1.4
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 10.0,
+   "inicio": 102.0,
+   "dur": 1.16,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "la pregunta",
+   "rojo": [],
+   "amarillo": [
+    "pregunta"
+   ],
+   "inicio": 103.16,
+   "dur": 1.8
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 30.0,
+   "inicio": 104.96,
+   "dur": 1.5
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿cómo pierde el que sobrevivió a todo?",
+   "rojo": [
+    "pierde"
+   ],
+   "amarillo": [],
+   "inicio": 106.46,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 19.0,
+   "inicio": 109.06,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 63.0,
+   "inicio": 111.86,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 28.0,
+   "inicio": 113.86,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 36.0,
+   "inicio": 116.66,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 37.0,
+   "inicio": 118.66,
+   "dur": 0.92
+  },
+  {
+   "tipo": "frase",
+   "texto": "un sobreviviente",
+   "rojo": [],
+   "amarillo": [
+    "sobreviviente"
+   ],
+   "inicio": 119.58,
+   "dur": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 48.0,
+   "inicio": 121.18,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 64.0,
+   "inicio": 123.18,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 81.0,
+   "inicio": 125.78,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 96.0,
+   "inicio": 127.78,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 73.0,
+   "inicio": 129.78,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 87.0,
+   "inicio": 132.38,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 54.0,
+   "inicio": 134.38,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 82.0,
+   "inicio": 136.38,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 93.0,
+   "inicio": 138.98,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 107.0,
+   "inicio": 140.98,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 91.0,
+   "inicio": 142.98,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 99.0,
+   "inicio": 145.58,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 60.0,
+   "inicio": 147.58,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 100.0,
+   "inicio": 149.58,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 105.0,
+   "inicio": 152.18,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 118.0,
+   "inicio": 154.18,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 109.0,
+   "inicio": 156.18,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 111.0,
+   "inicio": 158.78,
+   "dur": 1.68,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "frase",
+   "texto": "Manual de resistencia",
+   "rojo": [],
+   "amarillo": [
+    "resistencia"
+   ],
+   "inicio": 160.46,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 16.0,
+   "inicio": 162.86,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 129.0,
+   "inicio": 165.46,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 2.0,
+   "inicio": 167.46,
+   "dur": 0.8
+  },
+  {
+   "tipo": "foto",
+   "img": "rajoy.jpg",
+   "nombre": "Mariano Rajoy",
+   "detalle": "tumbado por la moción de censura · 2018",
+   "inicio": 168.26,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 62.0,
+   "inicio": 171.06,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 72.0,
+   "inicio": 173.06,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 5.0,
+   "inicio": 175.06,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "01.mp4",
+   "desde": 18.5,
+   "inicio": 177.66,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 140.0,
+   "inicio": 180.26,
+   "dur": 1.03,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 8.0,
+   "inicio": 181.29,
+   "dur": 1.03
+  },
+  {
+   "tipo": "frase",
+   "texto": "prometió limpiar la corrupción",
+   "rojo": [],
+   "amarillo": [
+    "limpiar"
+   ],
+   "inicio": 182.32,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 69.0,
+   "inicio": 184.92,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 78.0,
+   "inicio": 186.92,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 11.0,
+   "inicio": 188.92,
+   "dur": 1.54
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 76.0,
+   "inicio": 190.46,
+   "dur": 1.54,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 162.0,
+   "inicio": 192.0,
+   "dur": 2.0,
+   "encuadre": 1.3,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 127.0,
+   "inicio": 194.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 17.0,
+   "inicio": 196.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 90.0,
+   "inicio": 199.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 136.0,
+   "inicio": 201.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 20.0,
+   "inicio": 204.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 173.0,
+   "inicio": 207.2,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 145.0,
+   "inicio": 209.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 23.0,
+   "inicio": 212.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 96.0,
+   "inicio": 214.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 154.0,
+   "inicio": 216.8,
+   "dur": 1.78
+  },
+  {
+   "tipo": "frase",
+   "texto": "5 días en silencio",
+   "rojo": [],
+   "amarillo": [
+    "5"
+   ],
+   "inicio": 218.58,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 26.0,
+   "inicio": 220.98,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 184.0,
+   "inicio": 223.78,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 163.0,
+   "inicio": 225.78,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 29.0,
+   "inicio": 228.58,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 102.0,
+   "inicio": 231.38,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 172.0,
+   "inicio": 233.38,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 32.0,
+   "inicio": 236.18,
+   "dur": 2.82
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 5.0,
+   "inicio": 239.0,
+   "dur": 2.0,
+   "encuadre": 1.2,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 90.0,
+   "inicio": 241.0,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 39.0,
+   "inicio": 243.0,
+   "dur": 2.6,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "24.mp4",
+   "desde": 3.0,
+   "inicio": 245.6,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 97.0,
+   "inicio": 247.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 10.0,
+   "inicio": 249.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "25.mp4",
+   "desde": 3.0,
+   "inicio": 251.6,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 104.0,
+   "inicio": 253.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 42.0,
+   "inicio": 255.6,
+   "dur": 2.6,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 9.0,
+   "inicio": 258.2,
+   "dur": 0.92,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "foto",
+   "img": "puigdemont.jpg",
+   "nombre": "Carles Puigdemont",
+   "detalle": "Junts · huyó tras el referéndum de 2017",
+   "inicio": 259.12,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 111.0,
+   "inicio": 262.12,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 14.0,
+   "inicio": 264.12,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "24.mp4",
+   "desde": 7.0,
+   "inicio": 266.12,
+   "dur": 1.9,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "frase",
+   "texto": "la ley de amnistía",
+   "rojo": [
+    "amnistía"
+   ],
+   "amarillo": [],
+   "inicio": 268.02,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 118.0,
+   "inicio": 270.22,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 45.0,
+   "inicio": 272.22,
+   "dur": 2.6,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "25.mp4",
+   "desde": 7.0,
+   "inicio": 274.82,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 125.0,
+   "inicio": 276.82,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 18.0,
+   "inicio": 278.82,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 13.0,
+   "inicio": 280.82,
+   "dur": 1.26,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "frase",
+   "texto": "dice una cosa y hace la contraria",
+   "rojo": [
+    "contraria"
+   ],
+   "amarillo": [],
+   "inicio": 282.08,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 132.0,
+   "inicio": 284.88,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 48.0,
+   "inicio": 286.88,
+   "dur": 2.12,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "26.mp4",
+   "desde": 8.0,
+   "inicio": 289.0,
+   "dur": 2.0,
+   "encuadre": 1.25,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 2.0,
+   "inicio": 291.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 206.0,
+   "inicio": 293.6,
+   "dur": 0.62,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "frase",
+   "texto": "los escándalos",
+   "rojo": [
+    "escándalos"
+   ],
+   "amarillo": [],
+   "inicio": 294.22,
+   "dur": 1.8
+  },
+  {
+   "tipo": "clip",
+   "src": "27.mp4",
+   "desde": 2.0,
+   "inicio": 296.02,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 20.0,
+   "inicio": 298.02,
+   "dur": 2.42
+  },
+  {
+   "tipo": "foto",
+   "img": "abalos.jpg",
+   "nombre": "José Luis Ábalos",
+   "detalle": "exministro de Transportes",
+   "inicio": 300.44,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 114.0,
+   "inicio": 303.44,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "26.mp4",
+   "desde": 14.0,
+   "inicio": 305.44,
+   "dur": 2.0,
+   "encuadre": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 4.5,
+   "inicio": 307.44,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 217.0,
+   "inicio": 310.04,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "27.mp4",
+   "desde": 10.0,
+   "inicio": 312.04,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 22.5,
+   "inicio": 314.04,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 120.0,
+   "inicio": 316.64,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "26.mp4",
+   "desde": 20.0,
+   "inicio": 318.64,
+   "dur": 2.0,
+   "encuadre": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 25.0,
+   "inicio": 320.64,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 228.0,
+   "inicio": 323.24,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "27.mp4",
+   "desde": 18.0,
+   "inicio": 325.24,
+   "dur": 1.86
+  },
+  {
+   "tipo": "foto",
+   "img": "cerdan.jpg",
+   "nombre": "Santos Cerdán",
+   "detalle": "ex número 3 del PSOE",
+   "inicio": 327.1,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 27.5,
+   "inicio": 330.1,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 126.0,
+   "inicio": 332.7,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "26.mp4",
+   "desde": 26.0,
+   "inicio": 334.7,
+   "dur": 2.0,
+   "encuadre": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 30.0,
+   "inicio": 336.7,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 239.0,
+   "inicio": 339.3,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "27.mp4",
+   "desde": 26.0,
+   "inicio": 341.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 32.5,
+   "inicio": 343.3,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 132.0,
+   "inicio": 345.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "26.mp4",
+   "desde": 32.0,
+   "inicio": 347.9,
+   "dur": 2.0,
+   "encuadre": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 35.0,
+   "inicio": 349.9,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 250.0,
+   "inicio": 352.5,
+   "dur": 1.48,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿el jefe no se enteraba?",
+   "rojo": [
+    "no"
+   ],
+   "amarillo": [],
+   "inicio": 353.98,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 40.0,
+   "inicio": 356.38,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 38.0,
+   "inicio": 358.98,
+   "dur": 1.64
+  },
+  {
+   "tipo": "foto",
+   "img": "begona.jpg",
+   "nombre": "Begoña Gómez",
+   "detalle": "investigada por un juez",
+   "inicio": 360.62,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 261.0,
+   "inicio": 363.62,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 42.5,
+   "inicio": 365.62,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 41.0,
+   "inicio": 368.22,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 144.0,
+   "inicio": 370.82,
+   "dur": 1.42
+  },
+  {
+   "tipo": "frase",
+   "texto": "el fiscal general, condenado",
+   "rojo": [
+    "condenado"
+   ],
+   "amarillo": [],
+   "inicio": 372.24,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 45.0,
+   "inicio": 375.04,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 44.0,
+   "inicio": 377.64,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 272.0,
+   "inicio": 380.24,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 2.0,
+   "inicio": 382.24,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 47.0,
+   "inicio": 384.84,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 150.0,
+   "inicio": 387.44,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 20.0,
+   "inicio": 389.44,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 50.0,
+   "inicio": 392.04,
+   "dur": 2.86
+  },
+  {
+   "tipo": "frase",
+   "texto": "y la calle",
+   "rojo": [],
+   "amarillo": [
+    "calle"
+   ],
+   "inicio": 394.9,
+   "dur": 1.8
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 5.0,
+   "inicio": 396.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 84.0,
+   "inicio": 398.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 11.0,
+   "inicio": 400.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 89.0,
+   "inicio": 402.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 17.0,
+   "inicio": 404.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 94.0,
+   "inicio": 406.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 23.0,
+   "inicio": 408.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 99.0,
+   "inicio": 410.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 29.0,
+   "inicio": 412.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "19.mp4",
+   "desde": 104.0,
+   "inicio": 414.7,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "20.mp4",
+   "desde": 35.0,
+   "inicio": 416.7,
+   "dur": 1.3,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 100.0,
+   "inicio": 418.0,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 290.0,
+   "inicio": 420.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 105.0,
+   "inicio": 422.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 296.0,
+   "inicio": 424.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 110.0,
+   "inicio": 426.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "21.mp4",
+   "desde": 302.0,
+   "inicio": 428.0,
+   "dur": 1.0
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 5.0,
+   "inicio": 429.0,
+   "dur": 2.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 190.0,
+   "inicio": 431.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 10.0,
+   "inicio": 434.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 199.0,
+   "inicio": 437.4,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 15.0,
+   "inicio": 440.2,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 208.0,
+   "inicio": 443.0,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 20.0,
+   "inicio": 445.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 217.0,
+   "inicio": 448.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "13.mp4",
+   "desde": 25.0,
+   "inicio": 451.4,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 10.0,
+   "inicio": 454.0,
+   "dur": 1.63,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 2.0,
+   "inicio": 455.63,
+   "dur": 1.63,
+   "encuadre": 1.6
+  },
+  {
+   "tipo": "frase",
+   "texto": "Sánchez no cayó hoy",
+   "rojo": [
+    "no"
+   ],
+   "amarillo": [],
+   "inicio": 457.26,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 253.0,
+   "inicio": 459.26,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 123.0,
+   "inicio": 462.06,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 22.0,
+   "inicio": 464.06,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 5.0,
+   "inicio": 466.86,
+   "dur": 2.8,
+   "encuadre": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 262.0,
+   "inicio": 469.66,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 129.0,
+   "inicio": 472.46,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 34.0,
+   "inicio": 474.46,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 8.0,
+   "inicio": 477.26,
+   "dur": 2.8,
+   "encuadre": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 271.0,
+   "inicio": 480.06,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 135.0,
+   "inicio": 482.86,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 46.0,
+   "inicio": 484.86,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 11.0,
+   "inicio": 487.66,
+   "dur": 2.8,
+   "encuadre": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 280.0,
+   "inicio": 490.46,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 141.0,
+   "inicio": 493.26,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 58.0,
+   "inicio": 495.26,
+   "dur": 2.16
+  },
+  {
+   "tipo": "foto",
+   "img": "montero.jpg",
+   "nombre": "María Jesús Montero",
+   "detalle": "candidata en Andalucía",
+   "inicio": 497.42,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "09.mp4",
+   "desde": 14.0,
+   "inicio": 500.42,
+   "dur": 1.58,
+   "encuadre": 1.6
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 146.0,
+   "inicio": 502.0,
+   "dur": 2.0,
+   "encuadre": 1.15,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 162.0,
+   "inicio": 504.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 25.0,
+   "inicio": 506.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 307.0,
+   "inicio": 508.0,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 153.0,
+   "inicio": 510.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 305.0,
+   "inicio": 512.6,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 29.0,
+   "inicio": 514.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 316.0,
+   "inicio": 516.6,
+   "dur": 1.7
+  },
+  {
+   "tipo": "frase",
+   "texto": "el miedo a Vox",
+   "rojo": [
+    "Vox"
+   ],
+   "amarillo": [],
+   "inicio": 518.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 160.0,
+   "inicio": 520.3,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 168.0,
+   "inicio": 522.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 33.0,
+   "inicio": 524.3,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 325.0,
+   "inicio": 526.3,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 167.0,
+   "inicio": 528.9,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 316.0,
+   "inicio": 530.9,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 37.0,
+   "inicio": 532.9,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 334.0,
+   "inicio": 534.9,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 174.0,
+   "inicio": 537.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 174.0,
+   "inicio": 539.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 41.0,
+   "inicio": 541.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 343.0,
+   "inicio": 543.5,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 181.0,
+   "inicio": 546.1,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 327.0,
+   "inicio": 548.1,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 45.0,
+   "inicio": 550.1,
+   "dur": 1.66
+  },
+  {
+   "tipo": "frase",
+   "texto": "todo a una sola carta",
+   "rojo": [],
+   "amarillo": [
+    "carta"
+   ],
+   "inicio": 551.76,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 352.0,
+   "inicio": 553.96,
+   "dur": 2.6
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 188.0,
+   "inicio": 556.56,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 180.0,
+   "inicio": 558.56,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 49.0,
+   "inicio": 560.56,
+   "dur": 1.88
+  },
+  {
+   "tipo": "frase",
+   "texto": "esta vez no hubo milagro",
+   "rojo": [
+    "no"
+   ],
+   "amarillo": [],
+   "inicio": 562.44,
+   "dur": 1.8
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 153.0,
+   "inicio": 564.24,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 338.0,
+   "inicio": 566.24,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 159.0,
+   "inicio": 568.24,
+   "dur": 1.19,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 186.0,
+   "inicio": 569.43,
+   "dur": 1.19
+  },
+  {
+   "tipo": "frase",
+   "texto": "volveremos a gobernar antes de lo que creen",
+   "rojo": [],
+   "amarillo": [
+    "volveremos"
+   ],
+   "inicio": 570.62,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 165.0,
+   "inicio": 573.42,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 349.0,
+   "inicio": 575.42,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 171.0,
+   "inicio": 577.42,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 192.0,
+   "inicio": 579.42,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 177.0,
+   "inicio": 581.42,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "frase",
+   "texto": "no habló de irse. habló de volver",
+   "rojo": [
+    "irse."
+   ],
+   "amarillo": [
+    "volver"
+   ],
+   "inicio": 583.42,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 360.0,
+   "inicio": 585.62,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 183.0,
+   "inicio": 587.62,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 198.0,
+   "inicio": 589.62,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 189.0,
+   "inicio": 591.62,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "16.mp4",
+   "desde": 371.0,
+   "inicio": 593.62,
+   "dur": 2.0,
+   "encuadre": 1.3
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 195.0,
+   "inicio": 595.62,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "04.mp4",
+   "desde": 204.0,
+   "inicio": 597.62,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 201.0,
+   "inicio": 599.62,
+   "dur": 1.38,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 28.0,
+   "inicio": 601.0,
+   "dur": 2.0,
+   "encuadre": 1.2,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 26.0,
+   "inicio": 603.0,
+   "dur": 1.84
+  },
+  {
+   "tipo": "foto",
+   "img": "ayuso.jpg",
+   "nombre": "Isabel Díaz Ayuso",
+   "detalle": "celebra con Feijóo en Génova",
+   "inicio": 604.84,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 32.0,
+   "inicio": 607.64,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 30.0,
+   "inicio": 609.64,
+   "dur": 1.5
+  },
+  {
+   "tipo": "frase",
+   "texto": "hemos conseguido derribar el muro",
+   "rojo": [],
+   "amarillo": [
+    "muro"
+   ],
+   "inicio": 611.14,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 36.0,
+   "inicio": 613.54,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 34.0,
+   "inicio": 615.54,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 40.0,
+   "inicio": 617.54,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 38.0,
+   "inicio": 619.54,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "23.mp4",
+   "desde": 44.0,
+   "inicio": 621.54,
+   "dur": 1.46,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 53.0,
+   "inicio": 623.0,
+   "dur": 0.7,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿y qué viene ahora?",
+   "rojo": [],
+   "amarillo": [
+    "ahora?"
+   ],
+   "inicio": 623.7,
+   "dur": 1.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 202.0,
+   "inicio": 625.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 54.0,
+   "inicio": 627.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 57.0,
+   "inicio": 629.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 209.0,
+   "inicio": 631.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 58.0,
+   "inicio": 633.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 61.0,
+   "inicio": 635.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 216.0,
+   "inicio": 637.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 62.0,
+   "inicio": 639.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 65.0,
+   "inicio": 641.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 223.0,
+   "inicio": 643.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 66.0,
+   "inicio": 645.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 69.0,
+   "inicio": 647.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 230.0,
+   "inicio": 649.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 70.0,
+   "inicio": 651.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 73.0,
+   "inicio": 653.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 237.0,
+   "inicio": 655.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 74.0,
+   "inicio": 657.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 77.0,
+   "inicio": 659.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 244.0,
+   "inicio": 661.5,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "17.mp4",
+   "desde": 78.0,
+   "inicio": 663.5,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 81.0,
+   "inicio": 665.5,
+   "dur": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 251.0,
+   "inicio": 666.75,
+   "dur": 1.25,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 25.0,
+   "inicio": 668.0,
+   "dur": 2.8,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "27.mp4",
+   "desde": 42.0,
+   "inicio": 670.8,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 5.0,
+   "inicio": 672.8,
+   "dur": 2.28
+  },
+  {
+   "tipo": "frase",
+   "texto": "pierde también el escudo",
+   "rojo": [
+    "escudo"
+   ],
+   "amarillo": [],
+   "inicio": 675.08,
+   "dur": 2.2
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 370.0,
+   "inicio": 677.28,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 27.5,
+   "inicio": 680.08,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "26.mp4",
+   "desde": 44.0,
+   "inicio": 682.88,
+   "dur": 2.0,
+   "encuadre": 1.25
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 8.0,
+   "inicio": 684.88,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 379.0,
+   "inicio": 687.68,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "12.mp4",
+   "desde": 30.0,
+   "inicio": 690.48,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "27.mp4",
+   "desde": 50.0,
+   "inicio": 693.28,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 11.0,
+   "inicio": 695.28,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 388.0,
+   "inicio": 698.08,
+   "dur": 0.92
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 258.0,
+   "inicio": 699.0,
+   "dur": 2.0,
+   "encuadre": 1.15,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 51.0,
+   "inicio": 701.0,
+   "dur": 2.8,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 406.0,
+   "inicio": 703.8,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 265.0,
+   "inicio": 706.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 26.0,
+   "inicio": 708.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 415.0,
+   "inicio": 710.6,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 272.0,
+   "inicio": 713.4,
+   "dur": 1.46,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "foto",
+   "img": "yolanda.jpg",
+   "nombre": "Yolanda Díaz",
+   "detalle": "Sumar",
+   "inicio": 714.86,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 54.0,
+   "inicio": 717.86,
+   "dur": 2.8,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 424.0,
+   "inicio": 720.66,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 279.0,
+   "inicio": 723.46,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 30.0,
+   "inicio": 725.46,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 433.0,
+   "inicio": 727.46,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 286.0,
+   "inicio": 730.26,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 57.0,
+   "inicio": 732.26,
+   "dur": 2.8,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 442.0,
+   "inicio": 735.06,
+   "dur": 2.8
+  },
+  {
+   "tipo": "clip",
+   "src": "18.mp4",
+   "desde": 293.0,
+   "inicio": 737.86,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 34.0,
+   "inicio": 739.86,
+   "dur": 1.07,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 451.0,
+   "inicio": 740.93,
+   "dur": 1.07
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 85.0,
+   "inicio": 742.0,
+   "dur": 2.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 38.0,
+   "inicio": 744.0,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 17.0,
+   "inicio": 746.0,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 89.0,
+   "inicio": 748.0,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "10.mp4",
+   "desde": 63.0,
+   "inicio": 750.0,
+   "dur": 2.6,
+   "encuadre": 1.12
+  },
+  {
+   "tipo": "clip",
+   "src": "24.mp4",
+   "desde": 15.0,
+   "inicio": 752.6,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 93.0,
+   "inicio": 754.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 42.0,
+   "inicio": 756.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "25.mp4",
+   "desde": 15.0,
+   "inicio": 758.6,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 97.0,
+   "inicio": 760.6,
+   "dur": 2.0
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 46.0,
+   "inicio": 762.6,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "06.mp4",
+   "desde": 21.0,
+   "inicio": 764.6,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 101.0,
+   "inicio": 766.6,
+   "dur": 1.28
+  },
+  {
+   "tipo": "clip",
+   "src": "29.mp4",
+   "desde": 50.0,
+   "inicio": 767.88,
+   "dur": 1.28,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "frase",
+   "texto": "lo que lo mantuvo vivo lo terminó tumbando",
+   "rojo": [
+    "tumbando"
+   ],
+   "amarillo": [],
+   "inicio": 769.16,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "24.mp4",
+   "desde": 19.0,
+   "inicio": 772.16,
+   "dur": 2.0,
+   "encuadre": 1.2
+  },
+  {
+   "tipo": "clip",
+   "src": "30.mp4",
+   "desde": 105.0,
+   "inicio": 774.16,
+   "dur": 0.84
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 1.0,
+   "inicio": 775.0,
+   "dur": 3.0,
+   "encuadre": 1.34,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 82.0,
+   "inicio": 778.0,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 469.0,
+   "inicio": 781.0,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 4.0,
+   "inicio": 784.0,
+   "dur": 3.0,
+   "encuadre": 1.34
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 94.0,
+   "inicio": 787.0,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 10.0,
+   "inicio": 790.0,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "14.mp4",
+   "desde": 7.0,
+   "inicio": 793.0,
+   "dur": 3.0,
+   "encuadre": 1.34
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 37.0,
+   "inicio": 796.0,
+   "dur": 3.0,
+   "transicion": "flash"
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 213.0,
+   "inicio": 799.0,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 130.0,
+   "inicio": 801.0,
+   "dur": 2.74
+  },
+  {
+   "tipo": "frase",
+   "texto": "el voto de la gente",
+   "rojo": [],
+   "amarillo": [
+    "voto"
+   ],
+   "inicio": 803.74,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 17.0,
+   "inicio": 806.14,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 46.0,
+   "inicio": 809.14,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 219.0,
+   "inicio": 812.14,
+   "dur": 1.2,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "frase",
+   "texto": "¿el fin o el regreso?",
+   "rojo": [
+    "fin"
+   ],
+   "amarillo": [
+    "regreso?"
+   ],
+   "inicio": 813.34,
+   "dur": 2.4
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 142.0,
+   "inicio": 815.74,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "07.mp4",
+   "desde": 20.0,
+   "inicio": 818.74,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "03.mp4",
+   "desde": 55.0,
+   "inicio": 821.74,
+   "dur": 3.0
+  },
+  {
+   "tipo": "clip",
+   "src": "22.mp4",
+   "desde": 225.0,
+   "inicio": 824.74,
+   "dur": 2.0,
+   "encuadre": 1.15
+  },
+  {
+   "tipo": "clip",
+   "src": "08.mp4",
+   "desde": 154.0,
+   "inicio": 826.74,
+   "dur": 2.46
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "texto": "LA CAÍDA DE SÁNCHEZ",
+   "inicio": 0.3,
+   "dur": 1.8
+  },
+  {
+   "tipo": "cifra",
+   "texto": "8 AÑOS",
+   "inicio": 2.66,
+   "dur": 0.85,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "cifra",
+   "texto": "4 DERROTAS",
+   "inicio": 3.56,
+   "dur": 1.4,
+   "pos": "arriba-der",
+   "mayus": true,
+   "rojo": [
+    "DERROTAS"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "señalado por los tribunales",
+   "inicio": 7.12,
+   "dur": 1.8,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "todo se vino abajo",
+   "inicio": 15.64,
+   "dur": 1.4,
+   "pos": "abajo-izq",
+   "rojo": [
+    "abajo"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "quiénes lo arrastraron",
+   "inicio": 33.2,
+   "dur": 1.8,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "un detalle del discurso",
+   "inicio": 40.66,
+   "dur": 2.0,
+   "pos": "abajo",
+   "amarillo": [
+    "discurso"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "32,5%",
+   "inicio": 56.42,
+   "dur": 1.6,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "barras",
+   "titulo": "escaños 29-N",
+   "items": [
+    {
+     "etiqueta": "PP",
+     "valor": 132,
+     "destacar": true
+    },
+    {
+     "etiqueta": "PSOE",
+     "valor": 116
+    },
+    {
+     "etiqueta": "Vox",
+     "valor": 52
+    },
+    {
+     "etiqueta": "Sumar",
+     "valor": 10
+    }
+   ],
+   "inicio": 61.96,
+   "dur": 6.5,
+   "pos": "izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "31 → 10",
+   "inicio": 70.56,
+   "dur": 1.8,
+   "pos": "arriba-der",
+   "rojo": [
+    "10"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Podemos desaparece",
+   "inicio": 73.56,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "rojo": [
+    "desaparece"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "PP + VOX: 185",
+   "inicio": 76.14,
+   "dur": 2.0,
+   "pos": "centro",
+   "mayus": true
+  },
+  {
+   "tipo": "contador",
+   "valor": 176,
+   "inicio": 79.72,
+   "dur": 2.0,
+   "pos": "arriba-der",
+   "etiqueta": "mayoría absoluta"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "sin pedirle permiso a nadie",
+   "inicio": 88.04,
+   "dur": 2.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "contador",
+   "valor": 80,
+   "inicio": 90.94,
+   "dur": 2.0,
+   "pos": "arriba-izq",
+   "sufijo": "%",
+   "etiqueta": "participación"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "votó para cambiar de gobierno",
+   "inicio": 100.68,
+   "dur": 2.0,
+   "pos": "abajo",
+   "amarillo": [
+    "cambiar"
+   ]
+  },
+  {
+   "tipo": "linea_tiempo",
+   "hitos": [
+    {
+     "anio": "2014",
+     "texto": "gana las primarias"
+    },
+    {
+     "anio": "2016",
+     "texto": "su partido lo echa"
+    },
+    {
+     "anio": "2017",
+     "texto": "vuelve y gana"
+    },
+    {
+     "anio": "2018",
+     "texto": "presidente",
+     "destacar": true
+    }
+   ],
+   "inicio": 123.2,
+   "dur": 5.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "pueblo por pueblo",
+   "inicio": 143.34,
+   "dur": 1.8,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "moción de censura",
+   "inicio": 171.12,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "amarillo": [
+    "censura"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "sin ganar unas elecciones",
+   "inicio": 178.8,
+   "dur": 2.0,
+   "pos": "abajo",
+   "rojo": [
+    "sin"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "pandemia",
+   "inicio": 196.52,
+   "dur": 1.4,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "inflación",
+   "inicio": 200.82,
+   "dur": 1.4,
+   "pos": "arriba-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "¿amor o teatro?",
+   "inicio": 234.12,
+   "dur": 2.0,
+   "pos": "abajo",
+   "rojo": [
+    "teatro?"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "perdió, pero gobernó",
+   "inicio": 245.6,
+   "dur": 2.0,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "una línea roja",
+   "inicio": 275.72,
+   "dur": 1.8,
+   "pos": "abajo",
+   "rojo": [
+    "roja"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "comisiones en mascarillas",
+   "inicio": 308.46,
+   "dur": 2.0,
+   "pos": "abajo-der",
+   "rojo": [
+    "mascarillas"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "prisión provisional",
+   "inicio": 324.66,
+   "dur": 1.8,
+   "pos": "abajo",
+   "rojo": [
+    "prisión"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Guardia Civil",
+   "inicio": 334.24,
+   "dur": 1.6,
+   "pos": "arriba-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "pidió perdón en público",
+   "inicio": 341.84,
+   "dur": 1.8,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "su hermano, a juicio",
+   "inicio": 366.36,
+   "dur": 1.8,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "nunca antes visto",
+   "inicio": 381.94,
+   "dur": 1.8,
+   "pos": "abajo",
+   "rojo": [
+    "nunca"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "+200 MUERTOS",
+   "inicio": 403.9,
+   "dur": 1.8,
+   "pos": "arriba-der",
+   "mayus": true,
+   "rojo": [
+    "MUERTOS"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "barro, insultos y empujones",
+   "inicio": 410.94,
+   "dur": 2.2,
+   "pos": "abajo",
+   "rojo": [
+    "barro,"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "el gran apagón",
+   "inicio": 420.7,
+   "dur": 1.8,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "US$1.100 / mes",
+   "inicio": 434.04,
+   "dur": 2.4,
+   "pos": "arriba-der",
+   "tema": "verde"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "trabajar para pagar un techo",
+   "inicio": 446.94,
+   "dur": 2.2,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "linea_tiempo",
+   "hitos": [
+    {
+     "anio": "dic 2025",
+     "texto": "Extremadura"
+    },
+    {
+     "anio": "feb 2026",
+     "texto": "Aragón"
+    },
+    {
+     "anio": "mar 2026",
+     "texto": "Castilla y León"
+    },
+    {
+     "anio": "may 2026",
+     "texto": "Andalucía",
+     "destacar": true
+    }
+   ],
+   "inicio": 465.86,
+   "dur": 9.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "28 DIPUTADOS",
+   "inicio": 492.18,
+   "dur": 1.8,
+   "pos": "arriba-der",
+   "mayus": true,
+   "rojo": [
+    "28"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "texto": "4 DERROTAS",
+   "inicio": 502.18,
+   "dur": 1.6,
+   "pos": "arriba-izq",
+   "mayus": true,
+   "rojo": [
+    "DERROTAS"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Junts rompió con él",
+   "inicio": 528.7,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "rojo": [
+    "rompió"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "vivienda: bloqueada",
+   "inicio": 542.7,
+   "dur": 1.8,
+   "pos": "abajo",
+   "rojo": [
+    "bloqueada"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "sin presupuestos, sin mayoría",
+   "inicio": 545.02,
+   "dur": 2.0,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "29-N",
+   "inicio": 557.04,
+   "dur": 1.6,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "estaremos siempre enfrente",
+   "inicio": 574.1,
+   "dur": 2.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "un nuevo principio",
+   "inicio": 577.84,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "amarillo": [
+    "principio"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "seguirá hasta mayo",
+   "inicio": 595.36,
+   "dur": 2.0,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "VOX: 52",
+   "inicio": 633.36,
+   "dur": 1.8,
+   "pos": "arriba-der",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "inmigración, autonomías, economía",
+   "inicio": 639.9,
+   "dur": 2.4,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "cifra",
+   "texto": "23 DE DICIEMBRE",
+   "inicio": 645.04,
+   "dur": 2.0,
+   "pos": "arriba-izq",
+   "mayus": true
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "antes de terminar el invierno",
+   "inicio": 657.74,
+   "dur": 2.0,
+   "pos": "abajo-der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "las cuentas empiezan a cobrarse",
+   "inicio": 693.48,
+   "dur": 2.2,
+   "pos": "abajo",
+   "rojo": [
+    "cobrarse"
+   ]
+  },
+  {
+   "tipo": "barras",
+   "titulo": "la izquierda se desploma",
+   "items": [
+    {
+     "etiqueta": "Sumar 2023",
+     "valor": 31
+    },
+    {
+     "etiqueta": "Sumar 2026",
+     "valor": 10,
+     "destacar": true
+    },
+    {
+     "etiqueta": "Podemos 2026",
+     "valor": 0
+    }
+   ],
+   "inicio": 713.74,
+   "dur": 1.1,
+   "pos": "der"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "ya no tenía con quién sumar",
+   "inicio": 739.04,
+   "dur": 2.0,
+   "pos": "abajo",
+   "rojo": [
+    "no"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "la llave del gobierno",
+   "inicio": 749.12,
+   "dur": 1.8,
+   "pos": "abajo-der",
+   "amarillo": [
+    "llave"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "más gasolina a la derecha",
+   "inicio": 765.92,
+   "dur": 2.0,
+   "pos": "abajo"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "la izquierda europea, sola",
+   "inicio": 785.36,
+   "dur": 2.0,
+   "pos": "abajo-izq"
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "corrupción y promesas rotas",
+   "inicio": 792.04,
+   "dur": 2.2,
+   "pos": "abajo",
+   "rojo": [
+    "rotas"
+   ]
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "¿el final de una era?",
+   "inicio": 811.6,
+   "dur": 1.72,
+   "pos": "abajo-der",
+   "rojo": [
+    "final"
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "inicio": 0,
+   "dur": 47,
+   "desde": 250,
+   "volumen": 0.24,
+   "volumen_fin": 0.16,
+   "fade_in": 0.2,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 46,
+   "dur": 74,
+   "desde": 0,
+   "volumen": 0.1,
+   "volumen_fin": 0.11,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 119,
+   "dur": 77,
+   "desde": 140,
+   "volumen": 0.09,
+   "volumen_fin": 0.1,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 195,
+   "dur": 94,
+   "desde": 200,
+   "volumen": 0.1,
+   "volumen_fin": 0.12,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 288,
+   "dur": 109,
+   "desde": 262,
+   "volumen": 0.14,
+   "volumen_fin": 0.18,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 396,
+   "dur": 59,
+   "desde": 60,
+   "volumen": 0.12,
+   "volumen_fin": 0.12,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 454,
+   "dur": 111,
+   "desde": 140,
+   "volumen": 0.11,
+   "volumen_fin": 0.15,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 564,
+   "dur": 59,
+   "desde": 0,
+   "volumen": 0.08,
+   "volumen_fin": 0.08,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 622,
+   "dur": 77,
+   "desde": 300,
+   "volumen": 0.13,
+   "volumen_fin": 0.15,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 698,
+   "dur": 99,
+   "desde": 150,
+   "volumen": 0.1,
+   "volumen_fin": 0.11,
+   "fade_in": 1.0,
+   "fade_out": 1.0
+  },
+  {
+   "inicio": 796,
+   "dur": 33.2,
+   "desde": 338,
+   "volumen": 0.14,
+   "volumen_fin": 0.14,
+   "fade_in": 1.0,
+   "fade_out": 2.0
+  }
+ ],
+ "sonidos": [
+  {
+   "tipo": "whoosh",
+   "inicio": 0,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 3.9,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 9.1,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 46.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "pop",
+   "inicio": 61.96,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "tic",
+   "inicio": 79.72,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "tic",
+   "inicio": 90.94,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 101.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "tic",
+   "inicio": 123.5,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 123.75,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 124.0,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 124.25,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 191.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 238.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 288.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "glitch",
+   "inicio": 324.66,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "riser",
+   "inicio": 359.02,
+   "volumen": 0.3
+  },
+  {
+   "tipo": "boom",
+   "inicio": 377.12,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 417.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "dinero",
+   "inicio": 434.04,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 453.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "tic",
+   "inicio": 466.16,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 466.41,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 466.66,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "tic",
+   "inicio": 466.91,
+   "volumen": 0.35
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 501.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "impacto",
+   "inicio": 562.44,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "riser",
+   "inicio": 568.62,
+   "volumen": 0.3
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 600.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 622.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 667.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 698.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "pop",
+   "inicio": 713.74,
+   "volumen": 0.5
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 741.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 774.75,
+   "volumen": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "inicio": 795.75,
+   "volumen": 0.4
+  }
+ ]
+}

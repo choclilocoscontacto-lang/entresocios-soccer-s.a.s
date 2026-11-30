@@ -1,0 +1,9 @@
+TITULO: El pueblo contra Rockstar Games (GTA 6 está fracasando)
+REFERENCIA: V1ceDaily101 "The People vs. Rockstar Games (GTA 6 is failing)" 315k / 957 subs (pg1lKbHuqyk), miniatura en referencia_miniatura.jpg
+
+MINIATURA (misma composición, en español). No se puede calcar 1:1: la foto es del juicio real de O.J. Simpson (foto de prensa con derechos, persona real) y lleva el logo de Rockstar (marca, prohibido en nuestras miniaturas).
+PROMPT FLOW (16:9):
+Hyper-realistic GTA-style 3D render of a 1990s American courtroom, grainy TV-broadcast look, warm wood paneling, crowd of spectators in suits in the background. Center: a defendant in a dark navy suit, white shirt and patterned tie raising both hands to the camera wearing black leather gloves, flanked by two sheriff's deputies in tan uniforms. The defendant's face is completely hidden behind a big flat orange rounded square with a white question mark "?" (no logo, no letters). Left, at shoulder height: a salmon-red circle badge with black number "4.9". Right, next to the gloved hand: a tilted yellow sticker with bold black text "WOKE". Bottom third: huge condensed bold orange text "EL PUEBLO" followed by small orange "vs." on a dark gradient. Leave the bottom-right corner free for the video duration. No real people, no Rockstar logo, no watermarks.
+
+FUENTES: take2games.com (3.790 M) · Shacknews/GameSpot (relación: 4 niveles; según Shacknews no es obligatoria) · Forbes/Notebookcheck (review bombing) · Bloomberg 2022 (cambio cultural) · Dan Houser salió en 2020, Benzies 2016 · Saints Row 2022 → Volition cerró 2023 · Concord retirado 2024.
+SIN CONFIRMAR (dicho como "según jugadores/reportes"): nominación antes del lanzamiento, 30 fps, robo de autos bloqueado, avión de goma, zonas restringidas.
