@@ -32,6 +32,7 @@ RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "plantillas"))
 import reels_assets as A  # noqa: E402
 import reels_kit as K  # noqa: E402  (registra persona, fondos y pilas)
+import reels_futbol  # noqa: E402,F401  (futbolista, entrenador, estadio)
 
 SONIDOS = RAIZ / "sonidos"
 MUSICA_DEF = RAIZ / "proyectos/futbol/barca-villa-raphinha/musica/musica.mp3"
@@ -137,6 +138,26 @@ html,body{margin:0;background:#000}
 .vs .op{width:370px;height:400px;border-radius:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(0,0,0,.45);border:8px solid #fff}
 .vs .op i{font-style:normal;font-size:170px}.vs .op b{font-size:56px;color:#fff;margin-top:10px;text-align:center}.vs .op small{font-size:34px;color:#fff;opacity:.85;font-family:"Segoe UI"}
 .vs .x{font-size:90px;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill}
+.tabla{position:absolute;left:90px;right:90px;background:rgba(10,10,14,.92);border:3px solid #333;border-radius:24px;padding:22px 26px;box-shadow:0 30px 60px rgba(0,0,0,.7)}
+.tabla .tit{font:900 44px "Arial Black";color:#fff;letter-spacing:3px;margin-bottom:12px;text-align:center}
+.tabla .fila{display:flex;align-items:center;gap:22px;height:92px;padding:0 20px;border-radius:14px;color:#cfcfd6;font:700 46px "Segoe UI",Arial}
+.tabla .fila span{width:60px;text-align:right;color:#888}.tabla .fila img,.tabla .fila i{width:62px;height:62px;object-fit:contain}
+.tabla .fila i{border-radius:50%;background:#2a2a33}.tabla .fila b{flex:1}.tabla .fila em{font-style:normal;color:#fff}
+.tabla .roja span{color:#e8213a}.tabla .dest{background:#c8102e;color:#fff;box-shadow:0 0 40px rgba(200,16,46,.8)}.tabla .dest span{color:#fff}
+.cierre{position:absolute;left:0;right:0;top:330px;display:flex;flex-direction:column;align-items:center}
+.cierre .yt{width:900px;background:#0f0f0f;border-radius:28px;overflow:hidden;box-shadow:0 0 60px rgba(255,255,255,.12),0 30px 60px rgba(0,0,0,.8);border:3px solid #2a2a2a}
+.cierre .mini{position:relative}.cierre .mini img{width:100%;display:block}
+.cierre .dur{position:absolute;right:16px;top:16px;background:#ffd23f;color:#111;font:900 40px "Arial Black";padding:4px 16px;border-radius:10px;transform:rotate(4deg)}
+.cierre .canal{display:flex;align-items:center;gap:20px;padding:20px 26px;color:#fff;font:800 50px "Segoe UI"}
+.cierre .canal .logo{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid #e8213a}
+.cierre .canal i{width:60px;height:60px;border-radius:50%;background:#e8213a;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900}
+.cierre .canal small{color:#aaa;font-size:28px;margin-left:auto}
+.cierre .com{margin-top:60px;text-align:center;font:900 112px/1.05 "Arial Black";color:#fff;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.8)}
+.cierre .com em{display:inline-block;font-style:normal;color:#ff2d46;text-shadow:0 6px 0 #000,0 0 40px rgba(255,45,70,.7)}
+.cierre .flecha{font-size:80px;color:#fff;margin-top:6px}
+.cierre .sus{position:relative;margin-top:30px}.cierre .sus span{display:inline-block;background:#e8213a;color:#fff;font:800 48px "Segoe UI";padding:18px 50px;border-radius:60px}
+.cierre .mano{position:absolute;right:-50px;bottom:-70px;font-size:90px}
+.sello{position:absolute;font-size:96px;color:#e8213a;border:10px solid #e8213a;padding:6px 30px;font-family:Impact,"Arial Black";transform:rotate(-10deg);letter-spacing:4px}
 .burst{position:absolute;font-size:130px;color:#fff;font-family:Impact,"Arial Black";-webkit-text-stroke:16px #111;paint-order:stroke fill;transform:rotate(-8deg)}
 .burst::before{content:"";position:absolute;inset:-60px -80px;background:#ffd23f;z-index:-1;
   clip-path:polygon(50% 0,61% 30%,95% 12%,74% 42%,100% 55%,70% 64%,82% 98%,52% 76%,25% 100%,32% 66%,0 70%,24% 48%,4% 20%,38% 32%)}
@@ -148,11 +169,12 @@ html,body{margin:0;background:#000}
 .pila{position:absolute;transform:translateX(-50%);text-align:center;line-height:1}.pila .fila{white-space:nowrap}
 .pila .num{font-size:96px;color:#fff;-webkit-text-stroke:12px #111;paint-order:stroke fill;margin:8px 0}
 .pila .eti{display:inline-block;font-size:34px;color:#111;background:#ffd23f;border-radius:12px;padding:6px 16px;font-family:"Segoe UI";font-weight:800}
-.etiqueta{position:absolute;transform:translateX(-50%);font-size:52px;color:#111;border-radius:18px;padding:12px 26px;box-shadow:0 10px 24px rgba(0,0,0,.4);white-space:nowrap}
+.etiqueta{position:absolute;transform:translateX(-50%);font-size:72px;font-weight:900;font-family:"Arial Black";color:#111;border-radius:18px;padding:12px 26px;box-shadow:0 10px 24px rgba(0,0,0,.4);white-space:nowrap}
 .curva{position:absolute;left:40px;width:1000px;height:800px}
 .emoji{line-height:1;text-align:center}
 .sub.arriba{top:250px;font-size:66px;text-transform:none;-webkit-text-stroke:0;color:#cfd3dc;font-family:"Segoe UI",Arial;font-weight:600;text-shadow:0 4px 14px rgba(0,0,0,.8)}
-.sub.arriba span.k{color:#fff;font-weight:900}
+.sub.arriba{color:#8d93a0}
+.sub.arriba span.k{font-weight:900}
 #hud .caja{background:rgba(15,15,25,.85);border:5px solid #fff;border-radius:22px;padding:6px 20px;color:#fff;display:flex;align-items:center;gap:14px}
 #hud .dias{font-size:30px}#hud .dias b{font-size:58px;margin-left:6px}
 #hud .barra{flex-direction:column;align-items:stretch;gap:4px}
@@ -171,6 +193,46 @@ def tarjeta_html(c, tid):
     if t == "foto":
         return (f'<div id="{tid}" class="foto" style="left:{c.get("x", 70)}px;top:{c.get("y", 300)}px;transform:rotate({c.get("giro", -7)}deg)">'
                 f'{A.avatar_sara()}<div>{esc(c.get("texto", ""))}</div></div>')
+    if t == "imagen":  # polaroid con foto real (ruta local, va incrustada)
+        import base64, mimetypes
+        src = RAIZ / c["src"]
+        uri = f'data:{mimetypes.guess_type(src.name)[0]};base64,' + base64.b64encode(src.read_bytes()).decode()
+        w = c.get("w", 560)
+        if c.get("marco") is False:  # escudo/logo completo, sin polaroid
+            return (f'<img id="{tid}" src="{uri}" style="position:absolute;width:{w}px;left:{c.get("x", 540) - w // 2}px;top:{c.get("y", 520)}px;'
+                    f'filter:drop-shadow(0 0 30px {c.get("halo", "rgba(255,255,255,.35)")}) drop-shadow(0 20px 20px rgba(0,0,0,.7))">')
+        return (f'<div id="{tid}" class="foto" style="width:{w}px;left:{c.get("x", 540) - w // 2}px;top:{c.get("y", 520)}px;'
+                f'transform:rotate({c.get("giro", -3)}deg);background:#f3ead8;filter:{c.get("filtro", "none")}">'
+                f'<img src="{uri}" style="width:100%;display:block;background:{c.get("fondo_img", "#1b1b1b")}"><div>{esc(c.get("texto", ""))}</div></div>')
+    if t == "jugador":  # recorte PNG sin marco, grande, con sombra y halo
+        import base64
+        src = RAIZ / c["src"]
+        h = c.get("h", 1000)
+        return (f'<img id="{tid}" src="data:image/png;base64,{base64.b64encode(src.read_bytes()).decode()}" style="position:absolute;height:{h}px;'
+                f'left:{c.get("x", 540)}px;top:{c.get("y", 1900 - h)}px;transform:translateX(-50%){" scaleX(-1)" if c.get("espejo") else ""};'
+                f'filter:drop-shadow(0 0 40px {c.get("halo", "rgba(200,16,46,.7)")}) drop-shadow(0 30px 30px rgba(0,0,0,.8))">')
+    if t == "tabla":  # tabla de liga: filas [pos, nombre, pts, escudo|None, destacada]
+        import base64
+        filas = []
+        for f in c["filas"]:
+            pos, nom, pts = f[0], f[1], f[2]
+            esc_ = f[3] if len(f) > 3 else None
+            dest = len(f) > 4 and f[4]
+            ico = (f'<img src="data:image/png;base64,{base64.b64encode((RAIZ / "escudos" / (esc_ + ".png")).read_bytes()).decode()}">'
+                   if esc_ else '<i></i>')
+            filas.append(f'<div class="fila{" dest" if dest else ""}{" roja" if pos >= c.get("zona", 18) else ""}"><span>{pos}</span>{ico}'
+                         f'<b>{esc(nom)}</b><em>{pts}</em></div>')
+        return (f'<div id="{tid}" class="tabla" style="top:{c.get("y", 420)}px"><div class="tit">{esc(c.get("titulo", "PREMIER LEAGUE"))}</div>'
+                + "".join(filas) + "</div>")
+    if t == "cierre":  # miniatura del largo en tarjeta YouTube + COMENTA «PALABRA» + suscribirse
+        import base64
+        mini = "data:image/jpeg;base64," + base64.b64encode((RAIZ / c["miniatura"]).read_bytes()).decode()
+        return (f'<div id="{tid}" class="cierre"><div class="yt"><div class="mini"><img src="{mini}"><span class="dur">{esc(c.get("dur", ""))}</span></div>'
+                f'<div class="canal">{logo_canal(c)}<b>{esc(c.get("canal", ""))}</b><small>Video completo</small></div></div>'
+                f'<div class="com">COMENTA<br><em>«{esc(c["palabra"])}»</em></div><div class="flecha">▼</div>'
+                f'<div class="sus"><span>Suscribirse</span><div class="mano">👆</div></div></div>')
+    if t == "sello":
+        return (f'<div id="{tid}" class="sello" style="left:{c.get("x", 300)}px;top:{c.get("y", 1250)}px">{esc(c["texto"])}</div>')
     if t == "cartel":
         return f'<div id="{tid}" class="cartel"><b>{esc(c.get("titulo", ""))}</b><span>{esc(c.get("texto", ""))}</span></div>'
     if t == "vs":
@@ -198,6 +260,29 @@ def tarjeta_html(c, tid):
     raise SystemExit(f"Tarjeta desconocida: {t}")
 
 
+def logo_canal(c):
+    """Avatar del canal (logos/x.jpg) redondo; si no hay, la inicial."""
+    import base64
+    if c.get("logo") and (RAIZ / c["logo"]).exists():
+        f = RAIZ / c["logo"]
+        return f'<img class="logo" src="data:image/jpeg;base64,{base64.b64encode(f.read_bytes()).decode()}">'
+    return f'<i>{esc(c.get("canal", "?")[:1])}</i>'
+
+
+def puntuar(pal, texto):
+    """Devuelve las palabras de la voz con la ortografía y puntuación del guion (edge-tts las da sin signos)."""
+    toks, j, out = texto.split(), 0, []
+    for p0, p1, w in pal:
+        n = norm(w)
+        for k in range(j, min(j + 4, len(toks))):
+            nt = norm(toks[k])
+            if nt and (nt == n or nt.startswith(n) or n.startswith(nt)):
+                w, j = toks[k], k + 1
+                break
+        out.append([p0, p1, w])
+    return out
+
+
 def grupos_sub(palabras, max_pal=3, max_chars=15):
     gs, cur = [], []
     for p in palabras:
@@ -218,10 +303,10 @@ def construir_html(g, voz, total):
         capas = [A.fondo(e.get("fondo", "negro"))]
         for k, pj in enumerate(e.get("personajes", [])):
             f = A.PERSONAJES[pj["id"]]
-            svg = f(**{k2: v for k2, v in pj.items() if k2 not in ("id", "x", "y", "esc", "entra")})
+            svg = f(**{k2: v for k2, v in pj.items() if k2 not in ("id", "x", "y", "esc", "entra", "silueta")})
             w = int(580 * pj.get("esc", 1))
             x = pj.get("x", 540) - w // 2
-            capas.append(f'<div id="{sid}p{k}" class="pj" style="left:{x}px;top:{pj.get("y", 1740) - int(w * 900 / 420)}px;width:{w}px">{svg}</div>')
+            capas.append(f'<div id="{sid}p{k}" class="pj" style="left:{x}px;top:{pj.get("y", 1740) - int(w * 900 / 420)}px;width:{w}px{";filter:brightness(0) drop-shadow(0 0 30px #e8213a)" if pj.get("silueta") else ""}">{svg}</div>')
             js.append(f"tl.to('#{sid}p{k}',{{scaleY:1.025,duration:.55,yoyo:true,repeat:{max(1, int(d / .55))},ease:'sine.inOut'}},{t0:.3f});")
             if 'class="mosca"' in svg:
                 js.append(f"gsap.utils.toArray('#{sid}p{k} .mosca').forEach((m,j)=>tl.to(m,{{x:'+='+(18+j*6),y:'-='+(12+j*4),duration:.18+j*.03,yoyo:true,repeat:{max(1, int(d / .2))},ease:'sine.inOut'}},{t0:.3f}));")
@@ -243,8 +328,19 @@ def construir_html(g, voz, total):
             tarj.append(tarjeta_html(c, tid))
             tc = tiempo_palabra(pal, c["en"], t0 + .1) if "en" in c else t0 + float(c.get("t", .1))
             anim = {"notif": "y:-260,opacity:0", "vs": "scale:.3,opacity:0", "foto": "scale:0,rotation:25",
-                    "burst": "scale:0", "cartel": "scale:.5,opacity:0", "bocadillo": "scale:0,opacity:0", "contador": "scale:.4,opacity:0", "pila": "opacity:0", "etiqueta": "scale:0", "curva": "opacity:0"}[c["tipo"]]
+                    "burst": "scale:0", "cartel": "scale:.5,opacity:0", "bocadillo": "scale:0,opacity:0", "contador": "scale:.4,opacity:0", "pila": "opacity:0", "etiqueta": "scale:0", "curva": "opacity:0", "imagen": "scale:.6,opacity:0,rotation:-12", "jugador": "x:'+=700',opacity:0", "tabla": "y:200,opacity:0", "sello": "scale:2.4,opacity:0", "cierre": "y:300,opacity:0"}[c["tipo"]]
             js.append(f"tl.from('#{tid}',{{{anim},duration:.32,ease:'back.out(2)'}},{tc:.3f});")
+            if c["tipo"] == "cierre":
+                js.append(f"tl.from('#{tid} .com',{{scale:.3,opacity:0,duration:.35,ease:'back.out(2.2)'}},{tc + .5:.3f});")
+                js.append(f"tl.to('#{tid} .com em',{{scale:1.08,duration:.3,yoyo:true,repeat:9,ease:'sine.inOut'}},{tc + .9:.3f});")
+                js.append(f"tl.to('#{tid} .flecha',{{y:24,duration:.3,yoyo:true,repeat:11,ease:'sine.inOut'}},{tc + .6:.3f});")
+                js.append(f"tl.from('#{tid} .sus',{{y:120,opacity:0,duration:.3}},{tc + 1.2:.3f});")
+                js.append(f"tl.from('#{tid} .mano',{{x:160,y:160,opacity:0,duration:.4}},{tc + 1.6:.3f});")
+                js.append(f"tl.to('#{tid} .sus span',{{background:'#3a3a3a',duration:.1}},{tc + 2.05:.3f});")
+                js.append(f"tl.call(()=>{{document.querySelector('#{tid} .sus span').textContent='Suscrito ✓'}},null,{tc + 2.05:.3f});")
+            if c["tipo"] == "tabla":
+                js.append(f"tl.from('#{tid} .fila',{{x:-500,opacity:0,duration:.22,stagger:.07,ease:'power3.out'}},{tc + .1:.3f});")
+                js.append(f"tl.to('#{tid} .dest',{{scale:1.07,duration:.25,yoyo:true,repeat:5,ease:'sine.inOut'}},{tc + .6:.3f});")
             if c["tipo"] == "pila":
                 js.append(f"tl.from('#{tid} .fila',{{scaleY:0,opacity:0,transformOrigin:'50% 100%',duration:.12,stagger:{min(.12, d * .5 / max(1, c['n'] // 8)):.3f},ease:'back.out(2)'}},{tc:.3f});")
                 js.append(f"(()=>{{const el=document.querySelector('#{tid} .num'),o={{v:0}};tl.to(o,{{v:{c.get('num', c['n'])},duration:{min(1.5, d * .7):.2f},ease:'power1.out',onUpdate:()=>el.textContent=Math.round(o.v).toLocaleString('es-ES')}},{tc:.3f});}})();")
@@ -267,12 +363,14 @@ def construir_html(g, voz, total):
         amar = {norm(w) for w in e.get("resalta", [])}
         rojo = {norm(w) for w in e.get("rojo", [])}
         arriba = g.get("subs") == "arriba"
+        pal = puntuar(pal, e["texto"])
         gs = grupos_sub(pal, 4 if arriba else 3, 24 if arriba else 15)
         for k, gr in enumerate(gs):
             a = gr[0][0]
             b = gs[k + 1][0][0] if k + 1 < len(gs) else t0 + d
             if arriba:
-                spans = "".join(f'<span class="{"k" if (norm(w) in amar or norm(w) in rojo or re.search(r"[0-9]", w)) else ""}">{esc(w)}</span>' for _, _, w in gr)
+                spans = "".join(f'<span id="{sid}s{k}w{j}" class="{"k" if (norm(w) in amar or norm(w) in rojo or re.search(r"[0-9]", w)) else ""}">{esc(w)}</span>' for j, (_, _, w) in enumerate(gr))
+                js.extend(f"tl.to('#{sid}s{k}w{j}',{{color:'#ffffff',duration:.06}},{w0:.3f});" for j, (w0, _, _) in enumerate(gr))
             else:
                 spans = "".join(
                     f'<span style="color:{ROJO if norm(w) in rojo else AMARILLO if (norm(w) in amar or re.search(r"[0-9]", w)) else "#fff"}">{esc(w)}</span>'

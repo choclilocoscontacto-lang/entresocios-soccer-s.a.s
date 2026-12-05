@@ -1,0 +1,14 @@
+name = "instagram-dm"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["0 9 * * 1"]   # lunes: renovar token
+
+[vars]
+VERIFY_TOKEN = "reels-comenta-7f3k9"
+
+# Lo completa el paso de instalación (npx wrangler kv namespace create KV):
+# [[kv_namespaces]]
+# binding = "KV"
+# id = "..."

@@ -176,3 +176,17 @@ def guitarra():
 
 PERSONAJES = {"leo": personaje_leo, "voz": lambda **k: personaje_voz()}
 PROPS = {"guitarra": guitarra}
+
+
+def _foco(color):
+    """Fondo oscuro con foco cenital de color (estilo reels 'Comenta la palabra')."""
+    def f():
+        return (f'<defs><radialGradient id="gf{color[1:]}" cx=".5" cy=".42" r=".62"><stop offset="0" stop-color="{color}" stop-opacity=".55"/>'
+                f'<stop offset=".55" stop-color="{color}" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>'
+                f'<linearGradient id="hz{color[1:]}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{color}" stop-opacity=".35"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></linearGradient></defs>'
+                f'<rect width="{W}" height="{H}" fill="#07070a"/><rect width="{W}" height="{H}" fill="url(#gf{color[1:]})"/>'
+                f'<polygon points="{W*.38},0 {W*.62},0 {W*.86},{H*.78} {W*.14},{H*.78}" fill="url(#hz{color[1:]})"/>')
+    return f
+
+
+FONDOS.update({"foco_rojo": _foco("#c8102e"), "foco_ambar": _foco("#d99a2b"), "foco_verde": _foco("#1fbf5a"), "foco_azul": _foco("#2b6fd9")})

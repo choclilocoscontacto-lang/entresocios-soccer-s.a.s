@@ -1,0 +1,22 @@
+{"voz": "es-MX-JorgeNeural", "rate": "+8%", "subs": "arriba", "volumen_musica": 0.08,
+ "musica": "proyectos/futbol/united-descenso/musica/musica.mp3",
+ "escenas": [
+  {"texto": "El Manchester United se puede ir a segunda división.", "fondo": "foco_rojo", "camara": "zoom_in", "sfx": "whoosh",
+   "resalta": ["United"], "rojo": ["segunda"],
+   "tarjetas": [{"tipo": "jugador", "src": "proyectos/reels/united-descenso/img/Luke_Shaw.png", "h": 1250, "x": 700, "t": 0.05},
+                {"tipo": "imagen", "src": "escudos/mun.png", "w": 330, "x": 270, "y": 360, "giro": -8, "en": "Manchester"},
+                {"tipo": "sello", "texto": "DESCENSO", "x": 120, "y": 1480, "en": "segunda"}]},
+  {"texto": "Y no es un meme. Esta es la tabla real de la Premier.", "fondo": "foco_rojo", "camara": "zoom_out", "sfx": "whoosh",
+   "rojo": ["real"],
+   "tarjetas": [{"tipo": "jugador", "src": "proyectos/futbol/united-descenso/recortes/shaw_r.png", "h": 800, "x": 740, "y": 1180, "t": 0.6},
+                {"tipo": "tabla", "t": 0.05, "y": 330, "zona": 18, "filas": [
+                   [15, "· · ·", 12], [16, "· · ·", 11], [17, "· · ·", 9], [18, "· · ·", 8], [19, "Man United", 8, "mun", true], [20, "· · ·", 5]]},
+                {"tipo": "sello", "texto": "REAL", "x": 110, "y": 1400, "en": "real"}]},
+  {"texto": "Pochettino perdió sus tres primeros partidos. Liverpool, Brentford y Newcastle.", "fondo": "foco_rojo", "camara": "sacudida", "sfx": "whoosh",
+   "rojo": ["perdió"], "resalta": ["Pochettino"],
+   "tarjetas": [{"tipo": "imagen", "src": "proyectos/futbol/united-descenso/recortes/pochettino.jpg", "w": 460, "y": 380, "giro": 3, "t": 0.05},
+                {"tipo": "etiqueta", "texto": "3 PARTIDOS · 0 PUNTOS", "x": 540, "y": 1080, "color": "#ffd23f", "en": "tres"},
+                {"tipo": "imagen", "src": "escudos/liv.png", "w": 250, "x": 210, "y": 1230, "giro": -6, "texto": "PERDIÓ", "en": "Liverpool"},
+                {"tipo": "imagen", "src": "escudos/bre.png", "w": 250, "x": 540, "y": 1270, "giro": 4, "texto": "PERDIÓ", "en": "Brentford"},
+                {"tipo": "imagen", "src": "escudos/new.png", "w": 250, "x": 870, "y": 1230, "giro": -3, "texto": "PERDIÓ", "en": "Newcastle"}]}
+ ]}
