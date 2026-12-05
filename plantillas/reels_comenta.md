@@ -68,3 +68,6 @@ Más tarjetas: `jugador` (recorte PNG grande con halo, entra de lado; recortar c
   bucle abierto sin resolver → "Pero esto es apenas la superficie" → "Hice un video de N minutos… Comenta PALABRA y te lo mando por DM. Y suscríbete…".
 - Cierre: tarjeta `cierre` (miniatura real del largo `i.ytimg.com/vi/ID/maxresdefault.jpg`, "N MIN", canal, COMENTA «PALABRA» latiendo, flecha, Suscribirse con clic).
 - Modelo completo: `proyectos/reels/united-descenso/guion.json` (48 s, 12 escenas, render ~1 min).
+- Subtítulos: SIEMPRE con la ortografía y puntuación del guion (reels.py `puntuar` las copia del texto; escribir el `texto` de cada escena impecable: tildes, comas, puntos, ¿?, ¡!).
+  Karaoke: palabras en gris y cada una se pone BLANCA cuando la voz la dice.
+- Cierre: logo del canal (avatar redondo) junto al nombre bajo la miniatura: `"logo": "logos/futmagictv.jpg"` (bajar el avatar del canal con og:image si falta).

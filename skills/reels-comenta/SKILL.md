@@ -9,4 +9,4 @@ Rápido: 5 reels por video largo, ~45-55 s cada uno, misma estructura exacta (ga
 2. `proyectos/reels/<nombre>[-N]/guion.json` copiando el modelo `proyectos/reels/united-descenso/`.
 3. `python reels.py hacer reels/<nombre>` (voz es-MX-JorgeNeural +8 %), hoja 1/2 fps, corregir solapes, entregar.
 4. Registrar la palabra: `python dm_palabras.py nueva PALABRA "LINK_DEL_LARGO"`.
-Sin avisos de progreso; tabla de liga solo con datos reales (si no se conocen, filas "· · ·").
+Subtítulos con puntuación del guion y palabra en blanco al decirla; logo del canal en el cierre. Sin avisos de progreso; tabla de liga solo con datos reales (si no se conocen, filas "· · ·").
